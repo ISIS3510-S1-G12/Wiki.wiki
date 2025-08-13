@@ -8,8 +8,6 @@
 
 ## Sprints:
 
-<h2 align="center">Sprints:</h2>
-<hr>
 
 <p align="center">
   <a href="Sprint1.md"><img src="https://img.shields.io/badge/Sprint%201-00C9A7?style=for-the-badge&logoColor=white" alt="Sprint 1"></a>
