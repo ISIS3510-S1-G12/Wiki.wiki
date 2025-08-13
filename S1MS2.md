@@ -11,7 +11,7 @@
 ### Assigned member per problem
 |Member|Problem|
 |------|-------|
-| <img src="https://github.com/user-attachments/assets/51f0b43d-d745-4f37-83de-5077dedbf94f" alt="{{NAME_1}}" width="140" height="140" style="object-fit:cover;" /> Gabriela Escobar|Carpooling system|
+|<div style="text-align:center"><img src="https://github.com/user-attachments/assets/51f0b43d-d745-4f37-83de-5077dedbf94f" alt="Gabriela Escobar" width="140" height="140" style="object-fit:cover;" /><br>Gabriela Escobar</div> |Carpooling system|
 ||Carpooling system|
 ||Food waste|
 ||Parking|
