@@ -10,9 +10,6 @@
 
 ### Assigned member per problem
 
-
-### Assigned member per problem
-
 |  |  |  |
 |---|---|---|
 | <img src="https://github.com/user-attachments/assets/51f0b43d-d745-4f37-83de-5077dedbf94f" width="140" height="140" style="object-fit:cover;"><br>**Gabriela Escobar**<br>*Carpooling system* | <img src="https://github.com/user-attachments/assets/baeaf06c-5259-494f-9425-4cae5d692b3f" width="140" height="140" style="object-fit:cover;"><br>**Rodrigo Paz**<br>*Carpooling system* | <img src="https://github.com/user-attachments/assets/a789ce67-f0f4-4ab0-a5bc-ce9c0cafe142" width="140" height="140" style="object-fit:cover;"><br>**Angelica Ortiz**<br>*Food waste* |
