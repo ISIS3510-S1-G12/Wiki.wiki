@@ -2,7 +2,7 @@
   <img src="" alt="Logo" width="140" />
 </p>
 
-<h1 align="center">✨ Mobile Development Wiki ✨</h1>
+<h1 align="center">✨ Mobile App Development Wiki ✨</h1>
 
 ---
 
