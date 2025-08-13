@@ -4,6 +4,6 @@
 <h2 align="center">Deliverables:</h2>
 
 <p align="center">
-  <a href="S1MS2.md"><img src="https://img.shields.io/badge/MS2%20-00C9A7?style=for-the-badge&logoColor=white" alt="S1MS2"></a>
+  <a href="S1MS2"><img src="https://img.shields.io/badge/MS2%20-00C9A7?style=for-the-badge&logoColor=white" alt="S1MS2"></a>
 
 </p>
