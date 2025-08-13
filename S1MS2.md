@@ -8,3 +8,12 @@
 |Parking|In many urban areas and campuses, parking is insufficient, expensive, or poorly managed. This causes congestion, wasted time searching for spots, and frustration for drivers.|
 |Gastronomic offer|College students often face a lack of affordable, diverse, and healthy food options near campus. Limited variety, high prices, and inconvenient hours can lead them to rely on low-quality meals, affecting their nutrition, budget, and overall well-being.|
 
+### Assigned member per problem
+|Member|Problem|
+|------|-------|
+||Carpooling system|
+||Carpooling system|
+||Food waste|
+||Parking|
+||Parking|
+||Gastronomic offer|
