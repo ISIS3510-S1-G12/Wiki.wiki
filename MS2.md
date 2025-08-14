@@ -31,7 +31,6 @@
 |Desired Improvements & Requirements| 10. What would have to be true for a Wheels app to exist and be useful to you? <br> 11. What other functionalities could encourage you to use it more than the current system? | Gather ideas for features that could improve the experience or encourage adoption of a new solution. |
 |Wrap-Up| 12. Okay, thank you, Manu.| Thank the participant and close the interview on a positive note.|
 
-Contenido
 </details>
 
 <details>
@@ -126,8 +125,43 @@ https://github.com/user-attachments/assets/d464309c-4934-4ee5-92a4-7898723c096b
 
 https://github.com/user-attachments/assets/fe0d21fc-57fc-4136-945c-c647c78d55d7
 
-### Conclusion
-The current Wheels carpooling system offers students a more comfortable, safe, and affordable alternative to public transportation, making it appealing to both new and experienced university students. However, its reliance on WhatsApp group chats and informal communication creates significant inefficiencies and frustrations. Students face difficulties accessing active groups, securing a ride due to high demand and lack of availability, and dealing with cancellations or unresponsive drivers. The absence of a structured, reliable booking process results in uncertainty and last-minute disruptions that impact punctuality, finances, and overall satisfaction. To truly meet students’ transportation needs, Wheels requires a more professional, centralized, and transparent system that ensures availability, timely communication, and dependable service.
+### Full Transcript
+<details>
+
+SPEAKER_00:  Hi, what's your name? 
+SPEAKER_01:  My name is Manuela. 
+SPEAKER_00: Okay, hi Manuela, I'm Gabriela. And as a part of the mobile app class, we are making some interviews and we want to get your permission to record it. Is that okay? 
+SPEAKER_01:  Yep, that's fine. 
+SPEAKER_00: Okay, I will speak briefly and ask questions because your experience matters to us. So, can you tell me a bit about yourself and your experience with wheels?
+
+SPEAKER_01:  So, I'm a student and I normally go to school at 6.30 in the morning. And most of the time I go back home at 2pm or like a little bit later, like 5pm. And I've been using wheels for 3 years now, so basically my whole life in university. I think it is very useful and I haven't decided to change my method of transportation because I think it's a really good method.
+
+SPEAKER_00:  Okay, can I ask you, how did you start using wheels? How did you know of it?
+
+SPEAKER_01:  So, when we had our induction week at university, there was some people around sharing WhatsApp links about the wheels groups depending on where you live. But honestly, the links that I have now are things that some friends that leave nearby have send to me or they like added me to the group. But it was a little bit hard. It's hard finding a group that has spots available and that works for the place where you live.
+
+SPEAKER_00:  And right now you said that that's the way of transportation that you use the most, isn't it?
+SPEAKER_01:  Yeah, that's basically the only way of transportation I use. I very rarely use buses like public transportation because I feel like it's not as safe and it's not as effective as using wheels, like time effective.
+SPEAKER_00:  Okay, okay. Can I ask you, what could you change about the wheel system that now exists for it to improve and for you to have a better experience?
+
+SPEAKER_01:  I feel like there's a lot of freedom with the user, especially the person that gives the service because most of the time I found myself in situations where they cancel my ride last minute because they want to take friends. So, I understand that this is like a trust system that you just, you know, you text someone and they tell you, hey, yeah, I can pick you up, I can leave you here. But sometimes they don't take it as professionally as it should be. So, most of the time I've seen myself stranded either at university or at home because someone canceled last minute because either they didn't wake up or because they canceled to pick up a friend or because they just, you know, they wouldn't wait for me or stuff like that. Okay.
+
+SPEAKER_00:  Would you say that these sort of issues, the cause of it could be the unproffesional communication? Since, as you said, the system is a bit unprofessional and through an unprofessional media like WhatsApp. Do you think that could be a cause of the problem?
+
+SPEAKER_01:  Yeah, absolutely. Most of the time I try and text as soon as I can, when the message is posted, since, you know, it's first come first served. So, normally I try and text them and I have no reply. So, that's a little bit frustrating because it's very hard to know if you have that spot taken or not. So, you don't know if you should still be looking for another spot. I also feel like sometimes people can be rude or people just don't tend to be clear on where you're supposed to meet them. So, I found myself in situations where they leave me because they say a certain place and it's not the place that was actually established but a place they thought it was, like, they thought it was a place everybody knew. 
+
+SPEAKER_00: And that could change your whole schedule of the day and you could even arrive late to class. 
+SPEAKER_01: Yeah, it also, it is also very hard because sometimes I have to pay more attention to finding a wheel than, you know, my class. And sometimes you have, this is very rare, but sometimes you have classes where phones are not allowed and I want to leave, I don't know, at three and I can't do that because I can't be paying attention to my phone and the class, especially if I can't have my phone out.
+SPEAKER_00:  Okay. So, as what you're saying, I can gather that there are like some problems with like the logistics of the system, okay. Now, what would have to be true for a wheel app to exist and be useful to you, like for you to use it?
+SPEAKER_01:  I feel like when they tried to do that one, like when they tried to do one before, it was very hard since people didn't trust the app. So, nobody changed the system from WhatsApp to the app. So, when you tried to find a wheel that was available on the app, nobody showed up. So, there were no offers, there was no demand because nobody trusted the app enough for it to work properly for us to switch immediately. It was like posted everywhere and some people tried it, but when no wheels started picking up your trips, nobody wanted to use it and everybody went back to WhatsApp. So, I feel like as long as you know and you're certain that there's going to be an offer of trips that are like working for you, I feel like I would absolutely use an app.
+SPEAKER_00:  Okay, and what other functionalities do you think that could encourage you to use it more than the actual system?
+SPEAKER_01:  I feel like another important thing for me, especially since I pay my wheels with cash, is have the opportunity to choose your payment method. Because I kind of remember that the only payment method you could use when you were using the app was like a credit card or debit card, but I normally pay my wheels with cash. So, it would be nice if that was an option, especially because some people don't carry cash, I carry cash, like that's all I carry. And sometimes it's also hard whenever the wheels that I'm like riding with, they don't have like the change for whatever cash I have.
+SPEAKER_00: Okay, okay, thank you. So, specifically, which are like the characteristics that would make you switch from WhatsApp. I know you've said the availability of and like the offer of the cars of the ride, adding like a clear payment information.
+SPEAKER_01: Yeah, and something else. What else? Maybe for example, having a specific location where you meet up with your wheels. Okay, and also being able to communicate with the person that you're talking to, because sometimes what they did was like it was just a third party that was arranging this whole thing. But, you know, sometimes talking to a machine is not the same thing as talking to a human. So, maybe the location doesn't work and being like having the option of being able to text them like through a chat or something would be nice. Okay, yeah.
+SPEAKER_00: Okay, thank you, Manu. 
+SPEAKER_01: You're welcome!
+
+</details>
 
 </details>
 
@@ -183,6 +217,9 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 | **2** | The student is stranded at the university or at home because the driver of the carpool ride cancelled their ride. | The driver writes to the student in the private chat that they cancel the ride because they are not waiting for the student or because they are taking some friends instead; the student is left alone, the whole schedule of the day is changed, they could now arrive late to class, might need to spend more money, and is now angry and frustrated. | The system is very unprofessional, and it relies completely on trust. Also, it's managed in a very unprofessional media: WhatsApp. | Any student who is a current user of Wheels. |
 | **3** | The student is trying to book a spot in a carpool ride. | The student must pay attention to all the group chats they're in, so that they can assure their spot; in many cases the driver does not respond and the student is left with uncertainty. | The driver could be busy doing something else, and it's a first come first served system. | The students who use Wheels and like to prepare their schedules. |
 | **4** | The student ceases to use public transportation. | Given the opportunity of sharing rides for a fair price, the student prioritizes time efficiency and safety, therefore starting to use Wheels. | The experience of Wheels is much more comfortable and safe than public transportation. The price, of $5,000 COP is very reasonable and not much more expensive than the bus ticket. | An average student. |
+
+### Conclusion
+The current Wheels carpooling system offers students a more comfortable, safe, and affordable alternative to public transportation, making it appealing to both new and experienced university students. However, its reliance on WhatsApp group chats and informal communication creates significant inefficiencies and frustrations. Students face difficulties accessing active groups, securing a ride due to high demand and lack of availability, and dealing with cancellations or unresponsive drivers. The absence of a structured, reliable booking process results in uncertainty and last-minute disruptions that impact punctuality, finances, and overall satisfaction. To truly meet students’ transportation needs, Wheels requires a more professional, centralized, and transparent system that ensures availability, timely communication, and dependable service.
 
 Contenido
 </details>
