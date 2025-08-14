@@ -108,7 +108,11 @@ Contenido
 
 ### Summary
 
+https://github.com/user-attachments/assets/d464309c-4934-4ee5-92a4-7898723c096b
+
+
 ### Full interview
+
 
 </details>
 
