@@ -228,6 +228,8 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 ### Summary
 
+https://github.com/user-attachments/assets/594eb967-e42b-4c7a-9575-e854c4b839a2
+
 ### Full interview
 
 https://github.com/user-attachments/assets/16251086-fc92-4447-89ec-2e535cca164f
