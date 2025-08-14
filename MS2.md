@@ -194,7 +194,6 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 ### Summary
 
-https://github.com/user-attachments/assets/c6f4189d-070c-49be-b628-4268c8487dd9
 
 
 
