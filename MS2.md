@@ -19,6 +19,16 @@
 
 <details>
 <summary><h3>Gabriela Escobar</h3></summary>
+| Phase of Questioning       | Question                                                                                                   | Purpose |
+|----------------------------|-----------------------------------------------------------------------------------------------------------|---------|
+| **Introduction and Consent** | 1. Hi, what's your name? <br> 2. As part of the mobile app class, we are making some interviews and we want to get your permission to record it. Is that okay? | Establish rapport, explain the context of the interview, and obtain permission to record. |
+| **Background Information**  | 3. Can you tell me a bit about yourself and your experience with Wheels?                                  | Understand the interviewee’s profile and general experience with the service. |
+| **Initial Adoption**        | 4. How did you start using Wheels? <br> 5. How did you know of it?                                         | Explore how the interviewee first discovered and started using the service. |
+| **Current Usage & Preferences** | 6. Right now you said that’s the way of transportation that you use the most, isn’t it?                 | Learn about current habits, reliance on the service, and comparison with alternatives. |
+| **Pain Points & Challenges**| 7. What could you change about the Wheels system for it to improve? <br> 8. Would you say these issues could be caused by unprofessional communication? | Identify problems and frustrations with the current system and their possible causes. |
+| **Root Cause Exploration**  | 9. Do you think using an unprofessional medium like WhatsApp could be the cause of the problem?            | Dig deeper into the reasons behind the identified problems. |
+| **Desired Improvements & Requirements** | 10. What would have to be true for a Wheels app to exist and be useful to you? <br> 11. What other functionalities could encourage you to use it more than the current system? | Gather ideas for features that could improve the experience or encourage adoption of a new solution. |
+| **Wrap-Up**                 | 12. Okay, thank you, Manu.                                                                                 | Thank the participant and close the interview on a positive note. |
 
 Contenido
 </details>
