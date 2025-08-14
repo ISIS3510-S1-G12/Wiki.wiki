@@ -26,6 +26,8 @@ Contenido
 <details>
 <summary><h3>Rodrigo Paz</h3></summary>
 
+This interview is about learning how the participant uses Wheels and other ways of getting around, what she likes and dislikes, and what could make her choose Wheels instead of other transportation options.
+
 <table>
   <tr>
     <th>Phase of Questioning</th>
