@@ -128,38 +128,43 @@ https://github.com/user-attachments/assets/fe0d21fc-57fc-4136-945c-c647c78d55d7
 ### Full Transcript
 <details>
 
-SPEAKER_00:  Hi, what's your name? 
-SPEAKER_01:  My name is Manuela. 
-SPEAKER_00: Okay, hi Manuela, I'm Gabriela. And as a part of the mobile app class, we are making some interviews and we want to get your permission to record it. Is that okay? 
-SPEAKER_01:  Yep, that's fine. 
-SPEAKER_00: Okay, I will speak briefly and ask questions because your experience matters to us. So, can you tell me a bit about yourself and your experience with wheels?
+SPEAKER_00: Hi, what's your name?<br>
+SPEAKER_01: My name is Manuela.<br>
+SPEAKER_00: Okay, hi Manuela, I'm Gabriela. And as a part of the mobile app class, we are making some interviews and we want to get your permission to record it. Is that okay?<br>
+SPEAKER_01: Yep, that's fine.<br>
+SPEAKER_00: Okay, I will speak briefly and ask questions because your experience matters to us. So, can you tell me a bit about yourself and your experience with wheels?<br>
 
-SPEAKER_01:  So, I'm a student and I normally go to school at 6.30 in the morning. And most of the time I go back home at 2pm or like a little bit later, like 5pm. And I've been using wheels for 3 years now, so basically my whole life in university. I think it is very useful and I haven't decided to change my method of transportation because I think it's a really good method.
+SPEAKER_01: So, I'm a student and I normally go to school at 6.30 in the morning. And most of the time I go back home at 2pm or like a little bit later, like 5pm. And I've been using wheels for 3 years now, so basically my whole life in university. I think it is very useful and I haven't decided to change my method of transportation because I think it's a really good method.<br>
 
-SPEAKER_00:  Okay, can I ask you, how did you start using wheels? How did you know of it?
+SPEAKER_00: Okay, can I ask you, how did you start using wheels? How did you know of it?<br>
 
-SPEAKER_01:  So, when we had our induction week at university, there was some people around sharing WhatsApp links about the wheels groups depending on where you live. But honestly, the links that I have now are things that some friends that leave nearby have send to me or they like added me to the group. But it was a little bit hard. It's hard finding a group that has spots available and that works for the place where you live.
+SPEAKER_01: So, when we had our induction week at university, there was some people around sharing WhatsApp links about the wheels groups depending on where you live. But honestly, the links that I have now are things that some friends that live nearby have sent to me or they added me to the group. But it was a little bit hard. It's hard finding a group that has spots available and that works for the place where you live.<br>
 
-SPEAKER_00:  And right now you said that that's the way of transportation that you use the most, isn't it?
-SPEAKER_01:  Yeah, that's basically the only way of transportation I use. I very rarely use buses like public transportation because I feel like it's not as safe and it's not as effective as using wheels, like time effective.
-SPEAKER_00:  Okay, okay. Can I ask you, what could you change about the wheel system that now exists for it to improve and for you to have a better experience?
+SPEAKER_00: And right now you said that that's the way of transportation that you use the most, isn't it?<br>
+SPEAKER_01: Yeah, that's basically the only way of transportation I use. I very rarely use buses like public transportation because I feel like it's not as safe and it's not as effective as using wheels, like time effective.<br>
+SPEAKER_00: Okay, okay. Can I ask you, what could you change about the wheel system that now exists for it to improve and for you to have a better experience?<br>
 
-SPEAKER_01:  I feel like there's a lot of freedom with the user, especially the person that gives the service because most of the time I found myself in situations where they cancel my ride last minute because they want to take friends. So, I understand that this is like a trust system that you just, you know, you text someone and they tell you, hey, yeah, I can pick you up, I can leave you here. But sometimes they don't take it as professionally as it should be. So, most of the time I've seen myself stranded either at university or at home because someone canceled last minute because either they didn't wake up or because they canceled to pick up a friend or because they just, you know, they wouldn't wait for me or stuff like that. Okay.
+SPEAKER_01: I feel like there's a lot of freedom with the user, especially the person that gives the service because most of the time I found myself in situations where they cancel my ride last minute because they want to take friends. So, I understand that this is like a trust system that you just, you know, you text someone and they tell you, hey, yeah, I can pick you up, I can leave you here. But sometimes they don't take it as professionally as it should be. So, most of the time I've seen myself stranded either at university or at home because someone canceled last minute because either they didn't wake up or because they canceled to pick up a friend or because they just, you know, they wouldn't wait for me or stuff like that.<br>
 
-SPEAKER_00:  Would you say that these sort of issues, the cause of it could be the unproffesional communication? Since, as you said, the system is a bit unprofessional and through an unprofessional media like WhatsApp. Do you think that could be a cause of the problem?
+SPEAKER_00: Would you say that these sort of issues, the cause of it could be the unprofessional communication? Since, as you said, the system is a bit unprofessional and through an unprofessional media like WhatsApp. Do you think that could be a cause of the problem?<br>
 
-SPEAKER_01:  Yeah, absolutely. Most of the time I try and text as soon as I can, when the message is posted, since, you know, it's first come first served. So, normally I try and text them and I have no reply. So, that's a little bit frustrating because it's very hard to know if you have that spot taken or not. So, you don't know if you should still be looking for another spot. I also feel like sometimes people can be rude or people just don't tend to be clear on where you're supposed to meet them. So, I found myself in situations where they leave me because they say a certain place and it's not the place that was actually established but a place they thought it was, like, they thought it was a place everybody knew. 
+SPEAKER_01: Yeah, absolutely. Most of the time I try and text as soon as I can, when the message is posted, since, you know, it's first come first served. So, normally I try and text them and I have no reply. So, that's a little bit frustrating because it's very hard to know if you have that spot taken or not. So, you don't know if you should still be looking for another spot. I also feel like sometimes people can be rude or people just don't tend to be clear on where you're supposed to meet them. So, I found myself in situations where they leave me because they say a certain place and it's not the place that was actually established but a place they thought it was, like, they thought it was a place everybody knew.<br>
 
-SPEAKER_00: And that could change your whole schedule of the day and you could even arrive late to class. 
-SPEAKER_01: Yeah, it also, it is also very hard because sometimes I have to pay more attention to finding a wheel than, you know, my class. And sometimes you have, this is very rare, but sometimes you have classes where phones are not allowed and I want to leave, I don't know, at three and I can't do that because I can't be paying attention to my phone and the class, especially if I can't have my phone out.
-SPEAKER_00:  Okay. So, as what you're saying, I can gather that there are like some problems with like the logistics of the system, okay. Now, what would have to be true for a wheel app to exist and be useful to you, like for you to use it?
-SPEAKER_01:  I feel like when they tried to do that one, like when they tried to do one before, it was very hard since people didn't trust the app. So, nobody changed the system from WhatsApp to the app. So, when you tried to find a wheel that was available on the app, nobody showed up. So, there were no offers, there was no demand because nobody trusted the app enough for it to work properly for us to switch immediately. It was like posted everywhere and some people tried it, but when no wheels started picking up your trips, nobody wanted to use it and everybody went back to WhatsApp. So, I feel like as long as you know and you're certain that there's going to be an offer of trips that are like working for you, I feel like I would absolutely use an app.
-SPEAKER_00:  Okay, and what other functionalities do you think that could encourage you to use it more than the actual system?
-SPEAKER_01:  I feel like another important thing for me, especially since I pay my wheels with cash, is have the opportunity to choose your payment method. Because I kind of remember that the only payment method you could use when you were using the app was like a credit card or debit card, but I normally pay my wheels with cash. So, it would be nice if that was an option, especially because some people don't carry cash, I carry cash, like that's all I carry. And sometimes it's also hard whenever the wheels that I'm like riding with, they don't have like the change for whatever cash I have.
-SPEAKER_00: Okay, okay, thank you. So, specifically, which are like the characteristics that would make you switch from WhatsApp. I know you've said the availability of and like the offer of the cars of the ride, adding like a clear payment information.
-SPEAKER_01: Yeah, and something else. What else? Maybe for example, having a specific location where you meet up with your wheels. Okay, and also being able to communicate with the person that you're talking to, because sometimes what they did was like it was just a third party that was arranging this whole thing. But, you know, sometimes talking to a machine is not the same thing as talking to a human. So, maybe the location doesn't work and being like having the option of being able to text them like through a chat or something would be nice. Okay, yeah.
-SPEAKER_00: Okay, thank you, Manu. 
-SPEAKER_01: You're welcome!
+SPEAKER_00: And that could change your whole schedule of the day and you could even arrive late to class.<br>
+SPEAKER_01: Yeah, it also is very hard because sometimes I have to pay more attention to finding a wheel than, you know, my class. And sometimes you have, this is very rare, but sometimes you have classes where phones are not allowed and I want to leave, I don't know, at three and I can't do that because I can't be paying attention to my phone and the class, especially if I can't have my phone out.<br>
+SPEAKER_00: Okay. So, as what you're saying, I can gather that there are like some problems with the logistics of the system, okay. Now, what would have to be true for a wheel app to exist and be useful to you, like for you to use it?<br>
+
+SPEAKER_01: I feel like when they tried to do that one, like when they tried to do one before, it was very hard since people didn't trust the app. So, nobody changed the system from WhatsApp to the app. So, when you tried to find a wheel that was available on the app, nobody showed up. So, there were no offers, there was no demand because nobody trusted the app enough for it to work properly for us to switch immediately. It was posted everywhere and some people tried it, but when no wheels started picking up your trips, nobody wanted to use it and everybody went back to WhatsApp. So, I feel like as long as you know and you're certain that there's going to be an offer of trips that are working for you, I would absolutely use an app.<br>
+
+SPEAKER_00: Okay, and what other functionalities do you think could encourage you to use it more than the actual system?<br>
+
+SPEAKER_01: I feel like another important thing for me, especially since I pay my wheels with cash, is to have the opportunity to choose your payment method. Because I remember that the only payment method you could use when you were using the app was a credit card or debit card, but I normally pay my wheels with cash. So, it would be nice if that was an option, especially because some people don't carry cash, I carry cash, like that's all I carry. And sometimes it's also hard whenever the wheels that I'm riding with don’t have the change for whatever cash I have.<br>
+
+SPEAKER_00: Okay, okay, thank you. So, specifically, which are the characteristics that would make you switch from WhatsApp? I know you've said the availability and the offer of the cars of the ride, adding a clear payment information.<br>
+SPEAKER_01: Yeah, and something else. What else? Maybe, for example, having a specific location where you meet up with your wheels. And also being able to communicate with the person that you're talking to, because sometimes what they did was it was just a third party arranging this whole thing. But sometimes talking to a machine is not the same as talking to a human. So, maybe the location doesn’t work and having the option of being able to text them through a chat or something would be nice.<br>
+
+SPEAKER_00: Okay, thank you, Manu.<br>
+SPEAKER_01: You're welcome!<br>
 
 </details>
 
