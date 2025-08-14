@@ -520,7 +520,7 @@ From the situations described, it is evident that the main difficulties when par
 
 ## 6. Brainstorming
 
-n each quadrant, you will find "post-its" containing the ideas generated during the brainstorming process. If the ideas are related to a phone characteristic (e.g., camera), they will be on the same post-it; otherwise, they will be on a separate post-it that contains the most of the ideas.
+In each quadrant, you will find "post-its" containing the ideas generated during the brainstorming process. If the ideas are related to a phone characteristic (e.g., camera), they will be on the same post-it; otherwise, they will be on a separate post-it that contains the most of the ideas.
 
 ### Carpooling system
 <img width="1136" height="874" alt="Brand Positioning Map Whiteboard (1)" src="https://github.com/user-attachments/assets/ded8310f-d0a5-4734-862d-c59c6a4117b9" />
