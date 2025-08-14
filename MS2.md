@@ -527,13 +527,20 @@ In each quadrant, you will find "post-its" containing the ideas generated during
 
 
 ### Carpooling system
-<img width="1136" height="874" alt="Brand Positioning Map Whiteboard (1)" src="https://github.com/user-attachments/assets/ded8310f-d0a5-4734-862d-c59c6a4117b9" />
+<img width="1135" height="874" alt="Brand Positioning Map Whiteboard (2)" src="https://github.com/user-attachments/assets/c9c1116c-df27-4881-a6e3-f5013c1407dd" />
 
 ### Parking lot
-<img width="1136" height="874" alt="Brand Positioning Map Whiteboard (2)" src="https://github.com/user-attachments/assets/aa37474d-6575-476e-b352-83fff6e2952a" />
+<img width="1135" height="874" alt="Brand Positioning Map Whiteboard (3)" src="https://github.com/user-attachments/assets/0be6a6bd-9ae6-428f-beeb-d9b05df9625d" />
+
 
 ### Gastronomic offer 
-<img width="1136" height="874" alt="Brand Positioning Map Whiteboard (3)" src="https://github.com/user-attachments/assets/0e520760-9e4d-4847-8398-0812dcffd547" />
+<img width="1135" height="874" alt="Brand Positioning Map Whiteboard (4)" src="https://github.com/user-attachments/assets/c9ed30c6-39b2-4f9e-9f84-61f4f42ff253" />
+
+### Impact vs Effort
+The following map contains the previous ideas and classifies them based on their effort to implement and their possible impact. Note that the ideas for the carpooling, Parking lot and Gastronomic offer problems will be in the yellow, green and blue post-its, respectively.
+<img width="1135" height="874" alt="Brand Positioning Map Whiteboard (5)" src="https://github.com/user-attachments/assets/941311ef-534b-4bc3-b430-57f5e710915f" />
+
+
 
 ### Original Brainstorming result
 <img width="1294" height="902" alt="Captura de pantalla 2025-08-14 151519" src="https://github.com/user-attachments/assets/03a1bd50-c168-4239-acff-1c7e28019c39" />
