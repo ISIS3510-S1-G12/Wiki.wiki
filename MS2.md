@@ -115,7 +115,8 @@ https://github.com/user-attachments/assets/d464309c-4934-4ee5-92a4-7898723c096b
 
 https://github.com/user-attachments/assets/fe0d21fc-57fc-4136-945c-c647c78d55d7
 
-
+### Conclusion
+The current Wheels carpooling system offers students a more comfortable, safe, and affordable alternative to public transportation, making it appealing to both new and experienced university students. However, its reliance on WhatsApp group chats and informal communication creates significant inefficiencies and frustrations. Students face difficulties accessing active groups, securing a ride due to high demand and lack of availability, and dealing with cancellations or unresponsive drivers. The absence of a structured, reliable booking process results in uncertainty and last-minute disruptions that impact punctuality, finances, and overall satisfaction. To truly meet students’ transportation needs, Wheels requires a more professional, centralized, and transparent system that ensures availability, timely communication, and dependable service.
 
 </details>
 
@@ -165,6 +166,12 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 <details>
 <summary><h3>Gabriela Escobar</h3></summary>
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| **1** | The students are looking for access to the WhatsApp group chats of Wheels. | In induction they are given some links of group chats, by the inductors and friends that live close by; however it's frustrating how hard it is to find a group of your neighborhood with spots available. | The demand is very high, and given that there are many people who are in many groups (for them to be able to have access to more offer), there are few spots available in the group chats. | Mainly freshman students, but it could also be older students that are deciding to try out this carpooling system. |
+| **2** | The student is stranded at the university or at home because the driver of the carpool ride cancelled their ride. | The driver writes to the student in the private chat that they cancel the ride because they are not waiting for the student or because they are taking some friends instead; the student is left alone, the whole schedule of the day is changed, they could now arrive late to class, might need to spend more money, and is now angry and frustrated. | The system is very unprofessional, and it relies completely on trust. Also, it's managed in a very unprofessional media: WhatsApp. | Any student who is a current user of Wheels. |
+| **3** | The student is trying to book a spot in a carpool ride. | The student must pay attention to all the group chats they're in, so that they can assure their spot; in many cases the driver does not respond and the student is left with uncertainty. | The driver could be busy doing something else, and it's a first come first served system. | The students who use Wheels and like to prepare their schedules. |
+| **4** | The student ceases to use public transportation. | Given the opportunity of sharing rides for a fair price, the student prioritizes time efficiency and safety, therefore starting to use Wheels. | The experience of Wheels is much more comfortable and safe than public transportation. The price, of $5,000 COP is very reasonable and not much more expensive than the bus ticket. | An average student. |
 
 Contenido
 </details>
