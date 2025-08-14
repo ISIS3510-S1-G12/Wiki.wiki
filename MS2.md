@@ -518,6 +518,8 @@ From the situations described, it is evident that the main difficulties when par
 
 ![Manuela's Journey Map  (1)](https://github.com/user-attachments/assets/8c840126-b360-4e04-9056-8b0a30bcdc25)
 
+<img src="https://github.com/user-attachments/assets/8c840126-b360-4e04-9056-8b0a30bcdc25" alt="Manuela's Journey Map" width= 1000>
+
 ## 6. Brainstorming
 
 In each quadrant, you will find "post-its" containing the ideas generated during the brainstorming process. If the ideas are related to a phone characteristic (e.g., camera), they will be on the same post-it; otherwise, they will be on a separate post-it that contains the most of the ideas.
@@ -544,7 +546,7 @@ The following map contains the previous ideas and classifies them based on their
 
 
 ### Original Brainstorming result
-<img width="1294" height="902" alt="Captura de pantalla 2025-08-14 151519" src="https://github.com/user-attachments/assets/03a1bd50-c168-4239-acff-1c7e28019c39" />
+<img width="900" alt="Original Brainstorming" src="https://github.com/user-attachments/assets/03a1bd50-c168-4239-acff-1c7e28019c39" />
 
 </details>
 
