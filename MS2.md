@@ -343,7 +343,13 @@ Contenido
 <details>
 <summary><h3>Maria Alejandra Londoño</h3></summary>
 
-Contenido
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| **1** | The students are looking for access to the WhatsApp group chats of Wheels. | In induction they are given some links of group chats, by the inductors and friends that live close by; however it's frustrating how hard it is to find a group of your neighborhood with spots available. | The demand is very high, and given that there are many people who are in many groups (for them to be able to have access to more offer), there are few spots available in the group chats. | Mainly freshman students, but it could also be older students that are deciding to try out this carpooling system. |
+| **2** | The student is stranded at the university or at home because the driver of the carpool ride cancelled their ride. | The driver writes to the student in the private chat that they cancel the ride because they are not waiting for the student or because they are taking some friends instead; the student is left alone, the whole schedule of the day is changed, they could now arrive late to class, might need to spend more money, and is now angry and frustrated. | The system is very unprofessional, and it relies completely on trust. Also, it's managed in a very unprofessional media: WhatsApp. | Any student who is a current user of Wheels. |
+| **3** | The student is trying to book a spot in a carpool ride. | The student must pay attention to all the group chats they're in, so that they can assure their spot; in many cases the driver does not respond and the student is left with uncertainty. | The driver could be busy doing something else, and it's a first come first served system. | The students who use Wheels and like to prepare their schedules. |
+| **4** | The student ceases to use public transportation. | Given the opportunity of sharing rides for a fair price, the student prioritizes time efficiency and safety, therefore starting to use Wheels. | The experience of Wheels is much more comfortable and safe than public transportation. The price, of $5,000 COP is very reasonable and not much more expensive than the bus ticket. | An average student. |
+
 </details>
 
 
