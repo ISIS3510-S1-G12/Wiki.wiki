@@ -295,7 +295,7 @@ Contenido
 ## 6. Brainstorming
 
 ### Carpooling system
-<img width="2271" height="1300" alt="Brand Positioning Map Whiteboard (1)" src="https://github.com/user-attachments/assets/ded8310f-d0a5-4734-862d-c59c6a4117b9" />
+<img width="2271" height="1000" alt="Brand Positioning Map Whiteboard (1)" src="https://github.com/user-attachments/assets/ded8310f-d0a5-4734-862d-c59c6a4117b9" />
 
 
 
