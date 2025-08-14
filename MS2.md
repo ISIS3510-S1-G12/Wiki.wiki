@@ -320,10 +320,12 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 <details>
 <summary><h3>Daniela Torres</h3></summary>
+
+
 ### Summary
 
+https://github.com/user-attachments/assets/0d18241a-fc78-4ef8-80dd-81b8741b2e60
 
-[Interview parking at university- SUMMARY.mp3](https://github.com/user-attachments/files/21777960/Interview.parking.at.university-.SUMMARY.m
 
 
 ### Full interview
@@ -450,7 +452,14 @@ From the situations described, it is evident that the main difficulties when par
 <details>
 <summary><h3>Daniela Torres</h3></summary>
 
-Contenido
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| **1** | A young university student, dressed casually in jeans and a hoodie, is hurrying to campus well before their first class. They circle the crowded parking lot, scanning for an empty space with tense, darting glances. Their hands grip the steering wheel tightly while the clock shows it’s still early, yet most spots are already taken. | They appear stressed and impatient, tapping their fingers against the wheel and letting out small sighs. Their movements are quick and jerky, as if every second matters. Fatigue is visible in their slightly drooped eyes and faint frown, suggesting they had to wake up earlier than usual. | They must arrive 30–60 minutes before class to secure parking because the lot fills up quickly. They sacrifice sleep and personal time to avoid the anxiety of being late or parking far away, a routine likely ingrained due to intense competition for parking spots. | A university student juggling multiple responsibilities — classes, assignments, and possibly part-time work. Conscientious and punctual, yet dealing with the daily stress of campus logistics. They commute by car out of necessity, with few or no convenient public transport alternatives. |
+| **2** | A university student rushes into class late, missing key lecture points because they couldn’t find a parking spot in time. Their backpack is slung haphazardly over one shoulder as they slip into a seat, trying not to draw attention. | Their face shows frustration and worry. They glance at the clock, aware that many courses penalize tardiness. The tension in their posture hints at the fear that this could affect their grades, especially during important lectures or exams. | They need to arrive earlier to avoid tardy marks, but when parking is scarce, they end up losing valuable class time. This jeopardizes their academic performance and creates added stress before and during class. | A dedicated university student concerned about their academic success but impacted by campus parking shortages. Likely a commuter who cannot risk being late, especially during exams or crucial lectures. |
+| **3** | A university student walks away from a private parking lot, receipt in hand, after reluctantly paying an unusually high fee for the day. Their expression shows a mix of resignation and frustration. | They seem tense, clutching their bag more tightly than usual. The cost weighs heavily on them, adding to pre-existing financial stress from tuition, books, and daily expenses. | They are forced to use a paid parking option when university parking is unavailable, increasing their daily costs or pushing them toward costly monthly parking arrangements. This financial strain adds long-term stress to their student life. | A financially conscious university student already under budget pressure, for whom extra parking costs are a significant burden. Likely trying to minimize expenses but forced to choose between affordability and punctuality. |
+| **4** | A university student parks far from campus and starts a long walk to class, weaving through multiple parking lots. The weather looks overcast, and their backpack appears heavy. | They look tired, glancing at their watch and quickening their pace. The distance and unpredictability of the walk — sometimes in rain or heat — leave them frustrated and physically worn out. | They must accept distant parking because closer spots are taken, leading to long walks that eat into class preparation time and expose them to unpleasant weather conditions. | A busy university student with a heavy class schedule who must navigate long commutes on foot from distant parking areas, often in less-than-ideal weather. |
+
+
 </details>
 
 <details>
