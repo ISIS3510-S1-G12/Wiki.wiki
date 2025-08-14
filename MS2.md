@@ -25,6 +25,7 @@ Contenido
 
 <details>
 <summary><h3>Rodrigo Paz</h3></summary>
+
 | Question | Purpose |
 |----------|---------|
 | Tell me about yourself and your daily life using Wheels. | Learn about the interviewee and understand her general experience using Wheels in daily life. |
