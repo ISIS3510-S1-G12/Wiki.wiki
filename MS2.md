@@ -89,7 +89,19 @@ This interview is about learning how the participant uses Wheels and other ways 
 <details>
 <summary><h3>Angelica Ortiz</h3></summary>
 
-Contenido
+# Interview Guide – Food Waste in Bogotá
+
+
+| Phase of Questioning | Question | Purpose |
+|---|---|---|
+| **Introduction and Consent** | 1. Hi, I’m Angelica, thanks for your time. With this interview, we want to understand how you interact with leftover or unsold food, or if you have purchased it before.<br>2. Do we have your permission to record? | Create a friendly atmosphere, explain the goal of the interview, and obtain consent to record. |
+| **Background Information** | 3. Tell me a bit about yourself and your daily life related to food purchases.<br>4. Do you use delivery services?<br>5. At what time do you usually eat lunch and dinner? | Learn more about the interviewee’s personal background, daily eating habits, and use of delivery services. |
+| **General Curiosity** | 6. How important is it for you to find affordable food during the day?<br>7. Have you ever noticed businesses throwing away food at the end of the day?<br>8. Do you think it could be a great idea to sell bakery products at the end of the day?<br>9. Could this idea apply to other types of food you like?<br>10. Do you have any idea or strategy on how this could happen?<br>11. Have you ever gotten food near closing time at a discount? | Understand awareness of food waste, openness to buying leftover products, possible expansion to other food categories, and ideas for implementing solutions. |
+| **Confrontational Curiosity** | 12. Some students say they notice food waste but rarely act about it — does this sound true for you?<br>13. If there is an opportunity to access leftover food, would this fit your case?<br>14. Would the main factor to purchase be price or helping to reduce food waste? | Validate the hypotheses by testing if awareness translates into action, identifying conditions for adoption, and understanding the primary motivator. |
+| **Wrap-Up** | 15. If tomorrow there was an app you could use to get leftover food easily, what would be different in your day? | Identify perceived value and impact of a potential solution on daily routine. |
+
+ 
+
 </details>
 
 <details>
@@ -308,6 +320,9 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 ### Summary
 
 ### Full interview
+[Majooooo.mp3](https://github.com/user-attachments/files/21779298/Majooooo.mp3)
+
+
 </details>
 
 <details>
@@ -440,7 +455,14 @@ Contenido
 <details>
 <summary><h3>Angelica Ortiz</h3></summary>
 
-Contenido
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 | Talked about her daily eating habits and explained she usually cooks at home. | Mentioned that cooking is cheaper and allows her to eat more vegetables. | She wants to save money and maintain healthy eating habits. | University students in their seventh semester who live with their families and know how to cook. |
+| 2 | Recalled noticing that bakeries and restaurants often throw away unsold food. | Acknowledged sanitary rules but believes selling it at a discount would benefit many people. | They think it would reduce waste and make tasty products accessible to more people. | Students aware of food waste issues and concerned about food accessibility. |
+| 3 | Said they would not buy leftover food for themselves but would for their families. | Explained that sometimes families don’t know what to cook for dinner, and this could help. | Would save time, add variety to meals, and reduce waste. | Students who share cooking responsibilities at home with family members who enjoy pastries and bakery goods. |
+| 4 | Reflected on the main factors influencing leftover food purchases. | Stated that price and environmental impact are equally important. | Look for solutions that combine saving money and reducing food waste. | Students who are conscious consumers, valuing both economic and environmental factors. |
+
+
 </details>
 
 <details>
