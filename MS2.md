@@ -26,16 +26,49 @@ Contenido
 <details>
 <summary><h3>Rodrigo Paz</h3></summary>
 
-| Question | Purpose |
-|----------|---------|
-| Tell me about yourself and your daily life using Wheels. | Learn about the interviewee and understand her general experience using Wheels in daily life. |
-| When was the last time you used Wheels? | Find out how often the interviewee uses Wheels and when was the most recent time. |
-| Do you remember the process to get a car? | Understand if the interviewee remembers how to request or arrange a ride on Wheels. |
-| What services do you use today for this? | Learn which other transportation services the interviewee currently uses. |
-| What do you dislike about TransMilenio? | Identify what the interviewee dislikes about the public transportation system. |
-| Which criteria matter the most? | Find out which factors are most important to the interviewee when choosing transportation. |
-| What would make you switch from TransMilenio to a Wheels app? | Understand what would convince the interviewee to change from public transport to Wheels. |
-| What would a perfect system look like for you? | Learn the interviewee’s idea of an ideal transportation system for going to the university. |
+<table>
+  <tr>
+    <th>Phase of Questioning</th>
+    <th>Question</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td rowspan="3">General Curiosity</td>
+    <td>1. Tell me about yourself and your daily life using Wheels.</td>
+    <td>Learn about the interviewee and understand her general experience using Wheels in daily life.</td>
+  </tr>
+  <tr>
+    <td>2. When was the last time you used Wheels?</td>
+    <td>Find out how often the interviewee uses Wheels and when was the most recent time.</td>
+  </tr>
+  <tr>
+    <td>3. What services do you use today for this?</td>
+    <td>Learn which other transportation services the interviewee currently uses.</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Focused Curiosity</td>
+    <td>4. Do you remember the process to get a car?</td>
+    <td>Understand if the interviewee remembers how to request or arrange a ride on Wheels.</td>
+  </tr>
+  <tr>
+    <td>5. What do you dislike about TransMilenio?</td>
+    <td>Identify what the interviewee dislikes about the public transportation system.</td>
+  </tr>
+  <tr>
+    <td>6. Which criteria matter the most?</td>
+    <td>Find out which factors are most important to the interviewee when choosing transportation.</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Confrontational Curiosity</td>
+    <td>7. What would make you switch from TransMilenio to a Wheels app?</td>
+    <td>Understand what would convince the interviewee to change from public transport to Wheels.</td>
+  </tr>
+  <tr>
+    <td>8. What would a perfect system look like for you?</td>
+    <td>Learn the interviewee’s idea of an ideal transportation system for going to the university.</td>
+  </tr>
+</table>
+
 
 
 
