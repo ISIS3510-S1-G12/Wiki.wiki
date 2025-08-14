@@ -17,7 +17,7 @@
 
 ## 2. Interviews deliverables
 
-In this section, you will find each member’s interview structure, supporting evidence, summary, and four complete situations.
+In this section, you will find each member’s interview structure, supporting evidence, summary, and four complete situations (points 2, 3, and 4, respectively).
 
 <details>
 <summary><h2>Gabriela Escobar</h2></summary>
