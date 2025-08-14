@@ -315,7 +315,15 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 ### Summary
 
+https://github.com/user-attachments/assets/3ec00c78-052b-4fea-99ba-0affba6af019
+
+
+
+
 ### Full interview
+
+
+
 </details>
 
 <details>
@@ -480,7 +488,8 @@ From the situations described, it is evident that the main difficulties when par
 
 ## 5. Journey Maps
 ### Carpooling system
-![Manuela's Journey Map ](https://github.com/user-attachments/assets/3b36c6f0-23a4-4d78-baba-953cfa4b8f89)
+
+![Manuela's Journey Map  (1)](https://github.com/user-attachments/assets/8c840126-b360-4e04-9056-8b0a30bcdc25)
 
 ## 6. Brainstorming
 
