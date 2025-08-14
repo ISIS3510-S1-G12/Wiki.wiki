@@ -106,37 +106,49 @@ Contenido
 <details>
 <summary><h3>Gabriela Escobar</h3></summary>
 
-Contenido
+### Summary
+
+### Full interview
+
 </details>
 
 <details>
 <summary><h3>Rodrigo Paz</h3></summary>
 
-Contenido
+### Summary
+
+### Full interview
 </details>
 
 <details>
 <summary><h3>Angelica Ortiz</h3></summary>
 
-Contenido
+### Summary
+
+### Full interview
 </details>
 
 <details>
 <summary><h3>Maria Alejandra Pinzón</h3></summary>
 
-Contenido
+### Summary
+
+### Full interview
 </details>
 
 <details>
 <summary><h3>Daniela Torres</h3></summary>
+### Summary
 
-Contenido
+### Full interview
 </details>
 
 <details>
 <summary><h3>Maria Alejandra Londoño</h3></summary>
 
-Contenido
+### Summary
+
+### Full interview
 </details>
 
 ## 4. Situations
