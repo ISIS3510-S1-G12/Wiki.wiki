@@ -229,6 +229,11 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 ### Summary
 
 ### Full interview
+
+https://github.com/user-attachments/assets/16251086-fc92-4447-89ec-2e535cca164f
+
+### Full Transcript
+
 </details>
 
 ## 4. Situations
