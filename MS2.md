@@ -110,8 +110,110 @@ Contenido
 
 <details>
 <summary><h3>Daniela Torres</h3></summary>
+This interview is about learning how the participant parks at the universit, what she likes and dislikes, and what could make her choose parking instead of other transportation options.
 
-Contenido
+<table>
+  <tr>
+    <th>Phase of Questioning</th>
+    <th>Question</th>
+    <th>Purpose</th>
+  </tr>
+<tr>
+    <td rowspan="1">Opening & Consent</td>
+    <td>1. Now tell me a bit about yourself and your daily life in the university. 
+</td>
+    <td>This question was made in order to get to know more about the interviewee's life and how this problem affects their daily routine. </td>
+  </tr>
+  <tr>
+    <td rowspan="3">General Curiosity</td>
+    <td>2. Last time you parked at the university, how did it all start? Walk me through step-by-step. 
+</td>
+    <td>This question helps understand what the interviewee has to do in order to solve this problem in their daily life. 
+
+</td>
+  </tr>
+  <tr>
+    <td>3. Which part took you the most time? Why?
+</td>
+    <td>This helps identify which part of the problem has the greatest impact on their life and time, and guides the app’s focus toward fixing it.
+</td>
+  </tr>
+  <tr>
+    <td>4. What went especially well or poorly? What caused that?</td>
+    <td>The question helps clarify what’s currently working and what needs improvement, so we can determine where to focus our efforts.</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Focused Curiosity</td>
+    <td>5.   What are the consequences when it happens? (time, cost, risk, impact on others)
+</td>
+    <td>This helps clarify how the problem affects the interviewee’s life, so the app can help them avoid those impacts.
+</td>
+  </tr>
+  <tr>
+    <td>6. What did you try before? What worked/didn’t work and why?
+</td>
+    <td>This question helps reveal which solutions the interviewee has tried before, so we can avoid repeating approaches that didn’t work as intended.
+</td>
+  </tr>
+  <tr>
+    <td>7. Which criteria matter the most?</td>
+    <td>Find out which factors are most important to the interviewee when choosing transportation.</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Confrontational Curiosity</td>
+    <td>8. Some people mention that Parking at the University of Los Andes is a big issue for students and makes them not want to bring their car to the university; does this resonate with you? When yes/when no? 
+</td>
+    <td>This question helps test one of the hypotheses while also revealing whether the interviewee sees it as a problem in their life or simply as something they’ve grown accustomed to.
+</td>
+  </tr>
+  <tr>
+    <td>9. What would have to be true for this statement to be useful for you? If there is a way to know where to park more students would bring their car and be able to find a parking spot easily. 
+</td>
+    <td>This question helps test the second hypothesis while also revealing whether the proposed solution would be effective.
+</td>
+  </tr>
+<tr>
+    <td>10. If parking at the university would be easier, how would you act right now? 
+
+</td>
+    <td>This helps determine the impact a solution would have on the interviewee’s life. 
+
+</td>
+  </tr>
+<tr>
+    <td rowspan="3">Wrap-up</td>
+    <td>11. If this worked perfectly for you, how would you notice? 
+
+</td>
+    <td>This question helps uncover the specific features, qualities, or outcomes the interviewee would want in the solution, providing clearer guidance for its design and development.
+
+</td>
+  </tr>
+
+<tr>
+    <td>12. Today, what tools do you use? What do you like/dislike? 
+
+</td>
+    <td>This helps identify the current solutions available on the market and compare them with what the interviewee would value most in a solution.
+ 
+
+</td>
+  </tr>
+
+<tr>
+    <td>13. What would make you switch? 
+
+
+</td>
+    <td>This helps determine which attributes the app should have to encourage users to switch from their current solutions.
+
+
+</td>
+  </tr>
+
+
+
+</table>
 </details>
 
 <details>
