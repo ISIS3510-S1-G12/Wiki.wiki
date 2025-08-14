@@ -268,7 +268,14 @@ Contenido
 <details>
 <summary><h3>Maria Alejandra Pinzón</h3></summary>
 
-Contenido
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| Arriving at the university and finding no available spots in the usual parking lot | The interviewee arrived at 8 a.m. and entered the usual parking lot, only to realize there were no available spaces. | He quickly noticed the parking lot was full, felt stressed, and decided to leave to find another option. | It was rush hour, many vehicles were arriving at the same time, and demand exceeded capacity. | A 24-year-old master's student in Systems and Computer Engineering who rides a motorcycle three times a week to campus. |
+| Having to use an alternative parking lot | After leaving the university parking lot, he had to search for another parking option nearby. | He drove to another parking lot and paid more than usual for the day. | His main parking lot was full, and he had an urgent meeting, so he had no time to look for cheaper alternatives. | Same student, under time pressure due to work responsibilities. |
+| Experiencing stress and frustration due to delays | The search for parking made him late for a work meeting. | He felt stressed and frustrated about wasting time and paying extra money. | Being late could affect his work responsibilities, and he perceived the delay as avoidable if there had been real-time availability info. | Same student, balancing academic and work commitments. |
+| Considering improvements like real-time information and booking | He expressed interest in an app to check availability, compare prices, and book a space. | He explained he would use it through his motorcycle’s CarPlay for convenience. | He wants to avoid wasting time and money, and prefers making decisions before arriving. | Same student, tech-savvy, looking for practical digital solutions. |
+
+
 </details>
 
 <details>
