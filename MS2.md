@@ -18,75 +18,76 @@
 ## 2. Interviews structure
 
 <details>
-<summary><h2>Gabriela Escobar</h2></summary>
+<summary><h3>Gabriela Escobar</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Rodrigo Paz</h2></summary>
+<summary><h3>Rodrigo Paz</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Angelica Ortiz</h2></summary>
+<summary><h3>Angelica Ortiz</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Maria Alejandra Pinzón</h2></summary>
+<summary><h3>Maria Alejandra Pinzón</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Daniela Torres</h2></summary>
+<summary><h3>Daniela Torres</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Maria Alejandra Londoño</h2></summary>
+<summary><h3>Maria Alejandra Londoño</h3></summary>
 
 Contenido
 </details>
+
 
 ## 3. Interviews supporting evidence and Summary
 
 <details>
-<summary><h2>Gabriela Escobar</h2></summary>
+<summary><h3>Gabriela Escobar</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Rodrigo Paz</h2></summary>
+<summary><h3>Rodrigo Paz</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Angelica Ortiz</h2></summary>
+<summary><h3>Angelica Ortiz</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Maria Alejandra Pinzón</h2></summary>
+<summary><h3>Maria Alejandra Pinzón</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Daniela Torres</h2></summary>
+<summary><h3>Daniela Torres</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Maria Alejandra Londoño</h2></summary>
+<summary><h3>Maria Alejandra Londoño</h3></summary>
 
 Contenido
 </details>
@@ -94,40 +95,41 @@ Contenido
 ## 4. Situations
 
 <details>
-<summary><h2>Gabriela Escobar</h2></summary>
+<summary><h3>Gabriela Escobar</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Rodrigo Paz</h2></summary>
+<summary><h3>Rodrigo Paz</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Angelica Ortiz</h2></summary>
+<summary><h3>Angelica Ortiz</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Maria Alejandra Pinzón</h2></summary>
+<summary><h3>Maria Alejandra Pinzón</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Daniela Torres</h2></summary>
+<summary><h3>Daniela Torres</h3></summary>
 
 Contenido
 </details>
 
 <details>
-<summary><h2>Maria Alejandra Londoño</h2></summary>
+<summary><h3>Maria Alejandra Londoño</h3></summary>
 
 Contenido
 </details>
+
 
 ## 5. Journey Maps
 
