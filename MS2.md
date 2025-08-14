@@ -210,7 +210,6 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 ### Full interview
 
 
-
 <details>
 <summary><h3>Daniela Torres</h3></summary>
 ### Summary
