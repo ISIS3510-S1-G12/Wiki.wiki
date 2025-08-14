@@ -117,7 +117,16 @@ Contenido
 <details>
 <summary><h3>Maria Alejandra Londoño</h3></summary>
 
-Contenido
+| Phase of Questioning| Question | Purpose |
+|---------------------|----------|---------|
+| Introduction and Consent| 1. Good Morning thanks for your time, what's your name? <br> 2. I will briefly ask questions and your experience is what matters. Do we have your permission to record? |Establish rapport, explain the context of the interview, and obtain permission to record.|
+| Background Information| 3. tell me a bit about yourself and your daily life related to eating around the university| Understand the interviewee’s profile and general experience with the interaction with the gastronomic offer around the university and experience |
+|Initial Adoption| 4. how do you usually get your meals during the day? <br> 5. you get lunch in the university like in a restaurant or something?|Learn about the interviewee's general eating habits and where they usually get their meals during the day.  |
+|Current Usage & Preferences| 6. Right now you said that’s the way of transportation that you use the most, isn’t it?| Learn about current habits, reliance on the service, and comparison with alternatives. |
+|Pain Points & Challenges| 7. What could you change about the Wheels system for it to improve? <br> 8. Would you say these issues could be caused by unprofessional communication? | Identify problems and frustrations with the current system and their possible causes. |
+|Root Cause Exploration| 9. Do you think using an unprofessional medium like WhatsApp could be the cause of the problem?| Dig deeper into the reasons behind the identified problems. |
+|Desired Improvements & Requirements| 10. What would have to be true for a Wheels app to exist and be useful to you? <br> 11. What other functionalities could encourage you to use it more than the current system? | Gather ideas for features that could improve the experience or encourage adoption of a new solution. |
+|Wrap-Up| 12. Okay, thank you, Manu.| Thank the participant and close the interview on a positive note.|
 </details>
 
 
