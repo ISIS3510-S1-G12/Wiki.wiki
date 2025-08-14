@@ -18,38 +18,37 @@
 ## 2. Interviews structure
 
 <details>
-<summary>Gabriela Escobar</summary>
+<summary><h2>Gabriela Escobar</h2></summary>
 
 Contenido
 </details>
 
 <details>
-<summary>Rodrigo Paz</summary>
+<summary><h2>Rodrigo Paz</h2></summary>
 
 Contenido
 </details>
 
 <details>
-<summary>Angelica Ortiz</summary>
+<summary><h2>Angelica Ortiz</h2></summary>
 
 Contenido
 </details>
 
 <details>
-<summary>Maria Alejandra Pinzón</summary>
+<summary><h2>Maria Alejandra Pinzón</h2></summary>
 
 Contenido
 </details>
 
 <details>
-<summary>Daniela Torres</summary>
+<summary><h2>Daniela Torres</h2></summary>
 
 Contenido
 </details>
 
 <details>
-<summary>Maria Alejandra Londoño</summary>
+<summary><h2>Maria Alejandra Londoño</h2></summary>
 
-Contenido del sexto.
+Contenido
 </details>
-
