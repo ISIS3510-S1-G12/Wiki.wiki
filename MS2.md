@@ -515,10 +515,9 @@ From the situations described, it is evident that the main difficulties when par
 
 ## 5. Journey Maps
 ### Carpooling system
+<img src="https://github.com/user-attachments/assets/8c840126-b360-4e04-9056-8b0a30bcdc25" alt="Manuela's Journey Map" width= 1200>
 
-![Manuela's Journey Map  (1)](https://github.com/user-attachments/assets/8c840126-b360-4e04-9056-8b0a30bcdc25)
-
-<img src="https://github.com/user-attachments/assets/8c840126-b360-4e04-9056-8b0a30bcdc25" alt="Manuela's Journey Map" width= 1000>
+### Gastronomic offer
 
 ## 6. Brainstorming
 
