@@ -271,11 +271,11 @@ Contenido
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
 | 1 | Arrived at the university at 8 a.m. and found no available spaces in the usual parking lot. | Quickly realized the lot was full, felt stressed, and decided to leave to look for another option. | It was rush hour, with many vehicles arriving at the same time, exceeding the parking capacity. | 24-year-old master's student in Systems and Computer Engineering, rides a motorcycle to campus three times a week. |
-| 2 | Left the university parking lot and searched for an alternative parking location nearby. | Drove to another parking lot and ended up paying more than the usual daily rate. | The main parking lot was full and there was an urgent meeting, leaving no time to compare prices. | Same student, under time pressure due to work responsibilities. |
-| 3 | Was late to a work meeting because of time spent looking for parking. | Felt stressed and frustrated about wasting time and paying extra money. | Being late could negatively impact work duties, and the delay seemed avoidable with real-time availability info. | Same student, balancing academic and work commitments. |
-| 4 | Considered using an app to check parking availability, compare prices, and book a space. | Mentioned willingness to use it via motorcycle’s CarPlay for convenience. | Wants to save time and money, and make decisions before arriving on campus. | Same student, tech-savvy, interested in digital solutions. |
+| 2 | Left the university parking lot and searched for an alternative parking location nearby. | Drove to another parking lot and ended up paying more than the usual daily rate. | The main parking lot was full and there was an urgent meeting, leaving no time to compare prices. | Student under time pressure due to work responsibilities. |
+| 3 | Was late to a work meeting because of time spent looking for parking. | Felt stressed and frustrated about wasting time and paying extra money. | Being late could negatively impact work duties, and the delay seemed avoidable with real-time availability info. | Student balancing academic and work commitments. |
+| 4 | Considered using an app to check parking availability, compare prices, and book a space. | Mentioned willingness to use it via motorcycle’s CarPlay for convenience. | Wants to save time and money, and make decisions before arriving on campus. | Student interested in digital solutions. |
 
-
+From the situations described, it is evident that the main difficulties when parking at the university are related to high demand during peak hours, lack of real-time availability information, and the absence of an easy way to compare alternative parking options. These issues lead to stress, wasted time, and higher costs for the user, especially when under time pressure due to academic or work responsibilities. The interviewee shows openness to adopting a digital solution, such a mobile application, that could provide real-time information, pricing comparisons, and booking capabilities, suggesting that technology could significantly improve both efficiency and user satisfaction.
 
 </details>
 
