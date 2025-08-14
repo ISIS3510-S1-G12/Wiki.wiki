@@ -19,8 +19,8 @@
 
 <details>
 <summary><h3>Gabriela Escobar</h3></summary>
-| Phase of Questioning       | Question                                                                                                   | Purpose |
-|----------------------------|-----------------------------------------------------------------------------------------------------------|---------|
+| Phase of Questioning| Question | Purpose |
+|---------------------|----------|---------|
 | **Introduction and Consent** | 1. Hi, what's your name? <br> 2. As part of the mobile app class, we are making some interviews and we want to get your permission to record it. Is that okay? | Establish rapport, explain the context of the interview, and obtain permission to record. |
 | **Background Information**  | 3. Can you tell me a bit about yourself and your experience with Wheels?                                  | Understand the interviewee’s profile and general experience with the service. |
 | **Initial Adoption**        | 4. How did you start using Wheels? <br> 5. How did you know of it?                                         | Explore how the interviewee first discovered and started using the service. |
