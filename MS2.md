@@ -531,6 +531,8 @@ In each quadrant, you will find "post-its" containing the ideas generated during
 ### Gastronomic offer 
 <img width="1136" height="874" alt="Brand Positioning Map Whiteboard (3)" src="https://github.com/user-attachments/assets/0e520760-9e4d-4847-8398-0812dcffd547" />
 
+### Original Brainstorming result
+<img width="1294" height="902" alt="Captura de pantalla 2025-08-14 151519" src="https://github.com/user-attachments/assets/03a1bd50-c168-4239-acff-1c7e28019c39" />
 
 
 ## 7. Video
