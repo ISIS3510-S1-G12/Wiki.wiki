@@ -521,7 +521,7 @@ From the situations described, it is evident that the main difficulties when par
 ## 6. Brainstorming
 
 ### Carpooling system
-<img width="1800" height="900" alt="Brand Positioning Map Whiteboard (1)" src="https://github.com/user-attachments/assets/ded8310f-d0a5-4734-862d-c59c6a4117b9" />
+<img width="2271" height="1747" alt="Brand Positioning Map Whiteboard (1)" src="https://github.com/user-attachments/assets/ded8310f-d0a5-4734-862d-c59c6a4117b9" />
 
 ### Parking lot
 <img width="2271" height="1701" alt="Brand Positioning Map Whiteboard (2)" src="https://github.com/user-attachments/assets/aa37474d-6575-476e-b352-83fff6e2952a" />
