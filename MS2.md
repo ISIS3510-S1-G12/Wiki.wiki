@@ -201,6 +201,7 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 <details>
 <summary><h3>Maria Alejandra Pinzón</h3></summary>
+
 ### Summary
 
 ### Full interview
