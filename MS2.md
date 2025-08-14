@@ -308,6 +308,11 @@ SPEAKER_01: You're welcome!<br>
 
 ### Summary
 
+
+https://github.com/user-attachments/assets/cc17e8de-7e11-469b-859d-2d2b9f7bfb14
+
+
+
 ### Full interview
 
 https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
