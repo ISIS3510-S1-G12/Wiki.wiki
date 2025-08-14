@@ -4,7 +4,6 @@
 
 <h1 align="center">✨ Mobile App Development Wiki ✨</h1>
 
----
 
 ## Sprints:
 
