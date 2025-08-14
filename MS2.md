@@ -527,7 +527,7 @@ In each quadrant, you will find "post-its" containing the ideas generated during
 
 
 ### Carpooling system
-<img width="1135" height="874" alt="Brand Positioning Map Whiteboard (2)" src="https://github.com/user-attachments/assets/c9c1116c-df27-4881-a6e3-f5013c1407dd" />
+<img src="https://github.com/user-attachments/assets/c9c1116c-df27-4881-a6e3-f5013c1407dd" alt="Brand Positioning Map Whiteboard (2)" width="700" />
 
 ### Parking lot
 <img width="1135" height="874" alt="Brand Positioning Map Whiteboard (3)" src="https://github.com/user-attachments/assets/0be6a6bd-9ae6-428f-beeb-d9b05df9625d" />
