@@ -95,7 +95,17 @@ Contenido
 <details>
 <summary><h3>Maria Alejandra Pinzón</h3></summary>
 
-Contenido
+| Phase of Questioning | Question | Purpose |
+|---|---|---|
+| **Introduction and Consent** | 1. Hi. Thank you for taking the time for this interview. This isn’t a quiz or anything — I just want to hear about your experience parking at the University and how you usually go about it, so we can learn from it.<br>2. Do I have your permission to record the audio of this interview for academic purposes within the course? | Establish rapport, explain the interview context, and obtain permission to record. |
+| **Background Information** | 3. Can you tell me a bit about yourself and your daily life at the university? | Understand the interviewee’s profile and general context. |
+| **Initial Adoption** | 4. How do you usually get to the university on the days you attend?<br>5. Do you live near or far from the university?<br>6. How important is it for you to use your motorcycle, and therefore the parking lot, when you come to the university? | Explore the interviewee’s transportation method, distance to campus, and the relevance of parking use. |
+| **Current Usage & Preferences** | 7. Think about the last time you tried to park at the university. How was it?<br> 8. How did you feel during the entire process? | Learn about current habits, difficulties, and the emotional experience during the parking process. |
+| **Root Cause Exploration** | 9. Some students say that not having real-time information is the biggest issue. Does that sound true for you? In what situations?<br>10. Others say that long waiting times are the most frustrating part. What’s your take? | Validate hypotheses about the main causes of dissatisfaction and confirm whether they align with the interviewee’s experience. |
+| **Desired Improvements & Requirements** | 11. If there was an app showing real-time availability and letting you book a spot, what would it need to have for you to actually use it? | Gather ideas for functionalities that would improve the experience or encourage the use of a tech solution. |
+| **Wrap-Up** | 19. Thanks a lot for sharing your time and experience. This has been really helpful. | Thank the participant and close the interview on a positive note. |
+
+
 </details>
 
 <details>
