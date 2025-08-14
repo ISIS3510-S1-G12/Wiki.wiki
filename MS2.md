@@ -165,7 +165,19 @@ Contenido
 <details>
 <summary><h3>Rodrigo Paz</h3></summary>
 
-Contenido
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | The user sends a ride request through Wheels, but none of the available drivers respond. | She waits for several minutes, checking her phone repeatedly and looking frustrated. | Possibly because there are not enough active drivers nearby, or the route is not attractive for them. Could also be due to app inefficiency in matching requests. | Young female university student, using the app from her phone, possibly in a public place or on campus.
+2 | The user is traveling on public transport (e.g., TransMilenio) and feels insecure. | She stays alert, holding her belongings tightly, and avoids eye contact with others. | Because of past incidents, overcrowding, or the presence of suspicious individuals, leading to a feeling of vulnerability. | Young female university student, commuting between home and university using public transport.
+3 | The user uses transportation apps that display the real-time location of the vehicle. | She opens the app, checks the map frequently, and feels more confident about when the vehicle will arrive. | Because seeing the exact location reduces uncertainty, allows better time management, and increases her feeling of safety. | Young female university student, familiar with technology, regularly using public transport apps.
+4 | The user tries to use Wheels but finds the process complicated. | She navigates through the app with hesitation, appears confused, and sometimes gives up. | Because the interface is less intuitive, lacks features like real-time tracking, and may require more steps to request a ride. | Young female university student, smartphone user, comparing Wheels with other transportation apps she already uses.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 </details>
 
 <details>
