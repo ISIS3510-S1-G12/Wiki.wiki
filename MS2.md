@@ -27,14 +27,15 @@ Contenido
 <summary><h3>Rodrigo Paz</h3></summary>
 | Question | Purpose |
 |----------|---------|
-| Tell me about yourself and your daily life using wheels. | Learn about the interviewee and understand her general experience using Wheels in daily life. |
-| When was the last time you used wheels? | Identify the frequency and most recent use of the service. |
-| Do you remember the process to get a car? | Explore whether the user remembers the typical process for getting a ride on Wheels. |
-| What services do you use today for this? | Learn about alternative transportation services the user currently uses. |
-| What do you dislike about Transmilenio? | Identify negative aspects of the public transportation system. |
-| Which criteria matter the most?| Prioritize the criteria the user values most when choosing transportation. |
-| What would make you switch from Transmilenio to a wheels app? | Identify conditions required for the user to switch from public transport to Wheels. |
-| What would perfect system look like for you? | Explore the user’s vision of an ideal transportation system for commuting to the university. |
+| Tell me about yourself and your daily life using Wheels. | Learn about the interviewee and understand her general experience using Wheels in daily life. |
+| When was the last time you used Wheels? | Find out how often the interviewee uses Wheels and when was the most recent time. |
+| Do you remember the process to get a car? | Understand if the interviewee remembers how to request or arrange a ride on Wheels. |
+| What services do you use today for this? | Learn which other transportation services the interviewee currently uses. |
+| What do you dislike about TransMilenio? | Identify what the interviewee dislikes about the public transportation system. |
+| Which criteria matter the most? | Find out which factors are most important to the interviewee when choosing transportation. |
+| What would make you switch from TransMilenio to a Wheels app? | Understand what would convince the interviewee to change from public transport to Wheels. |
+| What would a perfect system look like for you? | Learn the interviewee’s idea of an ideal transportation system for going to the university. |
+
 
 
 </details>
