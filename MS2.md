@@ -338,9 +338,9 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 https://github.com/user-attachments/assets/3ec00c78-052b-4fea-99ba-0affba6af019
 
 
-
-
 ### Full interview
+
+[full-interview-parking.mp3](https://github.com/user-attachments/files/21794090/full-interview-parking.mp3)
 
 
 
