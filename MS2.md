@@ -560,6 +560,8 @@ María and Daniela were responsible for the parking problem interviews. Like the
 
 Angélica worked on the food waste issue. She identified it as important because several restaurants and food companies throw away food that cannot be sold the next day. She also noted that selling these products could benefit both restaurants and people looking for discounted food. However, the interviews highlighted a major challenge: sanitation and the need to handle this aspect carefully in collaboration with restaurants.
 
+... falta acá un párrafo
+
 When the group met to brainstorm, the ideas became more defined—quite the opposite of what we initially expected. We began by generating potential solutions for each problem and mapping them on a Cartesian plane, where the x-axis measured how easy or ambitious the solution was, and the y-axis measured how good or hard the idea was to implement. Overall, the solutions were based on the specific needs we had identified for each problem.
 
 While we were enthusiastic about the carpooling system solutions—especially since we are users ourselves—we realized that for it to work as intended, without being mediocre or failing like previous attempts, we would need to develop a highly complex and comprehensive app. Aware of the time and effort this would require, and determined to deliver a high-quality product, we decided to discard this option. We then moved on to the parking problem, agreeing that the most effective solution would involve installing sensors in each parking spot—an approach that would be very ambitious.
