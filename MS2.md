@@ -549,4 +549,23 @@ The following map contains the previous ideas and classifies them based on their
 
 </details>
 
+<details>
+<summary><h3>Brainstorming explanation</h3></summary>
+
+Before conducting the interviews or the brainstorming session, the problem that most caught our attention was the carpooling system. We thought it would be a good idea to develop an application for the existing carpooling system at Los Andes, Wheels. This initial idea was the reason why we conducted two interviews and created a journey map focused on this problem. We considered parking issues as the next most likely option, followed by food waste, and finally the gastronomic offer.
+
+Rodrigo and Gabriela were responsible for the carpooling system interviews. They soon realized that this would be a very challenging option. While the current platform where the system operates is indeed problematic, there have been previous attempts to create an app for Wheels, none of which were successful. To get users to switch from the current system to a new app, it would have to be flawless. Moreover, interviewees mentioned severe issues that are beyond control, such as last-minute cancellations when drivers decide to pick up friends instead. Despite this, they still considered the idea potentially manageable.
+
+María and Daniela were responsible for the parking problem interviews. Like the first team, they found that while this is a genuine issue that impacts students, solving it through an app would require real-time updates from each parking lot. They concluded that this could be too complex to implement but suggested exploring other creative ideas with the group.
+
+Angélica worked on the food waste issue. She identified it as important because several restaurants and food companies throw away food that cannot be sold the next day. She also noted that selling these products could benefit both restaurants and people looking for discounted food. However, the interviews highlighted a major challenge: sanitation and the need to handle this aspect carefully in collaboration with restaurants.
+
+When the group met to brainstorm, the ideas became more defined—quite the opposite of what we initially expected. We began by generating potential solutions for each problem and mapping them on a Cartesian plane, where the x-axis measured how easy or ambitious the solution was, and the y-axis measured how good or hard the idea was to implement. Overall, the solutions were based on the specific needs we had identified for each problem.
+
+While we were enthusiastic about the carpooling system solutions—especially since we are users ourselves—we realized that for it to work as intended, without being mediocre or failing like previous attempts, we would need to develop a highly complex and comprehensive app. Aware of the time and effort this would require, and determined to deliver a high-quality product, we decided to discard this option. We then moved on to the parking problem, agreeing that the most effective solution would involve installing sensors in each parking spot—an approach that would be very ambitious.
+
+Next, we considered the gastronomic offer problem. We discovered that we could generate practical, high-impact solutions that would be feasible to implement and beneficial to the university community. This led us to select the gastronomic offer as our final focus, as it offered the right balance between impact, feasibility, and alignment with user needs identified during the interviews and journey mapping process.
+
+</details>
+
 ## 7. Video
