@@ -342,6 +342,79 @@ https://github.com/user-attachments/assets/3ec00c78-052b-4fea-99ba-0affba6af019
 
 [full-interview-parking.mp3](https://github.com/user-attachments/files/21794090/full-interview-parking.mp3)
 
+### Full transcript
+
+**Interview Transcript – Parking at the University**
+
+**Interviewer (Maria Alejandra Pinzon):**  
+Hi, I'm Maria Alejandra Pinzon. Thank you for taking the time for this interview. This isn't a quiz or anything. I just want to hear about your experience parking at the university and how you usually go about it, so we can learn from it. Do I have your permission to record the audio of this interview for academic purposes within the course?  
+
+**Interviewee (Juan Sebastian):**  
+Hi, Maria. I'm Juan Sebastian. Yes, you have the permission.  
+
+**Interviewer:**  
+Great. Let's start with something simple. First, can you tell me a bit about yourself and your daily life at the university?  
+
+**Interviewee:**  
+OK. I'm 24 years old. I'm finishing my Magister in Systems and Computer Engineering. And I like to go to the university so I can work there. And I go three times per week, Monday, Wednesday, and Friday.  
+
+**Interviewer:**  
+Perfect. And about it, how do you usually get to university those days?  
+
+**Interviewee:**  
+I use my motorcycle. I have a motorcycle since last year.  
+
+**Interviewer:**  
+OK, now it's important to know, do you live far or near from the university?  
+
+**Interviewee:**  
+I live far from the university.  
+
+**Interviewer:**  
+Okay, and thinking about your motorcycle, how important is for you to use your motorcycle and therefore use the parking lot when you come to university?  
+
+**Interviewee:**  
+It's so important to me because I live so far and when I'm using the motorcycle I spend really, really less time than if I rather use a car or a public transport method. And so it's crucial for me.  
+
+**Interviewer:**  
+OK. Now let's go back to a specific moment. Think about the last time you tried to park at the university. How was it?  
+
+**Interviewee:**  
+It was at 8 a.m. And it's a difficult time to park because it's when everybody is in their vehicle trying to get to university. And specifically when I entered to the parking lot, I figured out that there wasn't a lot for me. So I had to go out from the parking where I have been using it for a year at least and go to another parking lot, but I had to spend more money to pay another one than the money I would have paid for my parking lot.  
+
+**Interviewer:**  
+Okay, and about that situation, how did you feel during that entire process?  
+
+**Interviewee:**  
+I felt so stressful because I was late for a meeting of my job. I not only study but I also have a job and I was late and I had to find another one, and then at night pay so much more than I usually pay and that was free.  
+
+**Interviewer:**  
+And just to understand your options, have you ever tried going to a different parking lot or using alternative transport?  
+
+**Interviewee:**  
+Yes, I have thought to go to another parking lot but I don't know where and how much I would spend compared to the current parking lot that I have been using for the last year. I think that I'm wasting too much money than I would have paid in another one, so I would like to find another less expensive. And I have heard about the opportunity to pay a monthly payment, so I would be interested to know that information without going to the parking lots because I have no time to go there. About the alternative annual transport, I refuse to use TransMilenio, that's why I bought a motorcycle.  
+
+**Interviewer:**  
+Okay, I'd like to check a couple of things we've heard from other students. First, some students said that not having real-time information is the biggest issue. Does that sound true for you? And in what situations?  
+
+**Interviewee:**  
+Yes, it would be really, really useful to have real-time information. So one could go to the available parking lot instead of a full one and not waste time that could be better used when I’m related to class or to work.  
+
+**Interviewer:**  
+Okay. And other students say that long waiting times are the most frustrating part. What's your take?  
+
+**Interviewee:**  
+Yes, the most frustrating part is the uncertainty of not knowing where to go or which parking lots are available. I agree, and I would add that situation.  
+
+**Interviewer:**  
+And finally, if there was an option with real-time availability and letting you book a spot, what would it need to have for you to actually use it?  
+
+**Interviewee:**  
+I think that a real-time application would be so useful in a lot of cases. The first one, as I told you, I would like to change my parking lot, but I don't know the prices of the other parking lots around the university. So it would be very helpful. And in the specific situation when the parking lot that one is using is not available, it would be useful to find the cheaper one nearest to that current location. I have a CarPlay in my motorcycle, so I would use that application because I can use applications within that screen. And it would be useful to open that application and put the current location of the available parking lot into my CarPlay.  
+
+**Interviewer:**  
+OK, thanks a lot for sharing your time and experience. This has been really helpful.  
+
 
 
 </details>
