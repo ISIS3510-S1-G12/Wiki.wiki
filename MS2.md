@@ -89,9 +89,6 @@ This interview is about learning how the participant uses Wheels and other ways 
 <details>
 <summary><h3>Angelica Ortiz</h3></summary>
 
-# Interview Guide – Food Waste in Bogotá
-
-
 | Phase of Questioning | Question | Purpose |
 |---|---|---|
 | **Introduction and Consent** | 1. Hi, I’m Angelica, thanks for your time. With this interview, we want to understand how you interact with leftover or unsold food, or if you have purchased it before.<br>2. Do we have your permission to record? | Create a friendly atmosphere, explain the goal of the interview, and obtain consent to record. |
