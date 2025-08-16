@@ -317,6 +317,60 @@ https://github.com/user-attachments/assets/cc17e8de-7e11-469b-859d-2d2b9f7bfb14
 
 https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
+
+### Full transcript
+
+Rodrigo (Interviewer):
+Thank you for your time. This is not is for you and we want to understand how you use Wheels. And with your permission, we will record this interview to take notes. Okay. So, first of all, tell me about yourself and your daily life using Wheels.
+
+Juliana (Interviewee):
+Okay, so, um. My name is Juliana. I'm in sixth semester of Global Studies. Well, I don't use Wheels frequently because it is really, for me, very difficult to use. Some of the people don’t respond or take too long to respond, and that makes me really mad. So I don't really use it. I prefer finding another way to go, well, to come here to the university.
+
+Rodrigo:
+Okay, uh, so when was the last time you used Wheels?
+
+Juliana:
+Whoa. The last time I used Wheels, I think it was in… like six months ago. I don't really use it that frequently.
+
+Rodrigo:
+Okay, so maybe you remember the step-by-step process, like to get a car and that.
+
+Juliana:
+Yeah, well, you respond to a message on a WhatsApp group, and you tell them like: “Hi, do you have free space?” And they tell you yes or no, and where do you want to be picked up.
+
+Rodrigo:
+Okay. What services do you use today for this?
+
+Juliana:
+Well, it would be like I use TransMilenio a lot, and I have a lot of apps where I can see where the bus is going or when it is arriving in real time. So it is really useful. And I think Wheels needs that—like an app where you can see the location in real time for Wheels to arrive and you know how much time you need for you to arrive to the pickup point.
+
+Rodrigo:
+Okay, what do you dislike about TransMilenio?
+
+Juliana:
+Oh, that it is really full, and sometimes insecure.
+
+Rodrigo:
+Okay… I want to say, between the options, which criteria matter the most? Like money, time, waiting time?
+
+Juliana:
+I think waiting time, comfort, and availability. I don’t think money is a lot, because 5,000 pesos is really cheap for you to go to the university. Wheels can be very comfortable, and sometimes you arrive faster than in TransMilenio or any public transportation.
+
+Rodrigo:
+Okay, and what would make you switch from TransMilenio to Wheels, for example?
+
+Juliana:
+Well, maybe if the distance for me to arrive to the pickup point is less than to TransMilenio. Because I live nearby a TransMilenio station, so for me it’s easier to arrive there than to another pickup point.
+
+Rodrigo:
+What would a perfect system look like for you in this area, like transportation to the university?
+
+Juliana:
+I think it needs to have live locations in real time. It has to be easier to use, very easy. It has to have a lot of users because I know there have been some attempts for Wheels to be an app, but not many users use it. So, yeah, many users.
+
+Rodrigo:
+Okay, thank you very much for your time.
+
 </details>
 
 <details>
