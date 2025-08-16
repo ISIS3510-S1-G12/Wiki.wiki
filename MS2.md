@@ -824,3 +824,7 @@ Next, we considered the gastronomic offer problem. We discovered that we could g
 
 https://github.com/user-attachments/assets/5130ca7a-c363-4fb0-9951-e44ab62b5aa0
 
+### Prototype:
+
+https://www.figma.com/design/34PtfsVrmVc3eFkCTQDyeb/Prototipo-oferta-Gastron%C3%B3mica?node-id=0-1&t=XHjPYJwMW8rMBxkI-1
+
