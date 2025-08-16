@@ -387,7 +387,114 @@ https://github.com/user-attachments/assets/23873f00-58aa-486d-8c95-e6998a6462a1
 
 [Complete_interview.mp3](https://github.com/user-attachments/files/21806630/Complete_interview.mp3)
 
+### Full transcript
+**Interviewer:**  
+Hi, I'm Angelica, thanks for your time. With this interview we want to understand how you interact with leftover or unsold food or if you have purchased it in any time. So I want to ask you, do we have permission to record?  
 
+**Interviewee:**  
+Yes, of course.  
+
+**Interviewer:**  
+Okay, so now tell me a bit about yourself and your daily life related to food purchase.  
+
+**Interviewee:**  
+Okay, so my name is María José. This is my seventh semester in the university, Universidad de los Andes.  
+
+**Interviewer:**  
+How is your daily life related to food purchase? With food purchase?  
+
+**Interviewee:**  
+I don't buy food that often. I think I like more to cook than to buy food. So, like, I mean, when I'm at university, sometimes I have to buy my lunch, for example, so then, okay, so I do a purchase. But otherwise, I like to cook.  
+
+**Interviewer:**  
+Okay, so you usually decide to cook. I have a question, do you use delivery?  
+
+**Interviewee:**  
+No, like, not at all. I mean, it has to be a very extreme situation in which I decide to ask for a delivery.  
+
+**Interviewer:**  
+Okay, at what times do you usually eat lunch and dinner?  
+
+**Interviewee:**  
+Lunch, like about 11:30 and 1 p.m., more or less, and dinner, like 7 p.m.  
+
+**Interviewer:**  
+Okay, so for you, how important it is to find affordable food during the day? If you have to buy here at the university or in your house, if you have to find, like, a delivery thing?  
+
+**Interviewee:**  
+No, excuse me, can you repeat the question?  
+
+**Interviewer:**  
+How important is it for you to find affordable food during the day?  
+
+**Interviewee:**  
+No, it is very important, because I think I mostly like vegetables, and it is awesome, because you go to, I don't know, Carulla to buy vegetables, so I make my, I cook my own salad, and it is, like, relatively, it is not that, how do I say it? It doesn't cost that much as if a restaurant sells it to you.  
+
+**Interviewer:**  
+Okay, so the reason that you mostly cook in your house is because it's a little bit cheaper?  
+
+**Interviewee:**  
+Yes, yeah, that's the word.  
+
+**Interviewer:**  
+So, have you ever found out that, at the end of the day, some companies of food, like Dunkin' Donuts, they throw away the food?  
+
+**Interviewee:**  
+I think that's, I mean, I know they can't sell that food for some sanitary reasons, but, on the other hand, I think that food waste is a very big problem, because, you know, I mean, unfortunately, all my life, food has been always, like, accessible in my family, but I know people, some people are starving, so it's like, I don't know, it's a problem. It's important to manage that problem.  
+
+**Interviewer:**  
+So, yeah, do you think it is possible to buy it, not that it's going to be food waste, but the food, like, normally in bakeries, they cannot use the food that is made another day, so you would think that it could be a great idea to sell those, like, those products of the bakery at the end of the day with discount or something like that?  
+
+**Interviewee:**  
+Yeah, I would, I think, I mean, I don't consume that, like, bakery products so often, but I think they are tasty for many people, like, my mom, she loves pastries and all of that stuff, and also my sisters, and I know they would love, for example, like, cinnamon rolls, they would absolutely love if they could buy cinnamon rolls, like, at the same day and at a discount price.  
+
+**Interviewer:**  
+Okay, yeah, we could see this not only in bakeries, but in other type of foods, like, the ones that you like. Also, do you have, like, any idea or strategy on how this could happen, like, that could affect you?  
+
+**Interviewee:**  
+Like, that could affect me? It's like, as I told you, I don't usually buy food, but I know my family would be, like, it would be an advantage for them, because sometimes when it's, like, dinner time, it's like, oh, so now what do we cook? And so, I mean, if there was the possibility of purchasing some food at discount that they do like, it will solve not only, like, the food waste problem, but also what I cook now.  
+
+**Interviewer:**  
+Okay, so for your family, it would be important to access to this type of food in terms of saving money and to know what to cook and what to eat.  
+
+**Interviewee:**  
+Yeah, also in terms of saving money, also.  
+
+**Interviewer:**  
+Okay. Also, yeah. Have you ever gotten food near, like, closing time or that is left over in, like, in discount or you have never?  
+
+**Interviewee:**  
+No, I think I have never.  
+
+**Interviewer:**  
+Okay, so we have heard that some students say they notice food waste, but rarely act about it. So, does that sound true for you? Or you think that they try to not waste food?  
+
+**Interviewee:**  
+I think it depends. It depends on the person you're asking. It depends. I think it depends very, very much, like, in the context of the person you're asking, because I've met some people that are, like, super aware of the food wasting. So, they're, like, they always, like, try to eat what they cook or what they have in their plates. And I know some other people that's, like, I don't like it. Throw it away.  
+
+**Interviewer:**  
+Okay, so you see that some people, like, think it's important to don't have food waste. And so, okay. So, I would like to think. You think there, if there is the opportunity and easy access to have, like, leftover food, does this fit to your case? Like, if you have the opportunity to have it, you will purchase it?  
+
+**Interviewee:**  
+Like, yes, but not for me, like, not for myself, but for my, like, my mother and my sisters, yes, and I will share that idea with them and I, and I, I think they will like that idea, but, like, for me, not that much.  
+
+**Interviewer:**  
+Okay, and related to that, will the main factor to purchase this type of product will be the price or to help to the food waste?  
+
+**Interviewee:**  
+I think both, both are important, like, yeah, yeah, both are, like, equally important.  
+
+**Interviewer:**  
+Okay, finally, if tomorrow there was an app that you would use and in there you could get leftover food easily, what would be different in your day?  
+
+**Interviewee:**  
+What would be different in my day? Maybe, maybe a Friday that you, it's like the end of the week and you just like to rest and, for example, on Fridays, I have to cook the dinner for my sisters and my mom, so it will be nice to, like, if I had the option, like, to contribute not only to the food waste, but also, like, give something different for the dinner to my mom and my sisters and something that I know it's, it's tasty and there is some discounts, so it's, like, pretty nice, it will be pretty nice.  
+
+**Interviewer:**  
+Okay, thank you for sharing your time and experience.  
+
+**Interviewee:**  
+Okay, bye.  
 
 </details>
 
