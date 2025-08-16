@@ -324,8 +324,15 @@ https://github.com/user-attachments/assets/028c6a9e-91b3-4786-9ed5-f9c47eecac17
 
 ### Summary
 
+
+https://github.com/user-attachments/assets/23873f00-58aa-486d-8c95-e6998a6462a1
+
+
+
 ### Full interview
-[Majooooo.mp3](https://github.com/user-attachments/files/21779298/Majooooo.mp3)
+
+[Complete_interview.mp3](https://github.com/user-attachments/files/21806630/Complete_interview.mp3)
+
 
 
 </details>
