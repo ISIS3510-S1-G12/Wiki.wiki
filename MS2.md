@@ -760,6 +760,10 @@ From the situations described, it is evident that the main difficulties when par
 
 ### Gastronomic offer
 
+<img width="1200" alt="Customer Journey Map Brainstorm Whiteboard in Blue Pink Green Grey Spaced Color Blocks Style (1)" src="https://github.com/user-attachments/assets/228133c7-44df-4879-8c39-655b0277dbf4" />
+
+
+
 ## 6. Brainstorming
 
 In each quadrant, you will find "post-its" containing the ideas generated during the brainstorming process. If the ideas are related to a phone characteristic (e.g., camera), they will be on the same post-it; otherwise, they will be on a separate post-it that contains the most of the ideas.
