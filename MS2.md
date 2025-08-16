@@ -700,10 +700,10 @@ Contenido
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 | Talked about her daily eating habits and explained she usually cooks at home. | Mentioned that cooking is cheaper and allows her to eat more vegetables. | She wants to save money and maintain healthy eating habits. | University students in their seventh semester who live with their families and know how to cook. |
-| 2 | Recalled noticing that bakeries and restaurants often throw away unsold food. | Acknowledged sanitary rules but believes selling it at a discount would benefit many people. | They think it would reduce waste and make tasty products accessible to more people. | Students aware of food waste issues and concerned about food accessibility. |
-| 3 | Said they would not buy leftover food for themselves but would for their families. | Explained that sometimes families don’t know what to cook for dinner, and this could help. | Would save time, add variety to meals, and reduce waste. | Students who share cooking responsibilities at home with family members who enjoy pastries and bakery goods. |
-| 4 | Reflected on the main factors influencing leftover food purchases. | Stated that price and environmental impact are equally important. | Look for solutions that combine saving money and reducing food waste. | Students who are conscious consumers, valuing both economic and environmental factors. |
+| 1 | Talked about her daily eating habits and explained she usually cooks at home. | Mentioned that cooking is cheaper and allows her to eat more vegetables. | She wants to save money and maintain healthy eating habits. | Students who know how to cook and like to do it. |
+| 2 | Recalled noticing that bakeries and restaurants often throw away unsold food at the end of the day. | Acknowledged sanitary rules but believes selling it at a discount would benefit many people. | She thinks it would reduce waste and make some products accessible to more people. | Students aware of food waste issues. |
+| 3 | Said they would not buy leftover food for themselves but would for their families. | Explained that sometimes families don’t know what to cook for dinner, and this could help. | Would save time, add variety to meals, and reduce waste. | Students who cook at home for their family members who different types of food. |
+| 4 | Reflected on the main factors influencing leftover food purchases. | Said that price and environmental impact are equally important. | Look for solutions that combine saving money and reducing food waste. | Students who are conscious consumers, valuing both economic and environmental factors. |
 
 
 </details>
