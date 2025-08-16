@@ -817,3 +817,6 @@ Next, we considered the gastronomic offer problem. We discovered that we could g
 </details>
 
 ## 7. Video
+
+https://github.com/user-attachments/assets/5130ca7a-c363-4fb0-9951-e44ab62b5aa0
+
