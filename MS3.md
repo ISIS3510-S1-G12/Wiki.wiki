@@ -54,6 +54,26 @@ Next, we considered the gastronomic offer problem. We discovered that we could g
 
 <summary><h3>From Divergence to Convergence</h3></summary>
 
+Each team member conducted interviews and created initial mappings to explore these problems in depth. This divergent stage allowed us to expand our understanding of users’ pain points, needs, and expectations, without committing to a single idea too early.
+
+Carpooling (Wheels): Initially attractive since many of us are users, but we discovered through interviews that while there are clear frustrations, the solution would require a highly complex, flawless app. Prior attempts had failed, and user behaviors (e.g., cancellations, drivers prioritizing friends) created challenges beyond our control.
+
+Parking: Recognized as a real issue, but interview insights showed that an effective solution would demand real-time updates from parking lots, requiring expensive infrastructure (e.g., sensors). While impactful, it was too ambitious for the project’s scope.
+
+Food waste: Valuable for sustainability, but interviews revealed barriers regarding sanitation and restaurant collaboration. Implementation would require regulatory and health compliance beyond our resources.
+
+Gastronomic offer: Interviews highlighted that students lack a centralized way to explore food options around campus. Participants mentioned eating at the same restaurants repeatedly out of habit or lack of information, and expressed willingness to try new places if information were easily available. This solution appeared feasible, impactful, and well aligned with student needs.
+
+Once we moved into the convergent strategy, we systematically compared our options. We brainstormed solutions and mapped them on a Cartesian plane:
+
+X-axis: feasibility (easy vs. ambitious).
+
+Y-axis: impact (minor vs. major).
+
+This exercise revealed that while carpooling and parking were impactful, their feasibility was low. Food waste had potential but faced external constraints. The gastronomic offer problem, however, stood out as a balanced opportunity—it was achievable within the scope of the project, had strong demand from students, and could generate direct, tangible benefits for both users and small businesses around campus.
+
+Thus, we converged on the gastronomic offer as our final problem to address. This decision balanced ambition with feasibility, ensuring we could design a solution that was not only innovative but also realistic to implement. The outcome was a prototype draft centered on centralizing gastronomic information to promote healthier habits, save time and money, and support local establishments.
+
 </details>
 
 ## 2. Problem descriptions and the decision
