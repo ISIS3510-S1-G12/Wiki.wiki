@@ -48,3 +48,5 @@ While we were enthusiastic about the carpooling system solutions—especially si
 Next, we considered the gastronomic offer problem. We discovered that we could generate practical, high-impact solutions that would be feasible to implement and beneficial to the university community. This led us to select the gastronomic offer as our final focus, as it offered the right balance between impact, feasibility, and alignment with user needs identified during the interviews and journey mapping process. With the solutions, we created the draf for the prototype. 
 
 ![Imagen de WhatsApp 2025-08-15 a las 07 37 18_10899d80](https://github.com/user-attachments/assets/70801b57-40d6-45e4-8dff-e9034db23df9)
+
+### From Divergence to Convergence
