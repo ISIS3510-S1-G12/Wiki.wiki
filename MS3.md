@@ -50,4 +50,4 @@ Next, we considered the gastronomic offer problem. We discovered that we could g
 ![Imagen de WhatsApp 2025-08-15 a las 07 37 18_10899d80](https://github.com/user-attachments/assets/70801b57-40d6-45e4-8dff-e9034db23df9)
 </details>
 
-### From Divergence to Convergence
+## 2. From Divergence to Convergence
