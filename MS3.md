@@ -55,3 +55,5 @@ Next, we considered the gastronomic offer problem. We discovered that we could g
 <summary><h3>From Divergence to Convergence</h3></summary>
 
 </details>
+
+## 2. Problem descriptions and the decision
