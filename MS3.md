@@ -64,11 +64,6 @@ Food waste: Valuable for sustainability, but interviews revealed barriers regard
 
 Gastronomic offer: Interviews highlighted that students lack a centralized way to explore food options around campus. Participants mentioned eating at the same restaurants repeatedly out of habit or lack of information, and expressed willingness to try new places if information were easily available. This solution appeared feasible, impactful, and well aligned with student needs.
 
-Once we moved into the convergent strategy, we systematically compared our options. We brainstormed solutions and mapped them on a Cartesian plane:
-
-X-axis: feasibility (easy vs. ambitious).
-
-Y-axis: impact (minor vs. major).
 
 This exercise revealed that while carpooling and parking were impactful, their feasibility was low. Food waste had potential but faced external constraints. The gastronomic offer problem, however, stood out as a balanced opportunity—it was achievable within the scope of the project, had strong demand from students, and could generate direct, tangible benefits for both users and small businesses around campus.
 
