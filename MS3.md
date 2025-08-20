@@ -1,1 +1,50 @@
-Inicio
+## 1. Brainstorming
+
+In each quadrant, you will find "post-its" containing the ideas generated during the brainstorming process. If the ideas are related to a phone characteristic (e.g., camera), they will be on the same post-it; otherwise, they will be on a separate post-it that contains the most of the ideas.
+
+<details>
+<summary><h3>Brainstorming maps</h3></summary>
+
+
+### Carpooling system
+<img src="https://github.com/user-attachments/assets/c9c1116c-df27-4881-a6e3-f5013c1407dd" alt="Brand Positioning Map Whiteboard (2)" width="700" />
+
+### Parking lot
+<img src="https://github.com/user-attachments/assets/0be6a6bd-9ae6-428f-beeb-d9b05df9625d" alt="Brand Positioning Map Whiteboard (3)" width="700" />
+
+
+### Gastronomic offer 
+<img src="https://github.com/user-attachments/assets/c9ed30c6-39b2-4f9e-9f84-61f4f42ff253" alt="Brand Positioning Map Whiteboard (4)" width="700" />
+
+
+### Impact vs Effort
+The following map contains the previous ideas and classifies them based on their effort to implement and their possible impact. Note that the ideas for the carpooling, Parking lot and Gastronomic offer problems will be in the yellow, green and blue post-its, respectively.
+<img alt="Brand Positioning Map Whiteboard (5)" src="https://github.com/user-attachments/assets/941311ef-534b-4bc3-b430-57f5e710915f" width ="900" />
+
+
+
+### Original Brainstorming result
+<img width="900" alt="Original Brainstorming" src="https://github.com/user-attachments/assets/03a1bd50-c168-4239-acff-1c7e28019c39" />
+
+</details>
+
+<details>
+<summary><h3>Brainstorming explanation</h3></summary>
+
+Before conducting the interviews or the brainstorming session, the problem that most caught our attention was the carpooling system. We thought it would be a good idea to develop an application for the existing carpooling system at Los Andes, Wheels. This initial idea was the reason why we conducted two interviews and created a journey map focused on this problem. We considered parking issues as the next most likely option, followed by food waste, and finally the gastronomic offer.
+
+Rodrigo and Gabriela were responsible for the carpooling system interviews. They soon realized that this would be a very challenging option. While the current platform where the system operates is indeed problematic, there have been previous attempts to create an app for Wheels, none of which were successful. To get users to switch from the current system to a new app, it would have to be flawless. Moreover, interviewees mentioned severe issues that are beyond control, such as last-minute cancellations when drivers decide to pick up friends instead. Despite this, they still considered the idea potentially manageable.
+
+María and Daniela were responsible for the parking problem interviews. Like the first team, they found that while this is a genuine issue that impacts students, solving it through an app would require real-time updates from each parking lot. They concluded that this could be too complex to implement but suggested exploring other creative ideas with the group.
+
+Angélica worked on the food waste issue. She identified it as important because several restaurants and food companies throw away food that cannot be sold the next day. She also noted that selling these products could benefit both restaurants and people looking for discounted food. However, the interviews highlighted a major challenge: sanitation and the need to handle this aspect carefully in collaboration with restaurants.
+
+María Alejandra worked on the university gastronomic offer issue. She identified it as important because, although there are many places to eat breakfast, lunch, snacks, desserts, or drink coffee around the university, there is no single platform or space to access all this information. She also noted that centralizing this offer could help students discover new places, increase variety in their diet, and support the growth of small establishments. The interviews revealed a promising opportunity: students are open to trying new places if information is easily accessible, which could lead to healthier eating habits, better time management, and more equitable support for local businesses.
+
+When the group met to brainstorm, the ideas became more defined—quite the opposite of what we initially expected. We began by generating potential solutions for each problem and mapping them on a Cartesian plane, where the x-axis measured how easy or ambitious the solution was, and the y-axis measured how good or hard the idea was to implement. Overall, the solutions were based on the specific needs we had identified for each problem.
+
+While we were enthusiastic about the carpooling system solutions—especially since we are users ourselves—we realized that for it to work as intended, without being mediocre or failing like previous attempts, we would need to develop a highly complex and comprehensive app. Aware of the time and effort this would require, and determined to deliver a high-quality product, we decided to discard this option. We then moved on to the parking problem, agreeing that the most effective solution would involve installing sensors in each parking spot—an approach that would be very ambitious.
+
+Next, we considered the gastronomic offer problem. We discovered that we could generate practical, high-impact solutions that would be feasible to implement and beneficial to the university community. This led us to select the gastronomic offer as our final focus, as it offered the right balance between impact, feasibility, and alignment with user needs identified during the interviews and journey mapping process. With the solutions, we created the draf for the prototype. 
+
+![Imagen de WhatsApp 2025-08-15 a las 07 37 18_10899d80](https://github.com/user-attachments/assets/70801b57-40d6-45e4-8dff-e9034db23df9)
