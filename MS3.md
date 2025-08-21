@@ -96,8 +96,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <summary><h3>Empathy map 3- Master Student </h3></summary>
 
-<img width="627" height="752" alt="Captura de pantalla 2025-08-21 134323" src="https://github.com/user-attachments/assets/6e9a04e6-ef17-48f3-a8ac-fbe7bcde510f" />
-
+<img width="841" height="890" alt="Captura de pantalla 2025-08-21 134750" src="https://github.com/user-attachments/assets/bd985298-1117-4eed-a9a0-7326bc28ed2b" />
 
 </details>
 
