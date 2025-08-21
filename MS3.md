@@ -85,7 +85,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <details>
 
-<summary><h3>Empathy map 1- Professor Santiago Liñares </h3></summary>
+<summary><h3>Empathy map 2- Professor Santiago Liñares </h3></summary>
 
 <img width="784" height="809" alt="Captura de pantalla 2025-08-21 134601" src="https://github.com/user-attachments/assets/f7065cec-6521-4571-9045-9ca37c662633" />
 
@@ -94,7 +94,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <details>
 
-<summary><h3>Empathy map 1- Master Student </h3></summary>
+<summary><h3>Empathy map 3- Master Student </h3></summary>
 
 <img width="627" height="752" alt="Captura de pantalla 2025-08-21 134323" src="https://github.com/user-attachments/assets/6e9a04e6-ef17-48f3-a8ac-fbe7bcde510f" />
 
