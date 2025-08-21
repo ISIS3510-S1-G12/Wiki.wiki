@@ -72,3 +72,17 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 </details>
 
 ## 2. Problem descriptions and the decision
+
+## 3. Solution description
+
+## 4. 5 Empathy maps
+<details>
+<summary><h3>Empathy map 1- Student 7th Semester </h3></summary>
+
+<img width="700" height="700" alt="Empathy map Template_2025-08-21_17-14-33 pdf" src="https://github.com/user-attachments/assets/e4d1b3f9-db5f-4468-a57c-201296c84e34" />
+
+</details>
+
+## 5. 3 Personas
+
+
