@@ -85,7 +85,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <details>
 
-<summary><h3>Empathy map 2- Professor Santiago Liñares </h3></summary>
+<summary><h3>Empathy map 2- Professor/Alumni </h3></summary>
 
 <img width="784" height="809" alt="Captura de pantalla 2025-08-21 134601" src="https://github.com/user-attachments/assets/f7065cec-6521-4571-9045-9ca37c662633" />
 
