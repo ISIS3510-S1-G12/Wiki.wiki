@@ -71,7 +71,13 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 </details>
 
-## 2. Problem descriptions and the decision
+## 2. Desicion Process
+
+In our project we applied the Design Thinking process, moving from divergence to convergence. During the divergent phase, each team member conducted interviews and created mappings around different problems: carpooling (Wheels), parking, food waste, and the gastronomic offer. This stage expanded our understanding of user frustrations and needs without committing to a single idea too early.
+
+To converge, we used the Scenarios technique from the ideation phase. For each problem, we envisioned how a solution would work in practice, considering what users would need to do, the resources required, and the challenges involved. Through this exercise, we realized that carpooling and parking, although impactful, demanded complex systems that exceeded our resources. Food waste was also valuable, but sanitation and regulation made it difficult to manage within the project. In contrast, the gastronomic offer scenario proved both realistic and beneficial: students expressed that they often repeated the same restaurants due to lack of information, but would be willing to try new options if there was a centralized platform.
+
+By comparing scenarios, we were able to converge on the gastronomic offer as the idea for the semester. This choice balanced feasibility and impact, ensuring that our prototype would address a validated user need while being achievable within our scope.
 
 
 ## 3. Empathy maps
