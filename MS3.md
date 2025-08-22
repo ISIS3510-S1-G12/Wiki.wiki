@@ -106,7 +106,10 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <details>
 <summary><h3>Empathy map 4- Students 1st Semester </h3></summary>
-[Empathy map - Freshman student_2025-08-22_01-46-41.pdf](https://github.com/user-attachments/files/21928934/Empathy.map.-.Freshman.student_2025-08-22_01-46-41.pdf)
+
+<img width="700" height="800" alt="Empathy map - Freshman student_2025-08-22_02-52-35" src="https://github.com/user-attachments/assets/41ad8e65-cf91-455c-a871-af263b551015" />
+
+
 <h4>By: Gabriela Escobar </h4>
 
 </details>
@@ -124,6 +127,6 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <details>
 <summary><h3>Persona 2- Freshman Student</h3></summary>
 
-<img width="800" height="800" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
+<img width="800" height="900" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
 
 </details>
