@@ -73,7 +73,98 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 ## 2. Problem descriptions and the decision
 
-## 3. Solution description: SUMAQ
+
+## 3. Empathy maps
+<details>
+<summary><h3>Empathy map 1- Student 7th Semester </h3></summary>
+
+<img width="700" height="700" alt="Empathy map Template_2025-08-21_17-14-33 pdf" src="https://github.com/user-attachments/assets/e4d1b3f9-db5f-4468-a57c-201296c84e34" />
+
+<h4>By: Daniela Torres</h4>
+
+</details>
+
+<details>
+
+<summary><h3>Empathy map 2- Professor/Alumni </h3></summary>
+
+<img width="963" height="847" alt="Captura de pantalla 2025-08-21 204958" src="https://github.com/user-attachments/assets/77b99981-614d-4850-a003-3957b5cdb282" />
+<h4>By: Angélica Ortiz and María Alejandra Londoño</h4>
+
+</details>
+
+<details>
+
+<summary><h3>Empathy map 3- Master Student </h3></summary>
+
+<img width="819" height="803" alt="Captura de pantalla 2025-08-21 204921" src="https://github.com/user-attachments/assets/a8455c00-ce09-42dd-bc60-a3c6e34bf33f" />
+<h4>By: María Alejandra Pinzón </h4>
+
+
+</details>
+
+<details>
+<summary><h3>Empathy map 4- Students 1st Semester </h3></summary>
+
+<img width="700" height="800" alt="Empathy map - Freshman student_2025-08-22_02-52-35" src="https://github.com/user-attachments/assets/41ad8e65-cf91-455c-a871-af263b551015" />
+
+
+<h4>By: Gabriela Escobar </h4>
+
+</details>
+
+<details>
+<summary><h3>Empathy map 5- Exchange student </h3></summary>
+
+<img width="700" height="700" alt="Empathy map 1_2025-08-22_12-32-09" src="https://github.com/user-attachments/assets/cbf68909-4d1f-4326-a908-03725d890eb4" />
+
+
+<h4>By: Rodrigo Paz </h4>
+
+</details>
+
+## 4. Personas
+
+<details>
+
+<summary><h3>Persona 1- Advanced Student</h3></summary>
+
+<img width="800" height="800" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
+
+<h4>By: Daniela Torres </h4>
+
+</details>
+
+<details>
+<summary><h3>Persona 2- Freshman Student</h3></summary>
+
+<img width="950" height="1000" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
+
+<h4>By: Gabriela Escobar </h4>
+
+</details>
+
+<details>
+<summary><h3>Persona 3- Professor/Alummni</h3></summary>
+<img width="950" height="1000" alt="PersonaProfesor drawio (1)" src="https://github.com/user-attachments/assets/c706970f-6609-44f8-915f-7ee35b0a7afb" />
+
+
+
+<h4>By: Angelica Ortiz </h4>
+
+</details>
+
+<details>
+<summary><h3>Persona 4- Exchange student</h3></summary>
+
+<img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
+
+<h4>By: Rodrigo Paz </h4>
+
+
+</details>
+
+## 5. Solution description: SUMAQ
 
 
 <p align="center">
@@ -133,93 +224,3 @@ The application has two main entry points: **User** and **Restaurant**.
 ---
 
 This solution is feasible within the scope of the project because it leverages existing mobile technologies (Bluetooth for occupancy sensing, basic databases for menus/offers, and chatbot integration for recommendations) without requiring expensive physical infrastructure. It creates a direct and tangible impact by improving the daily eating experience of students and supporting local businesses at Uniandes. 
-
-## 4. Empathy maps
-<details>
-<summary><h3>Empathy map 1- Student 7th Semester </h3></summary>
-
-<img width="700" height="700" alt="Empathy map Template_2025-08-21_17-14-33 pdf" src="https://github.com/user-attachments/assets/e4d1b3f9-db5f-4468-a57c-201296c84e34" />
-
-<h4>By: Daniela Torres</h4>
-
-</details>
-
-<details>
-
-<summary><h3>Empathy map 2- Professor/Alumni </h3></summary>
-
-<img width="963" height="847" alt="Captura de pantalla 2025-08-21 204958" src="https://github.com/user-attachments/assets/77b99981-614d-4850-a003-3957b5cdb282" />
-<h4>By: Angélica Ortiz and María Alejandra Londoño</h4>
-
-</details>
-
-<details>
-
-<summary><h3>Empathy map 3- Master Student </h3></summary>
-
-<img width="819" height="803" alt="Captura de pantalla 2025-08-21 204921" src="https://github.com/user-attachments/assets/a8455c00-ce09-42dd-bc60-a3c6e34bf33f" />
-<h4>By: María Alejandra Pinzón </h4>
-
-
-</details>
-
-<details>
-<summary><h3>Empathy map 4- Students 1st Semester </h3></summary>
-
-<img width="700" height="800" alt="Empathy map - Freshman student_2025-08-22_02-52-35" src="https://github.com/user-attachments/assets/41ad8e65-cf91-455c-a871-af263b551015" />
-
-
-<h4>By: Gabriela Escobar </h4>
-
-</details>
-
-<details>
-<summary><h3>Empathy map 5- Exchange student </h3></summary>
-
-<img width="700" height="700" alt="Empathy map 1_2025-08-22_12-32-09" src="https://github.com/user-attachments/assets/cbf68909-4d1f-4326-a908-03725d890eb4" />
-
-
-<h4>By: Rodrigo Paz </h4>
-
-</details>
-
-## 5. Personas
-
-<details>
-
-<summary><h3>Persona 1- Advanced Student</h3></summary>
-
-<img width="800" height="800" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
-
-<h4>By: Daniela Torres </h4>
-
-</details>
-
-<details>
-<summary><h3>Persona 2- Freshman Student</h3></summary>
-
-<img width="950" height="1000" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
-
-<h4>By: Gabriela Escobar </h4>
-
-</details>
-
-<details>
-<summary><h3>Persona 3- Professor/Alummni</h3></summary>
-<img width="950" height="1000" alt="PersonaProfesor drawio (1)" src="https://github.com/user-attachments/assets/c706970f-6609-44f8-915f-7ee35b0a7afb" />
-
-
-
-<h4>By: Angelica Ortiz </h4>
-
-</details>
-
-<details>
-<summary><h3>Persona 4- Exchange student</h3></summary>
-
-<img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
-
-<h4>By: Rodrigo Paz </h4>
-
-
-</details>
