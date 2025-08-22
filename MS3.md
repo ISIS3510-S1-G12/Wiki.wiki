@@ -81,6 +81,8 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <img width="700" height="700" alt="Empathy map Template_2025-08-21_17-14-33 pdf" src="https://github.com/user-attachments/assets/e4d1b3f9-db5f-4468-a57c-201296c84e34" />
 
+<h4>By: Daniela Torres</h4>
+
 </details>
 
 <details>
@@ -88,6 +90,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <summary><h3>Empathy map 2- Professor/Alumni </h3></summary>
 
 <img width="963" height="847" alt="Captura de pantalla 2025-08-21 204958" src="https://github.com/user-attachments/assets/77b99981-614d-4850-a003-3957b5cdb282" />
+<h4>By: Angélica Ortiz and María Alejandra Londoño</h4>
 
 </details>
 
@@ -96,10 +99,17 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <summary><h3>Empathy map 3- Master Student </h3></summary>
 
 <img width="819" height="803" alt="Captura de pantalla 2025-08-21 204921" src="https://github.com/user-attachments/assets/a8455c00-ce09-42dd-bc60-a3c6e34bf33f" />
+<h4>By: María Alejandra Pinzón </h4>
 
 
 </details>
 
+<details>
+<summary><h3>Empathy map 4- Students 1st Semester </h3></summary>
+[Empathy map - Freshman student_2025-08-22_01-46-41.pdf](https://github.com/user-attachments/files/21928934/Empathy.map.-.Freshman.student_2025-08-22_01-46-41.pdf)
+<h4>By: Gabriela Escobar </h4>
+
+</details>
 
 ## 5. 3 Personas
 
@@ -110,4 +120,5 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <img width="800" height="800" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
 
 </details>
+<img width="1521" height="1636" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
 
