@@ -87,7 +87,8 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <summary><h3>Empathy map 2- Professor/Alumni </h3></summary>
 
-<img width="784" height="809" alt="Captura de pantalla 2025-08-21 134601" src="https://github.com/user-attachments/assets/f7065cec-6521-4571-9045-9ca37c662633" />
+<img width="8601" height="7870" alt="Empathy map Template_2025-08-22_01-42-55" src="https://github.com/user-attachments/assets/d49bd9b9-ecc1-4eb3-9b1a-f4666d2bfb59" />
+
 
 
 </details>
@@ -96,7 +97,8 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 <summary><h3>Empathy map 3- Master Student </h3></summary>
 
-<img width="841" height="890" alt="Captura de pantalla 2025-08-21 134750" src="https://github.com/user-attachments/assets/bd985298-1117-4eed-a9a0-7326bc28ed2b" />
+<img width="8601" height="7870" alt="Copy of Empathy map Template JEJE_2025-08-22_01-43-01" src="https://github.com/user-attachments/assets/6eeb74ff-923f-4fec-b024-340cba21cbab" />
+
 
 </details>
 
