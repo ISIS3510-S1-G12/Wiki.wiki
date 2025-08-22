@@ -71,7 +71,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 </details>
 
-## 2. Desicion Process
+## 2. Decision Process
 
 In our project we applied the Design Thinking process, moving from divergence to convergence. During the divergent phase, each team member conducted interviews and created mappings around different problems: carpooling (Wheels), parking, food waste, and the gastronomic offer. This stage expanded our understanding of user frustrations and needs without committing to a single idea too early.
 
