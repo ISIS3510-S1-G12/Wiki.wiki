@@ -210,7 +210,7 @@ This solution is feasible within the scope of the project because it leverages e
 </details>
 
 <details>
-<summary><h3>Persona 4- Exchange students</h3></summary>
+<summary><h3>Persona 4- Exchange student</h3></summary>
 
 <img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
 
