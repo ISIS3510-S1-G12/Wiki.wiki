@@ -206,8 +206,9 @@ This solution is feasible within the scope of the project because it leverages e
 
 <details>
 <summary><h3>Persona 3- Professor/Alummni</h3></summary>
+<img width="950" height="1000" alt="PersonaProfesor drawio (1)" src="https://github.com/user-attachments/assets/c706970f-6609-44f8-915f-7ee35b0a7afb" />
 
-<img width="950" height="1000" alt="PersonaProfesor drawio" src="https://github.com/user-attachments/assets/aed33d84-1a9f-46f4-8fad-93c1a06f5360" />
+
 
 <h4>By: Angelica Ortiz </h4>
 
