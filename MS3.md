@@ -157,8 +157,9 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <details>
 <summary><h3>Persona 4- Exchange students</h3></summary>
 
-<img width="950" height="1000" alt="PersonaProfesor drawio" src="https://github.com/user-attachments/assets/aed33d84-1a9f-46f4-8fad-93c1a06f5360" />
+<img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
 
 <h4>By: Rodrigo Paz </h4>
+
 
 </details>
