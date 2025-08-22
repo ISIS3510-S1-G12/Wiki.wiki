@@ -73,13 +73,11 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 ## 2. Problem descriptions and the decision
 
-## 3. Solution description
-
-## Solution Description: SUMAQ
+## 3. Solution description: SUMAQ
 
 
 <p align="center">
-  <img width="500" height="500" alt="Diseño sin título (2)"
+  <img width="350" height="350" alt="Diseño sin título (2)"
        src="https://github.com/user-attachments/assets/c584f40b-68a0-4e79-a8c9-0bdfb7ef3778" />
 </p>
 
@@ -112,6 +110,13 @@ The application has two main entry points: **User** and **Restaurant**.
 ---
 
 ###  Restaurant side  
+
+<p align="center">
+  <img width="350" alt="App mobile screen 2" 
+       src="https://github.com/user-attachments/assets/2a771a7a-740e-496a-a0ee-d160e1a11c6a" />
+</p>
+
+
 - **Profile management**: Restaurants can edit their location and busiest hours.  
 - **Navigation bar with three sections**:  
   1. **Menu**: Publish or edit the menu.  
@@ -127,8 +132,7 @@ The application has two main entry points: **User** and **Restaurant**.
 
 ---
 
-This solution is feasible within the scope of the project because it leverages existing mobile technologies (Bluetooth for occupancy sensing, basic databases for menus/offers, and chatbot integration for recommendations) without requiring expensive physical infrastructure. It creates a direct and tangible impact by improving the daily eating experience of students and supporting local businesses at Uniandes.  
-
+This solution is feasible within the scope of the project because it leverages existing mobile technologies (Bluetooth for occupancy sensing, basic databases for menus/offers, and chatbot integration for recommendations) without requiring expensive physical infrastructure. It creates a direct and tangible impact by improving the daily eating experience of students and supporting local businesses at Uniandes. 
 
 ## 4. Empathy maps
 <details>
