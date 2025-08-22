@@ -75,7 +75,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 ## 3. Solution description
 
-## 4. 5 Empathy maps
+## 4. Empathy maps
 <details>
 <summary><h3>Empathy map 1- Student 7th Semester </h3></summary>
 
@@ -114,7 +114,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 </details>
 
-## 5. 3 Personas
+## 5. Personas
 
 <details>
 
