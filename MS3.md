@@ -129,7 +129,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <details>
 <summary><h3>Persona 2- Freshman Student</h3></summary>
 
-<img width="800" height="900" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
+<img width="950" height="1000" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
 
 <h4>By: Gabriela Escobar </h4>
 
