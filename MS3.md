@@ -75,6 +75,61 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 
 ## 3. Solution description
 
+## Solution Description: SUMAQ
+
+
+<p align="center">
+  <img width="500" height="500" alt="Diseño sin título (2)"
+       src="https://github.com/user-attachments/assets/c584f40b-68a0-4e79-a8c9-0bdfb7ef3778" />
+</p>
+
+
+To address the problem of the **gastronomic offer at Uniandes**, we propose a mobile application that centralizes information about restaurants, menus, offers, and real-time conditions on campus and its surroundings. This solution responds directly to the main user pain points identified during interviews: lack of visibility of food options, uncertainty about opening hours, waiting times, and prices, as well as the difficulty of discovering promotions or avoiding repetitive eating habits.  
+
+The application has two main entry points: **User** and **Restaurant**.  
+
+---
+
+###  User side  
+
+<p align="center">
+  <img width="350" alt="App mobile screen" 
+       src="https://github.com/user-attachments/assets/938cbbce-0003-4a9c-b2b7-43a8b6d02d77" />
+</p>
+
+
+
+- **Login/Register**: Students and staff create an account to access personalized features.  
+- **Navigation bar with four sections**:  
+  1. **Home**: Displays available restaurants, active offers, and a campus map with their locations.  
+  2. **Favorites**: Users can save and quickly access their preferred restaurants.  
+  3. **Offers**: Centralized listing of all promotions available across restaurants.  
+  4. **Review History**: A record of all reviews written by the user.  
+- **Profile menu**: Accessible through the user icon, showing favorites, review history, and settings.  
+- **Chatbot assistant**: A tool that collects user data on meals (e.g., where they ate during the week, how much of their budget remains) and provides personalized recommendations to economize or avoid repetition.  
+- **Restaurant details**: Users can see busiest hours (estimated with Bluetooth data from devices) to avoid long queues, as well as menus, reviews, and promotions.  
+
+---
+
+###  Restaurant side  
+- **Profile management**: Restaurants can edit their location and busiest hours.  
+- **Navigation bar with three sections**:  
+  1. **Menu**: Publish or edit the menu.  
+  2. **Offers**: Upload and manage promotions.  
+  3. **Reviews**: Access user reviews and view statistics.  
+- **Real-time information**: Restaurants update their menus, offers, and availability, providing transparency and attracting customers.  
+
+---
+
+###  Value proposition  
+- **For students and staff**: Saves time by providing real-time information on opening hours, waiting times, and offers. Encourages variety, healthier eating, and better budget management.  
+- **For restaurants**: Provides a channel to advertise menus and promotions, monitor customer feedback, and increase visibility among the university community.  
+
+---
+
+This solution is feasible within the scope of the project because it leverages existing mobile technologies (Bluetooth for occupancy sensing, basic databases for menus/offers, and chatbot integration for recommendations) without requiring expensive physical infrastructure. It creates a direct and tangible impact by improving the daily eating experience of students and supporting local businesses at Uniandes.  
+
+
 ## 4. Empathy maps
 <details>
 <summary><h3>Empathy map 1- Student 7th Semester </h3></summary>
