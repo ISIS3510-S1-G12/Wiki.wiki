@@ -106,7 +106,8 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <details>
 
 <summary><h3>Persona 1- Advanced Student</h3></summary>
-<img width="800" height="800" alt="Persona-student drawio" src="https://github.com/user-attachments/assets/7c9660fd-7237-4828-8b12-22b59fc71b1e" />
+
+<img width="1521" height="1636" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
 
 </details>
 
