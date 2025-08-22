@@ -120,5 +120,10 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <img width="800" height="800" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
 
 </details>
-<img width="1521" height="1636" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
 
+<details>
+<summary><h3>Persona 2- Freshman Student</h3></summary>
+
+<img width="800" height="800" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
+
+</details>
