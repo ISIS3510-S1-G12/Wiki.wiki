@@ -117,7 +117,7 @@ Thus, we converged on the gastronomic offer as our final problem to address. Thi
 <details>
 <summary><h3>Empathy map 5- Exchange student </h3></summary>
 
-<img width="700" height="800" alt="Empathy map 1_2025-08-22_12-32-09" src="https://github.com/user-attachments/assets/cbf68909-4d1f-4326-a908-03725d890eb4" />
+<img width="700" height="700" alt="Empathy map 1_2025-08-22_12-32-09" src="https://github.com/user-attachments/assets/cbf68909-4d1f-4326-a908-03725d890eb4" />
 
 
 <h4>By: Rodrigo Paz </h4>
