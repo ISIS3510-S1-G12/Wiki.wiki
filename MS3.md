@@ -152,7 +152,7 @@ By comparing scenarios, we were able to converge on the gastronomic offer as the
 
 <details>
 <summary><h3>Persona 3- Professor/Alummni</h3></summary>
-<img width="950" height="1000" alt="PersonaProfesor drawio (2)" src="https://github.com/user-attachments/assets/60933289-fb0d-44b7-be46-20168afb738b" />
+<img width="950" height="1000" alt="PersonaProfesor drawio (3)" src="https://github.com/user-attachments/assets/f6881725-f5be-4eb6-93a8-91183747deed" />
 
 <h4>By: Angelica Ortiz </h4>
 
