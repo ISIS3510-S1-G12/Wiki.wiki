@@ -1,4 +1,4 @@
-### 1. Problem and Solution
+# 1. Problem and Solution
 
 ### 2. Analytics Persona
 
