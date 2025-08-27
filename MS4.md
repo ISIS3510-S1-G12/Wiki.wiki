@@ -95,6 +95,9 @@ This solution is feasible within the scope of the project because it leverages e
 | I struggle with restaurant opening times and rush hours. | I try to rely on my memory to keep track of schedules and peak times, but I often get it wrong and end up waiting in long lines. | The app shows real-time information on restaurant schedules and estimated occupancy, so you can avoid queues and choose the best time to eat. |
 | I need to find restaurants that offer food for my specific dietary needs. | I usually depend on word of mouth from friends or the university community to learn where I can find those options. | The app provides advanced search queries to filter restaurants according to dietary requirements. |
 | Sometimes I waste time walking around trying to find a place to eat, and it’s not always the closest one. | I walk around campus looking for restaurants, hoping to find something nearby, but I often end up farther than needed. | Context-aware features in the app that allow to quickly find the closest restaurants within walking distance. |
+| I want to take advantage of student discounts and promotions, but I usually don't know which places offer them | I hear about deals from flyers, social media, or friends, but often too late or after they've expired.| The app highlights active student discounts and time-limited promotions, personalized to your preferences and location|
+| I need to plan my meals during busy academic weeks, but I don't know in advance what's available. | I try to remember menus or check restaurant boards last minute, but it wastes time and makes it hard to plan.| The app provides digital menus and lets yo pre-plan meals or set reminders for preferred times to eat. |
+
 
 
 ## 4. Context Canvas
