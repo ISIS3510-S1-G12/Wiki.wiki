@@ -89,12 +89,13 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## 3. Problems-Alternatives-Solutions
 
-|Problem|Alternative| Solution|
-|----|-----------|-----------|
-|Challenges in finding places to eat within a limited budget|Relying on word of mouth from friends and the university community for affordable options|A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on the user’s remaining weekly budget and available promotions.|
-|Difficulties with restaurant opening times and crowding|Relying on memory to keep track of restaurant hours and rush times|The app shows real-time information on restaurant schedules and estimated occupancy (using Bluetooth data), allowing users to avoid long queues and choose the best time to eat.|
-|Difficulties finding places that offer foods with specific diets in mind|Relying on word of mouth from friends and the university community for finding places|Advanced search querys in order to filter according to dietary needs|
-|Problems finding the nearest restaurants to me|Walk around to try and find a restaurant that might not be the closest one|Context aware featutes where the apps finds the closest restaurants in walking distance.|
+| Problem | Alternatives | Solution |
+|---------|--------------|----------|
+| “I need a way to find places to eat within my limited budget.” | “I usually rely on word of mouth from friends and the university community to hear about affordable options.” | “A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on my remaining weekly budget and available promotions.” |
+| “I struggle with restaurant opening times and rush hours.” | “I try to rely on my memory to keep track of schedules and peak times, but I often get it wrong and end up waiting in long lines.” | “The app shows me real-time information on restaurant schedules and estimated occupancy, so I can avoid queues and choose the best time to eat.” |
+| “I need to find restaurants that offer food for my specific dietary needs.” | “I usually depend on word of mouth from friends or the university community to learn where I can find those options.” | “The app provides advanced search queries so I can filter restaurants according to my dietary requirements.” |
+| “Sometimes I waste time walking around trying to find a place to eat, and it’s not always the closest one.” | “I walk around campus looking for restaurants, hoping to find something nearby, but I often end up farther than needed.” | “Context-aware features in the app allow me to quickly find the closest restaurants within walking distance.” |
+
 
 ## 4. Context Canvas
 
