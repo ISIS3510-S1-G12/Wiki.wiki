@@ -89,6 +89,10 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## 3. Problems-Alternative-Solutions
 
+|Problem|Alternative Solutions|
+|----|-----------|
+|Challenges in finding places to eat within a limited budget|Relying on word of mouth from friends and the university community for affordable options|
+
 ## 4. Context Canvas
 
 ## 5. Business Questions
