@@ -89,7 +89,7 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## 3. Problems-Alternatives-Solutions
 
-| Problem | Alternatives | Solution |
+| Problem | Alternative | Solution |
 |---------|--------------|----------|
 | I need a way to find places to eat within my limited budget. | I usually rely on word of mouth from friends and the university community to hear about affordable options. | A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on youe remaining weekly budget and available promotions. |
 | I struggle with restaurant opening times and rush hours. | I try to rely on my memory to keep track of schedules and peak times, but I often get it wrong and end up waiting in long lines. | The app shows real-time information on restaurant schedules and estimated occupancy, so you can avoid queues and choose the best time to eat. |
