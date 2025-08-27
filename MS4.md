@@ -1,6 +1,34 @@
 ## 1. Problem and Solution
 
-## Solution description: SUMAQ
+###  Problem description: Gastronomic offer at Uniandes  
+
+<p align="center">  
+  <img width="350" height="350" alt="Problem illustration"  
+       src="https://github.com/user-attachments/assets/3e5b8caa-9ef2-40a8-b6a4-fb72a6c9e0af" />  
+</p>  
+
+The **daily eating experience at Uniandes** presents several pain points for students and staff. Despite the wide gastronomic offer available both on and around campus, users often face **limited visibility, lack of updated information, and long waiting times**. These issues make the process of deciding where and what to eat inefficient, repetitive, and costly.  
+
+During interviews and observations, the following key problems were identified:  
+
+- **Lack of centralized information**: Menus, promotions, and opening hours are scattered across social media or word of mouth, making it hard to compare options.  
+- **Uncertainty in real-time conditions**: Users cannot easily know if a restaurant is open, crowded, or has promotions available at a given moment.  
+- **Monotony and poor variety**: Many students repeat the same food choices due to lack of visibility of alternatives.  
+- **Budget management difficulties**: Without clear access to prices and deals, it is challenging to make cost-effective decisions.  
+- **Limited visibility for restaurants**: Local businesses struggle to communicate offers or updates quickly to the university community.  
+
+---
+
+### Impact on users  
+- **Students and staff**: Waste valuable time searching for options, waiting in queues, or overspending. The lack of variety can also negatively affect their health and overall eating satisfaction.  
+- **Restaurants**: Miss opportunities to attract customers, promote deals, and differentiate themselves from competitors.  
+
+---
+
+The problem is therefore **not the absence of food options**, but rather the **inefficiency in accessing and managing information** about them. Addressing this gap would significantly improve the daily routines of the Uniandes community while strengthening the relationship between consumers and restaurants.  
+
+
+### Solution description: SUMAQ
 
 
 <p align="center">
