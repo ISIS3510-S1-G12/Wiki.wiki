@@ -17,6 +17,8 @@
 
 ## 🧑‍🚀 Meet the Team
 
+<div align="center">
+
 | <img src="https://github.com/user-attachments/assets/51f0b43d-d745-4f37-83de-5077dedbf94f" alt="{{NAME_1}}" width="140" height="140" style="object-fit:cover;" /> | <img src="https://github.com/user-attachments/assets/62667e04-4c70-4a0e-8089-81aef785ea4a" alt="{{NAME_2}}" width="140" height="140" style="object-fit:cover;" /> | <img src="https://github.com/user-attachments/assets/baeaf06c-5259-494f-9425-4cae5d692b3f" alt="{{NAME_3}}" width="140" height="140" style="object-fit:cover;" /> |
 |:--:|:--:|:--:|
 | **Gabriela Escobar** · Git: @gabrielaeescobar | **María Pinzon** · Git: @MariaaPinzon | **Rodrigo Paz** · Git: @rodrigopaz03 |
