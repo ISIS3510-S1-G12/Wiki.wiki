@@ -92,6 +92,7 @@ This solution is feasible within the scope of the project because it leverages e
 |Problem|Alternative Solutions|
 |----|-----------|
 |Challenges in finding places to eat within a limited budget|Relying on word of mouth from friends and the university community for affordable options|
+|Difficulties with restaurant opening times and crowding|Relying on memory to keep track of restaurant hours and rush times|
 
 ## 4. Context Canvas
 
