@@ -2,11 +2,6 @@
 
 ###  Problem description: Gastronomic offer at Uniandes  
 
-<p align="center">  
-  <img width="350" height="350" alt="Problem illustration"  
-       src="https://github.com/user-attachments/assets/3e5b8caa-9ef2-40a8-b6a4-fb72a6c9e0af" />  
-</p>  
-
 The **daily eating experience at Uniandes** presents several pain points for students and staff. Despite the wide gastronomic offer available both on and around campus, users often face **limited visibility, lack of updated information, and long waiting times**. These issues make the process of deciding where and what to eat inefficient, repetitive, and costly.  
 
 During interviews and observations, the following key problems were identified:  
