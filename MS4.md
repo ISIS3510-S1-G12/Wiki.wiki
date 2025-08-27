@@ -87,12 +87,12 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## 2. Analytics Persona
 
-## 3. Problems-Alternative-Solutions
+## 3. Problems-Alternatives-Solutions
 
 |Problem|Alternative| Solution|
 |----|-----------|-----------|
-|Challenges in finding places to eat within a limited budget|Relying on word of mouth from friends and the university community for affordable options||
-|Difficulties with restaurant opening times and crowding|Relying on memory to keep track of restaurant hours and rush times||
+|Challenges in finding places to eat within a limited budget|Relying on word of mouth from friends and the university community for affordable options|A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on the user’s remaining weekly budget and available promotions.|
+|Difficulties with restaurant opening times and crowding|Relying on memory to keep track of restaurant hours and rush times|The app shows real-time information on restaurant schedules and estimated occupancy (using Bluetooth data), allowing users to avoid long queues and choose the best time to eat.|
 
 ## 4. Context Canvas
 
