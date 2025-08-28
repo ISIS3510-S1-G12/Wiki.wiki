@@ -100,6 +100,8 @@ This solution is feasible within the scope of the project because it leverages e
 | Sometimes I waste time walking around trying to find a place to eat, and it’s not always the closest one. | I walk around campus looking for restaurants, hoping to find something nearby, but I often end up farther than needed. | Context-aware features in the app that allow to quickly find the closest restaurants within walking distance. |
 | I want to take advantage of student discounts and promotions, but I usually don't know which places offer them | I hear about deals from flyers, social media, or friends, but often too late or after they've expired.| The app highlights active student discounts and time-limited promotions, personalized to your preferences and location|
 | I need to plan my meals during busy academic weeks, but I don't know in advance what's available. | I try to remember menus or check restaurant boards last minute, but it wastes time and makes it hard to plan.| The app provides digital menus and lets yo pre-plan meals or set reminders for preferred times to eat. |
+|I forget to manage my weekly food budget and end up overspending.|I manually calculate what I’ve spent or check my bank account after the week is over.|The app tracks your expenses in real time and warns you when you’re close to exceeding your weekly budget.|
+|I sometimes discover a good deal too late, when the promotion has already expired.|I see flyers or hear from friends after the offer has ended.|The app sends push notifications about active, nearby promotions before they expire.|
 
 
 
