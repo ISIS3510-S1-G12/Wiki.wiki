@@ -88,7 +88,7 @@ This solution is feasible within the scope of the project because it leverages e
 ## 2. Analytics Persona
 
 
-<img width="1521" height="1636" alt="analyticsPersona drawio" src="https://github.com/user-attachments/assets/0da39cde-1113-46c6-9b06-a0c07dea8c2b" />
+<img width="760" height="818" alt="analyticsPersona drawio" src="https://github.com/user-attachments/assets/0da39cde-1113-46c6-9b06-a0c07dea8c2b" />
 
 ## 3. Problems-Alternatives-Solutions
 
