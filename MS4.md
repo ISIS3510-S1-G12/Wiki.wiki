@@ -104,8 +104,8 @@ This solution is feasible within the scope of the project because it leverages e
 |I sometimes discover a good deal too late, when the promotion has already expired.|I see flyers or hear from friends after the offer has ended.|The app sends push notifications about active, nearby promotions before they expire.|
 |I need menus and offers available in English to overcome the language barrier.|I usually rely on translation apps or ask friends for help, but translations are often inaccurate or incomplete.|The app provides translated menus and promotions in English with clear descriptions and images.|
 |I need reliable and affordable restaurants to avoid wasting money.|I usually depend on random online reviews or word of mouth, but they don’t always reflect budget-friendly options.|The app recommends verified student-friendly restaurants with affordable prices and active discounts.|
-
-
+|I don’t know how long it will take to get my food, which makes me late to class.|I usually guess based on past experiences or ask other students, but it’s unreliable.|The app shows average serving times for each restaurant based on real user data, helping you choose faster options.|
+|I get bored eating the same meals every week.|I try to rotate restaurants randomly, but I end up repeating the same ones.|The app suggests new restaurants or dishes you haven’t tried yet, based on your past choices.|
 ## 4. Context Canvas
 
 ## 5. Business Questions
