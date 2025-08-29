@@ -110,6 +110,15 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## 5. Business Questions
 
+### Type 1
+
+### Type 2
+
+### Type 3
+
+### Type 4
+
+### Type 5
 
 ## 6. VD Map
 
