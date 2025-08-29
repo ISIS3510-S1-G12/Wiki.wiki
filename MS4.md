@@ -131,5 +131,5 @@ This solution is feasible within the scope of the project because it leverages e
 - Which parts of the app do users spend the most time on?
 
 ## 6. VD Map
-<img width="1994" height="1310" alt="VisualizationData" src="https://github.com/user-attachments/assets/b8cc8d63-c078-47e5-b5e5-35cd8e4dc47c" />
+<img alt="VisualizationData" src="https://github.com/user-attachments/assets/b8cc8d63-c078-47e5-b5e5-35cd8e4dc47c" />
 
