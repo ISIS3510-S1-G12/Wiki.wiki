@@ -110,15 +110,25 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## 5. Business Questions
 
-### Type 1
+### Type 1 — App’s Telemetry
+- How many devices have granted location access to the app?
 
-### Type 2
+### Type 2 — Direct User Experience Improvement
+- What percentage of today’s restaurant offers fall within the user’s budget range?
+- Which mealtime (lunch or dinner) does the user’s current time correspond to based on their schedule?
+- Which of the user’s favorite restaurants are offering discounts today?
+- How many days have passed since the user last tried a new restaurant?
 
-### Type 3
+### Type 3 — Features Analysis
+- What is the relative frequency of interactions with the Offers tab compared to the Restaurant Map when users choose where to eat?
+- What percentage of users click on the Chatbot assistant for recommendations versus those who ignore it?
+- Which features are students using the least in the app (e.g., Favorites, Review History, Chatbot)?
 
-### Type 4
+### Type 4 — Benefits from Data
+- Based on geographical and temporal data from students and restaurants, which locations show the highest student concentration at specific times of day?
 
-### Type 5
+### Type 5 — Mixed (Cross-type)
+- Which parts of the app do users spend the most time on?
 
 ## 6. VD Map
 
