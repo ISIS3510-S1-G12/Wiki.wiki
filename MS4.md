@@ -102,7 +102,8 @@ This solution is feasible within the scope of the project because it leverages e
 | I need to plan my meals during busy academic weeks, but I don't know in advance what's available. | I try to remember menus or check restaurant boards last minute, but it wastes time and makes it hard to plan.| The app provides digital menus and lets yo pre-plan meals or set reminders for preferred times to eat. |
 |I forget to manage my weekly food budget and end up overspending.|I manually calculate what I’ve spent or check my bank account after the week is over.|The app tracks your expenses in real time and warns you when you’re close to exceeding your weekly budget.|
 |I sometimes discover a good deal too late, when the promotion has already expired.|I see flyers or hear from friends after the offer has ended.|The app sends push notifications about active, nearby promotions before they expire.|
-
+||||
+||||
 
 
 ## 4. Context Canvas
