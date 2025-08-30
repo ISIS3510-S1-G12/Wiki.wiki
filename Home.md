@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="" alt="Logo" width="140" />
+ <img width="300" height="300" alt="481066387-c584f40b-68a0-4e79-a8c9-0bdfb7ef3778" src="https://github.com/user-attachments/assets/e6bd4888-8904-4028-911f-dff62cc98965" />
 </p>
+
+
 
 <h1 align="center">✨ Mobile App Development Wiki ✨</h1>
 
