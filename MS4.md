@@ -107,7 +107,8 @@ This solution is feasible within the scope of the project because it leverages e
 |I don’t know how long it will take to get my food, which makes me late to class.|I usually guess based on past experiences or ask other students, but it’s unreliable.|The app shows average serving times for each restaurant based on real user data, helping you choose faster options.|
 |I get bored eating the same meals every week.|I try to rotate restaurants randomly, but I end up repeating the same ones.|The app suggests new restaurants or dishes you haven’t tried yet, based on your past choices.|
 ## 4. Context Canvas
-<img width="1024" height="768" alt="Gráfico Modelo Canvas Minimalista Simple Blanco y Rosa (1)" src="https://github.com/user-attachments/assets/9c0bc408-631e-42f4-8d54-13dd3f10cf44" />
+
+<img width="1024" height="768" alt="Gráfico Modelo Canvas Minimalista Simple Blanco y Rosa (2)" src="https://github.com/user-attachments/assets/bc1d1b97-09e7-46a5-877b-9c870174ad63" />
 
 ## 5. Business Questions
 
