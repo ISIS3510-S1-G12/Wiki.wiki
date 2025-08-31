@@ -1,7 +1,7 @@
 <h1 align="center"> Sprint 1 </h1>
 <hr>
 
-<h2 align="center">Deliverables:</h2>
+<h2 align="center">Microsprints deliverables:</h2>
 
 <p align="center">
   <a href="MS1"><img src="https://img.shields.io/badge/MS1%20-82d8d2?style=for-the-badge&logoColor=white" alt="MS1"></a>
