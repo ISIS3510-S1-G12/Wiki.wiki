@@ -106,6 +106,10 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 3. Context Canvas
 
+
+<img width="928" height="697" alt="Captura de pantalla 2025-08-29 a la(s) 11 51 38 p m" src="https://github.com/user-attachments/assets/797c64f9-9dc5-46f5-a6a4-b28d96524ca9" />
+
+
 # 4. Personas 
 
 ## a. Prospective personas
