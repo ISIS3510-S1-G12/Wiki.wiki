@@ -60,6 +60,54 @@
 
 # 5. Empathy maps
 
+<details>
+<summary><h3>Empathy map 1- Student 7th Semester </h3></summary>
+
+<img width="700" height="700" alt="Empathy map Template_2025-08-21_17-14-33 pdf" src="https://github.com/user-attachments/assets/e4d1b3f9-db5f-4468-a57c-201296c84e34" />
+
+<h4>By: Daniela Torres</h4>
+
+</details>
+
+<details>
+
+<summary><h3>Empathy map 2- Professor/Alumni </h3></summary>
+
+<img width="963" height="847" alt="Captura de pantalla 2025-08-21 204958" src="https://github.com/user-attachments/assets/77b99981-614d-4850-a003-3957b5cdb282" />
+<h4>By: Angélica Ortiz and María Alejandra Londoño</h4>
+
+</details>
+
+<details>
+
+<summary><h3>Empathy map 3- Master Student </h3></summary>
+
+<img width="819" height="803" alt="Captura de pantalla 2025-08-21 204921" src="https://github.com/user-attachments/assets/a8455c00-ce09-42dd-bc60-a3c6e34bf33f" />
+<h4>By: María Alejandra Pinzón </h4>
+
+
+</details>
+
+<details>
+<summary><h3>Empathy map 4- Students 1st Semester </h3></summary>
+
+<img width="700" height="800" alt="Empathy map - Freshman student_2025-08-22_02-52-35" src="https://github.com/user-attachments/assets/41ad8e65-cf91-455c-a871-af263b551015" />
+
+
+<h4>By: Gabriela Escobar </h4>
+
+</details>
+
+<details>
+<summary><h3>Empathy map 5- Exchange student </h3></summary>
+
+<img width="700" height="700" alt="Empathy map 1_2025-08-22_12-32-09" src="https://github.com/user-attachments/assets/cbf68909-4d1f-4326-a908-03725d890eb4" />
+
+
+<h4>By: Rodrigo Paz </h4>
+
+</details>
+
 # 6. Business questions
 
 # 7. VD Map
