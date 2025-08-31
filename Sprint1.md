@@ -50,12 +50,11 @@
 
 </details>
 
-### b. Analytics persona
+## b. Analytics persona
 
 <details>
 <summary><h3>Analytics persona</h3></summary>
 
-<img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
 
 </details>
 
