@@ -104,6 +104,22 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 2. PAS
 
+| Problem | Alternative | Solution |
+|---------|--------------|----------|
+| I need a way to find places to eat within my limited budget. | I usually rely on word of mouth from friends and the university community to hear about affordable options. | A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on youe remaining weekly budget and available promotions. |
+| I struggle with restaurant opening times and rush hours. | I try to rely on my memory to keep track of schedules and peak times, but I often get it wrong and end up waiting in long lines. | The app shows real-time information on restaurant schedules and estimated occupancy, so you can avoid queues and choose the best time to eat. |
+| I need to find restaurants that offer food for my specific dietary needs. | I usually depend on word of mouth from friends or the university community to learn where I can find those options. | The app provides advanced search queries to filter restaurants according to dietary requirements. |
+| Sometimes I waste time walking around trying to find a place to eat, and it’s not always the closest one. | I walk around campus looking for restaurants, hoping to find something nearby, but I often end up farther than needed. | Context-aware features in the app that allow to quickly find the closest restaurants within walking distance. |
+| I want to take advantage of student discounts and promotions, but I usually don't know which places offer them | I hear about deals from flyers, social media, or friends, but often too late or after they've expired.| The app highlights active student discounts and time-limited promotions, personalized to your preferences and location|
+| I need to plan my meals during busy academic weeks, but I don't know in advance what's available. | I try to remember menus or check restaurant boards last minute, but it wastes time and makes it hard to plan.| The app provides digital menus and lets yo pre-plan meals or set reminders for preferred times to eat. |
+|I forget to manage my weekly food budget and end up overspending.|I manually calculate what I’ve spent or check my bank account after the week is over.|The app tracks your expenses in real time and warns you when you’re close to exceeding your weekly budget.|
+|I sometimes discover a good deal too late, when the promotion has already expired.|I see flyers or hear from friends after the offer has ended.|The app sends push notifications about active, nearby promotions before they expire.|
+|I need menus and offers available in English to overcome the language barrier.|I usually rely on translation apps or ask friends for help, but translations are often inaccurate or incomplete.|The app provides translated menus and promotions in English with clear descriptions and images.|
+|I need reliable and affordable restaurants to avoid wasting money.|I usually depend on random online reviews or word of mouth, but they don’t always reflect budget-friendly options.|The app recommends verified student-friendly restaurants with affordable prices and active discounts.|
+|I don’t know how long it will take to get my food, which makes me late to class.|I usually guess based on past experiences or ask other students, but it’s unreliable.|The app shows average serving times for each restaurant based on real user data, helping you choose faster options.|
+|I get bored eating the same meals every week.|I try to rotate restaurants randomly, but I end up repeating the same ones.|The app suggests new restaurants or dishes you haven’t tried yet, based on your past choices.|
+
+
 # 3. Context Canvas
 
 
