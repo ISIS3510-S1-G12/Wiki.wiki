@@ -18,6 +18,42 @@
 
 ## 4. Personas 
 
+### a. Prospective personas
+
+<details>
+
+<summary><h3>Persona 1- Advanced Student</h3></summary>
+
+<img width="800" height="800" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
+
+</details>
+
+<details>
+<summary><h3>Persona 2- Freshman Student</h3></summary>
+
+<img width="950" height="1000" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
+
+
+</details>
+
+<details>
+<summary><h3>Persona 3- Professor/Alummni</h3></summary>
+<img width="950" height="1000" alt="PersonaProfesor drawio (3)" src="https://github.com/user-attachments/assets/f6881725-f5be-4eb6-93a8-91183747deed" />
+
+
+</details>
+
+<details>
+<summary><h3>Persona 4- Exchange student</h3></summary>
+
+<img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
+
+
+### b. Analytics persona
+
+
+</details>
+
 ## 5. Empathy maps
 
 ## 6. Business questions
