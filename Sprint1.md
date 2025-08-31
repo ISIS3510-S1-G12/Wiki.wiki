@@ -140,6 +140,7 @@ This solution is feasible within the scope of the project because it leverages e
 <details>
 <summary><h3>Analytics persona</h3></summary>
 
+<img width="760" height="818" alt="analyticsPersona drawio" src="https://github.com/user-attachments/assets/0da39cde-1113-46c6-9b06-a0c07dea8c2b" />
 
 </details>
 
@@ -215,6 +216,8 @@ This solution is feasible within the scope of the project because it leverages e
 - Do users spend more time in certain parts of the app?
 
 # 7. VD Map
+
+<img alt="VisualizationData" src="https://github.com/user-attachments/assets/b8cc8d63-c078-47e5-b5e5-35cd8e4dc47c" />
 
 # 8. Functional scenarios
 
