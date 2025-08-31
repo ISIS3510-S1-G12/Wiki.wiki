@@ -85,7 +85,10 @@ The application has two main entry points: **User** and **Restaurant**.
   2. **Offers**: Upload and manage promotions.  
   3. **Reviews**: Access user reviews and view statistics.  
 - **Real-time information**: Restaurants update their menus, offers, and availability, providing transparency and attracting customers.  
+---
+###  Revenue model
 
+ TBD  
 ---
 
 ###  Value proposition  
