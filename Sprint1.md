@@ -10,26 +10,26 @@
   <a href="MS4"><img src="https://img.shields.io/badge/MS4%20-d8d282?style=for-the-badge&logoColor=white" alt="MS4"></a>
 </p>
 
-## 1. Problem, Solution, Revenue Model and Value proposal
+# 1. Problem, Solution, Revenue Model and Value proposal
 
-## 2. PAS
+# 2. PAS
 
-## 3. Context Canvas
+# 3. Context Canvas
 
-## 4. Personas 
+# 4. Personas 
 
-### a. Prospective personas
+## a. Prospective personas
 
 <details>
 
-<summary><h4>Persona 1- Advanced Student</h4></summary>
+<summary><h3>Persona 1- Advanced Student</h3></summary>
 
 <img width="800" height="800" alt="Persona-student drawio (1)" src="https://github.com/user-attachments/assets/5d5e66d2-e9f9-44f6-90d2-7eb1f94697b0" />
 
 </details>
 
 <details>
-<summary><h4>Persona 2- Freshman Student</h4></summary>
+<summary><h3>Persona 2- Freshman Student</h3></summary>
 
 <img width="950" height="1000" alt="FreshmanPersona drawio" src="https://github.com/user-attachments/assets/583df348-347b-49bf-a9d5-b70a45d20522" />
 
@@ -37,14 +37,14 @@
 </details>
 
 <details>
-<summary><h4>Persona 3- Professor/Alummni</h4></summary>
+<summary><h3>Persona 3- Professor/Alummni</h3></summary>
 <img width="950" height="1000" alt="PersonaProfesor drawio (3)" src="https://github.com/user-attachments/assets/f6881725-f5be-4eb6-93a8-91183747deed" />
 
 
 </details>
 
 <details>
-<summary><h4>Persona 4- Exchange student</h4></summary>
+<summary><h3>Persona 4- Exchange student</h3></summary>
 
 <img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
 
@@ -53,21 +53,21 @@
 ### b. Analytics persona
 
 <details>
-<summary><h4>Analytics persona</h4></summary>
+<summary><h3>Analytics persona</h3></summary>
 
 <img width="950" height="1000" alt="PersonaIntercambio1 drawio" src="https://github.com/user-attachments/assets/e8e32eb8-90ca-4273-82a4-366cd2f43099" />
 
 </details>
 
-## 5. Empathy maps
+# 5. Empathy maps
 
-## 6. Business questions
+# 6. Business questions
 
-## 7. VD Map
+# 7. VD Map
 
-## 8. Functional scenarios
+# 8. Functional scenarios
 
-## 9. Quality scenarios
+# 9. Quality scenarios
 
 
 
