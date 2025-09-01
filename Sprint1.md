@@ -246,9 +246,39 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 8. Functional scenarios
 
-## Functional scenario 1: 
+## Functional scenario 1: Finding a budget-friendly lunch before class
 
-## Functional scenario 2:
+**Persona:** Pepa Pérez, freshman business student. She is exploring campus, has a limited budget, and often feels stressed deciding where to eat before class.
+**Context:** It’s almost lunchtime, she has only 30 minutes before her next class, and she wants something affordable without walking too far.
+
+**Steps:**
+
+1. Pepa opens the SUMAQ app on her smartphone.
+
+1. On the home screen, she taps the filter option to set her budget limit (COP 5,000).
+
+1. She also selects “Close to campus” to avoid wasting time walking.
+
+1. SUMAQ shows a list of affordable restaurants nearby, including menus, average wait times, and ongoing promotions.
+
+1. Pepa chooses a restaurant offering a student discount, saves it in her Favorites, and heads there directly, confident she will make it to class on time.
+
+## Functional scenario 2: Discovering new restaurants with variety
+
+**Persona:** Alex Smith, exchange student. He is eager to try new food options but dislikes repeating the same restaurants. He also prefers menus available in English.
+**Context:** It’s dinner time, and Alex wants to avoid eating at the same place he visited earlier in the week.
+
+**Steps:**
+
+1. Alex opens the SUMAQ app on his iPhone.
+
+1. From the navigation bar, he taps on the Home section and scrolls down to the “Suggested for you” recommendations.
+
+1. The app shows him restaurants he hasn’t visited yet, highlighting new options based on his eating history.
+
+1. SUMAQ automatically translates the menus into English and shows today’s special promotion.
+
+1. Alex selects a recommended restaurant, checks its location on the campus map, and decides to try it, feeling excited to explore a new place without the usual trial-and-error.
 
 ## Functional scenario 3:
 
