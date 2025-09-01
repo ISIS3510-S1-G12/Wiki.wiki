@@ -246,6 +246,28 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 8. Functional scenarios
 
+## Functional scenario 1: 
+
+## Functional scenario 2:
+
+## Functional scenario 3:
+
+## Functional scenario 4:
+
+## Functional scenario 5:
+
+## Functional scenario 6:
+
+## Functional scenario 7:
+
+## Functional scenario 8:
+
+## Functional scenario 10:
+
+## Functional scenario 11:
+
+## Functional scenario 12:
+
 # 9. Quality scenarios
 
 # 10. Video
