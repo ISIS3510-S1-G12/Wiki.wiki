@@ -305,6 +305,7 @@ This solution is feasible within the scope of the project because it leverages e
 
 ## Quality scenario 1: Internet loss while browsing menus
 
+
 |Quality attributes | Eventual connectivity, resilience|
 |--|--|
 |App status and context | Natalia Torres, a biomedical engineering student, is checking restaurant menus on SUMAQ while walking to class. She has a tight schedule and often makes quick decisions on the go.|
