@@ -306,11 +306,23 @@ This solution is feasible within the scope of the project because it leverages e
 ## Quality scenario 1: Internet loss while browsing menus
 
 
-|Quality attributes | Eventual connectivity, resilience|
+
+|Scenario name | Internet loss while browsing menus|
 |--|--|
+|Quality attributes | Eventual connectivity, resilience|
 |App status and context | Natalia Torres, a biomedical engineering student, is checking restaurant menus on SUMAQ while walking to class. She has a tight schedule and often makes quick decisions on the go.|
 |Changes in the context | As she crosses a Wi-Fi dead zone, her internet connection drops. Normally, this could interrupt her search and waste valuable minutes.|
 |System reaction | Instead of showing an error, SUMAQ displays the most recently cached menus, promotions, and wait-time information. The app also informs Natalia it will refresh automatically once the connection returns, allowing her to continue making decisions without interruption.|
+
+
+## Quality scenario 2: High demand at peak lunchtime
+
+|Scenario name | High demand at peak lunchtime|
+|--|--|
+|Quality attributes | Performance, scalability
+App status and context | John Doe, a professor at Uniandes, opens the app at 12:30 p.m., the busiest lunch hour. Hundreds of students are also using SUMAQ at the same time.|
+|Changes in the context | Because of the high number of simultaneous users, the system could slow down or overload, making it harder for John to get the information he needs quickly.|
+|System reaction | SUMAQ prioritizes loading critical information (menus, availability, current waiting times) while less-urgent features load afterward. Cached data is used when possible so John can still make an informed decision efficiently.|
 
 
 # 10. Video
