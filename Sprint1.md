@@ -102,7 +102,7 @@ The application has two main entry points: **User** and **Restaurant**.
 This solution is feasible within the scope of the project because it leverages existing mobile technologies (Bluetooth for occupancy sensing, basic databases for menus/offers, and chatbot integration for recommendations) without requiring expensive physical infrastructure. It creates a direct and tangible impact by improving the daily eating experience of students and supporting local businesses at Uniandes. 
 
 
-# 2. PAS
+# 2. Problems-Alternative-Solutions (PAS)
 
 | Problem | Alternative | Solution |
 |---------|--------------|----------|
