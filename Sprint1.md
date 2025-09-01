@@ -252,6 +252,15 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 11. Contribution
 
+|Member|Contribution|
+|---|---|
+|Gabriela Escobar||
+|María Pinzon||
+|Rodrigo Paz||
+|Angelica Ortiz||
+|Daniela Torres||
+|Maria Alejandra Londoño||
+
 
 
 
