@@ -89,8 +89,21 @@ The application has two main entry points: **User** and **Restaurant**.
 
 ###  Revenue model
 
- TBD  
+To sustain operations and ensure continuous improvements, **SUMAQ** employs a multi-stream revenue model targeted at both restaurants and students.
 
+---
+
+## For Restaurants
+- **Premium Subscriptions**: Restaurants can subscribe to premium plans, gaining access to featured placement in the app, analytics on customer behavior, and advanced promotional tools.  
+- **Featured Offers**: Restaurants can pay a small fee to highlight daily menus or limited-time deals, gaining greater visibility among students during peak hours.  
+- **Sponsored Listings & Partnerships**: Restaurants and related brands (e.g., beverage companies) can sponsor promotions, advertise within the app, or run campaigns tied to campus events.  
+- **Data Insights**: Aggregated and anonymized data (from users who accept terms) can be sold to restaurants to help them understand peak dining times, popular dishes, and pricing trends.  
+
+
+
+## For Students (Clients)
+- **Student Deals Pass**: For a small monthly fee, students unlock exclusive discounts from participating restaurants, early access to limited-time promotions, and priority notifications for deals that match their preferences.  
+- **Rewards Program**: Students earn points by trying new restaurants or leaving reviews. Points can be redeemed for discounts (sponsored by restaurants), while SUMAQ takes a small commission on each redemption.   
 ---
 
 ###  Value proposition  
