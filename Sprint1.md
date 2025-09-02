@@ -282,9 +282,47 @@ This solution is feasible within the scope of the project because it leverages e
 
 1. Alex selects a recommended restaurant, checks its location on the campus map, and decides to try it, feeling excited to explore a new place without the usual trial-and-error.
 
-## Functional scenario 3:
 
-## Functional scenario 4:
+## Functional scenario 3: Quick lunch decision during a tight schedule
+
+**Persona:** John Doe, professor at Uniandes. He values efficiency and dislikes wasting time at lunch.
+
+**Context:** John has a 1 hour break and wants to eat quickly without waiting in long lines.
+
+**Steps:**
+
+1. John opens SUMAQ on his iPhone.
+
+2. He taps on the “Busiest Hours” feature from the navigation bar.
+
+3. The app shows him restaurants he hasn’t visited yet, highlighting new options based on his eating history.
+
+4. The app shows restaurants near him with real time crowd estimates based on Bluetooth data.
+
+5. SUMAQ highlights two restaurants with short queues and estimated wait times under 10 minutes.
+
+6. John selects the closer one, checks the menu, and decides to go, ensuring he returns on time for his next class.
+
+
+
+## Functional scenario 4: Managing weekly food budget with chatbot
+
+**Persona:** John Doe, professor. He often overspends on meals around campus without realizing it.
+
+**Context:** By Thursday, John wants to check if he has stayed within his planned weekly budget.
+
+**Steps:** 
+
+1. John taps the chatbot icon on SUMAQ.
+
+2. John types: “How much of my budget have I spent this week?”
+
+3. The chatbot calculates and replies: “You’ve spent 65,000 COP of your COP 90,000 COP weekly budget. You have 25,000 COP left.”
+
+4. The chatbot suggests two restaurants offering affordable daily menus under 15,000 COP.
+
+5. John chooses one and adds it to his Favorites for quick access in the future.
+
 
 ## Functional scenario 5:
 
