@@ -324,6 +324,24 @@ App status and context | John Doe, a professor at Uniandes, opens the app at 12:
 |Changes in the context | Because of the high number of simultaneous users, the system could slow down or overload, making it harder for John to get the information he needs quickly.|
 |System reaction | SUMAQ prioritizes loading critical information (menus, availability, current waiting times) while less-urgent features load afterward. Cached data is used when possible so John can still make an informed decision efficiently.|
 
+## Quality scenario 3: Accessibility for international students
+
+|Scenario name | Accessibility for international students|
+|--|--|
+|Quality attributes | Usability, accessibility
+App status and context | Alex, an exchange student who speaks limited Spanish, uses SUMAQ to decide where to eat. He wants to check promotions and reviews before choosing.|
+|Changes in the context | When opening menus and offers, most restaurant content is originally uploaded only in Spanish, creating a potential barrier for Alex.|
+|System reaction | SUMAQ automatically provides English translations of menus, offers, and reviews. If an image or flyer lacks text data, the app prompts the restaurant owner to add an accessible, translatable description. Alex can confidently choose without needing external translation apps.|
+
+## Quality scenario 4: Slow chatbot response
+
+|Scenario name | Slow chatbot response|
+|--|--|
+|Quality attributes | Performance, responsiveness
+App status and context | Pepa Pérez, a freshman business student, opens the SUMAQ chatbot during her short break between classes to ask for cheap options nearby. She relies on the chatbot because she doesn’t have time to manually browse all the menus.|
+|Changes in the context | The backend experiences high demand during lunchtime, taking longer than expected to process queries and retrieve updated recommendations. Normally, this delay could frustrate Pepa or cause her to abandon the chatbot.|
+|System reaction | Instead of leaving the user waiting, SUMAQ immediately acknowledges the request with a message like “looking for cheap and delicious options”. While the backend processes the query, the chatbot temporarily provides cached cheap recommendations from recent data. Once the new response arrives, it refreshes automatically with the latest suggestions, ensuring Pepa always has usable options without feeling the system is unresponsive.|
+
 
 # 10. Video
 
