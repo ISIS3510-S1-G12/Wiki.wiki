@@ -362,9 +362,28 @@ This solution is feasible within the scope of the project because it leverages e
 5. Students discover the promotion instantly and start ordering.  
 6. Carlos sees increased traffic to his restaurant and receives positive reviews, helping establish the dish as a bestseller.  
 
-## Functional scenario 7:
+## Functional scenario 7: Finding healthy options after the gym
+**Persona**: Marcela Suarez, architecture student. She enjoys training at the university gym and afterward looks for light, healthy meal options. 
 
-## Functional scenario 8:
+**Context**: Marcela has just finished her spinning class and wants a nutritious lunch, avoiding heavy meals, but without spending too much. 
+**Steps**: 
+1. Marcela opens SUMAQ app on her phone.
+2. She uses the "Healthy Options" filter and sets a maximum budget of COP 25,000
+3. SUMAQ shows her nearby restaurants with low-calorie menus, including bowls, salds, and wraps. 
+4. The app highlights one restaurant offering fitness dish promotions and short wait times. 
+5. Marcela reviews the nutrional informations of the menu and chooses a quinoa bowl. 
+6. She saves the restaurant in her favorites for future visits. 
+
+## Functional scenario 8: Avoiding closed restaurants after class
+**Persona**: Felipe García, systems engineering student. He often gets out of class for a late lunch and looks for places the remain open during unsual hours. 
+**Context**: It's already 4 pm. Felipe has just finshed classes and wants to have a late lunch near the university, but he fears most restaurants might be closed. 
+**Steps**:
+1. Felipe opens the SUMAQ app on his iPhone.
+2. He activates the "Open now" filter on the home screen. 
+3. The app shows him, in real time, which nearby restaurants area available with extended hours. 
+4. SUMAQ also indicates the estimated alking time and their menu.
+5. Felipe finds a fast-food restaurant open until 5pm., checks the reviews, and heads over to the restaurant. 
+
 
 ## Functional scenario 10:
 
@@ -413,6 +432,22 @@ App status and context | Alex, an exchange student who speaks limited Spanish, u
 App status and context | Pepa Pérez, a freshman business student, opens the SUMAQ chatbot during her short break between classes to ask for cheap options nearby. She relies on the chatbot because she doesn’t have time to manually browse all the menus.|
 |Changes in the context | The backend experiences high demand during lunchtime, taking longer than expected to process queries and retrieve updated recommendations. Normally, this delay could frustrate Pepa or cause her to abandon the chatbot.|
 |System reaction | Instead of leaving the user waiting, SUMAQ immediately acknowledges the request with a message like “looking for cheap and delicious options”. While the backend processes the query, the chatbot temporarily provides cached cheap recommendations from recent data. Once the new response arrives, it refreshes automatically with the latest suggestions, ensuring Pepa always has usable options without feeling the system is unresponsive.|
+
+## Quality scenario 5: Battery saving during long use
+|Scenario name | Battery saving during long use|
+|--|--|
+|Quality attributes | Efficiency, sustainability|
+App status and context | Laura Martínez, a design student, checks SUMAQ several times a day during her exam week to plan meals and review promotions. Her phone often runs out of battery quickly due to heavy usage.|
+|Changes in the context | Frequent app use, combined with geolocation and real-time date updates, cpuld drain the battery faster and negatively affect her experience.|
+|System reaction | SUMAQ switches to power-saving mode when it detects low battery:it reduces the frequency of automatic updates, pauses unnecessary animations, and uses cached data. Laura receives a notification informing her that critical functions, such as menus and schedules, will remain available without compromising battery life. |
+
+## Quality scenario 6: Restaurant data inconsistency
+|Scenario name | Restaurant data inconsistency|
+|--|--|
+|Quality attributes |Data accuracy, reliability|
+App status and context | Martín Huertas, the owner of a nearby restaurant, updates the menu in SUMAQ to reflect a new promotion. At the same time, students like Mariana López consult the app to decide where to have lunch. |
+|Changes in the context |Due to incomplete synchronization between the app and the server, some users might see outdated prices or menus, causing confusion and mistrust.|
+|System reaction | SUMAQ automatically validates data before displaying it. If it detects potential inconsistencies, for example, dupliacte or outdated prices, it shows a clear warning: "Verifying the most recent information.." and uses the latest version confirmed by the restaurant. This ensures that both Martín and the students have access to reliable and consistent data. |
 
 
 # 10. Video
