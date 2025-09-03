@@ -135,7 +135,7 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 3. Context Canvas
 
-<img width="928" height="697" alt="Captura de pantalla 2025-09-03 a la(s) 1 25 10 p m" src="https://github.com/user-attachments/assets/8d8527f1-b074-4455-b9bd-7da0738cbd6e" />
+<img width="1000" height="750" alt="Captura de pantalla 2025-09-03 a la(s) 1 25 10 p m" src="https://github.com/user-attachments/assets/8d8527f1-b074-4455-b9bd-7da0738cbd6e" />
 
 
 # 4. Personas 
