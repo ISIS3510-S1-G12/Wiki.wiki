@@ -243,11 +243,11 @@ This solution is feasible within the scope of the project because it leverages e
 - What is the relative frequency of interactions with the Offers tab compared to the Restaurant Map when users choose where to eat?
 - What percentage of users click on the Chatbot assistant for recommendations versus those who ignore it?
 - Which features are students using the least in the app (e.g., Favorites, Review History, Chatbot)?
-- TBD
+- How often do users check “Busiest Hours” before selecting a restaurant? 
 
 ### Type 4 — Benefits from Data
 - Based on geographical and temporal data from students and restaurants, which locations show the highest student concentration at specific times of day?
-- TBD
+- Which restaurants have the highest loyalty rate (measured by repeat visits within a week)?
 
 ### Type 5 — Mixed (Cross-type)
 - Which parts of the app do users spend the most time on?
