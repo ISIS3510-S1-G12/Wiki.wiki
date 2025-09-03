@@ -117,9 +117,11 @@ This solution is feasible within the scope of the project because it leverages e
 
 # 2. Problems-Alternative-Solutions (PAS)
 
+The Problems–Alternatives–Solutions (PAS) method allows us to clearly identify the pain points of our target users, the current alternatives they rely on, and how our app SUMAQ provides a more effective solution. Below, we present 12 PAS entries that reflect common challenges faced by Uniandes students and staff when deciding where and what to eat on campus.
+
 | Problem | Alternative | Solution |
 |---------|--------------|----------|
-| I need a way to find places to eat within my limited budget. | I usually rely on word of mouth from friends and the university community to hear about affordable options. | A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on youe remaining weekly budget and available promotions. |
+| I need a way to find places to eat within my limited budget. | I usually rely on word of mouth from friends and the university community to hear about affordable options. | A centralized offers section and a chatbot assistant that recommends budget-friendly dining options based on your remaining weekly budget and available promotions. |
 | I struggle with restaurant opening times and rush hours. | I try to rely on my memory to keep track of schedules and peak times, but I often get it wrong and end up waiting in long lines. | The app shows real-time information on restaurant schedules and estimated occupancy, so you can avoid queues and choose the best time to eat. |
 | I need to find restaurants that offer food for my specific dietary needs. | I usually depend on word of mouth from friends or the university community to learn where I can find those options. | The app provides advanced search queries to filter restaurants according to dietary requirements. |
 | Sometimes I waste time walking around trying to find a place to eat, and it’s not always the closest one. | I walk around campus looking for restaurants, hoping to find something nearby, but I often end up farther than needed. | Context-aware features in the app that allow to quickly find the closest restaurants within walking distance. |
@@ -384,7 +386,31 @@ This solution is feasible within the scope of the project because it leverages e
 5. Felipe finds a fast-food restaurant open until 5pm., checks the reviews, and heads over to the restaurant. 
 
 
-## Functional scenario 10:
+## Functional scenario 9: Browsing offers to save money
+**Persona:** Pepa Pérez, freshman business student.
+
+**Context:** It’s Wednesday afternoon. Pepa wants to eat something affordable, but she’s curious about current discounts since her weekly budget is running low.
+
+**Steps:**
+1. Pepa opens the SUMAQ app on her iPhone 13. The home screen loads with restaurants and promotions.
+2. She taps on the Offers tab in the top navigation bar. The app displays a list of all active promotions, each with terms, price, and expiration time.
+3. Pepa scrolls and finds Offer 4: Pasta Combo - COP 15,000 (20% off until 3 p.m.). SUMAQ highlights that it matches her budget settings.
+4. She taps the offer to see details: restaurant location, busiest hours, and user reviews.
+5. Pepa clicks Save to Favorites, so she won’t lose track of it.
+6. She heads to the restaurant and redeems the offer, saving money while still eating well.
+
+## Functional scenario 10: Writing and publishing a restaurant review
+**Persona:** Pepa Pérez, freshman business student.
+
+**Context:** After lunch at a new restaurant, Pepa wants to share her experience with the other users of the app.
+
+**Steps:**
+1. Pepa opens SUMAQ and goes to the Review History section. The screen shows other users’ reviews and the option “Write a new review”.
+2. She taps the button and a form opens with fields for restaurant name, rating, and comments.
+3. Pepa selects the restaurant she just visited (Restaurant 3) from the list. SUMAQ auto-fills location and menu details.
+4. She gives 4 stars ⭐⭐⭐⭐ and writes: “Tasty food, short wait, but portions are small.”
+5. She taps Submit. The system confirms: “Thank you for your review, it has been successfully submitted”
+6. Pepa sees her review appear in her profile under Review History, helping her and others remember the experience for future visits.
 
 ## Functional scenario 11:
 
@@ -448,6 +474,21 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 |Changes in the context |Due to incomplete synchronization between the app and the server, some users might see outdated prices or menus, causing confusion and mistrust.|
 |System reaction | SUMAQ automatically validates data before displaying it. If it detects potential inconsistencies, for example, dupliacte or outdated prices, it shows a clear warning: "Verifying the most recent information.." and uses the latest version confirmed by the restaurant. This ensures that both Martín and the students have access to reliable and consistent data. |
 
+## Quality scenario 7: Overloaded notifications
+|Scenario name| Overloaded notifications |
+|--|--|
+|Quality attributes|Usability, user experience, responsiveness|
+|App Status and context|Pepa Pérez enables notifications for offers and promotions in several of her favorite restaurants.|
+|Changes in the context|During lunchtime she receives too many notifications at once, which can feel overwhelming and confusing.|
+|System reaction|SUMAQ groups related notifications into a single message (“3 new lunch offers available”) and gives Pepa the option to adjust notification frequency. She still receives relevant information without feeling spammed.|
+
+## Quality scenario 8: Slow device performance
+|Scenario name|Slow device performance|
+|--|--|
+|Quality attributes|Performance, efficiency, compatibility|
+|App Status and context|Alex Smith, an exchange student, uses an older smartphone with limited memory and processing power.|
+|Changes in the context|When loading long lists of menus and promotions, the device slows down significantly and may even crash the app.|
+|System reaction|SUMAQ dynamically adapts the load: it shows the most relevant restaurants first, delays heavy images until needed (lazy loading), and reduces animations. This ensures Alex can continue using the app without freezes or crashes, even on his older device.|
 
 # 10. Video
 
