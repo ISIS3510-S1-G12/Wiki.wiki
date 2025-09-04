@@ -546,7 +546,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 |María Pinzon| **MS2**: <br> - Interview, interview structure, summary, and identifying situation for Gastronomic offer <br>- Contribution in the video of the prototype <br>**MS3**<br>- Empathy map of a master student <br>-Solution description: SUMAQ <br> **MS4** <br>- Problem and Solution <br>- Creation of 2 PAS <br>- Contribution in creating and refining the business questions <br>- Contribution in creating the VD map<br> **Final Sprint deliverable** <br>- Add 2 more BQs <br>- Updating VD map <br>- Functional scenarios 3 and 4 <br>- Quality scenarios 3 and 4 |
 |Rodrigo Paz| |
 |Angelica Ortiz| |
-|Daniela Torres| **MS2**: <br> - Interview, interview structure, summary, and identifying situation for Parking problem <br>- Contribution in the video of the prototype <br>-Creation of the blueprint prototype <br>**MS3**<br>- Empathy map of a 7th semester student <br>-Persona of advanced student <br> **MS4**  <br>- Creation of 2 PAS <br> **Final Sprint deliverable** <br>- Add 2 more BQs <br>- Functional scenarios 7 and 8 <br>- Quality scenarios 5 and 6  | |
+|Daniela Torres| **MS2**: <br> - Interview, interview structure, summary, and identifying situation for Parking problem <br>- Contribution in the video of the prototype <br>-Creation of the blueprint prototype <br>**MS3**<br>- Empathy map of a 7th semester student <br>-Persona of advanced student <br> **MS4** <br>- Problem and Solution  <br>- Creation of 2 PAS <br> **Final Sprint deliverable** <br>- Add 2 more BQs <br>- Functional scenarios 7 and 8 <br>- Quality scenarios 5 and 6  | |
 |Maria Alejandra Londoño| |
 
 
