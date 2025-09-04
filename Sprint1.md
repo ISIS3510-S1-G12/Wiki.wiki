@@ -426,8 +426,6 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 5. Juan taps **“Reserve Order”**, so the restaurant starts preparing his meal before he arrives.  
 6. He picks up his food quickly, eats, and arrives to his next class on time, satisfied and less stressed.  
 
----
-
 ## Functional Scenario 12: Exploring new options
 
 **Persona:** Laura Sánchez, freshman psychology student.  
