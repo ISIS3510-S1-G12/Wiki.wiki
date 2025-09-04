@@ -516,6 +516,16 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 |Changes in the context|When loading long lists of menus and promotions, the device slows down significantly and may even crash the app.|
 |System reaction|SUMAQ dynamically adapts the load: it shows the most relevant restaurants first, delays heavy images until needed (lazy loading), and reduces animations. This ensures Alex can continue using the app without freezes or crashes, even on his older device.|
 
+
+## Quality scenario 9: Overlapping class schedule
+| Scenario name | Overlapping class schedule |
+|--|--|
+| Quality attributes | Time efficiency, responsiveness |
+| App status and context | Diego, an economics student, finishes one class at 11:50 a.m. and must be in another at 12:10 p.m. He opens SUMAQ to check if he can grab a quick snack in between. |
+| Changes in the context | Normally, he would waste time walking around campus trying to guess which restaurant has the shortest waiting time. |
+| System reaction | SUMAQ shows a **“Quick Eats” recommendation panel** with real-time waiting times and approximate walking distances. Diego immediately identifies a café with 5-minute waiting time and 3 minutes walking distance, ensuring he can eat without being late. |
+
+
 # 10. Video
 
 # 11. Contribution
