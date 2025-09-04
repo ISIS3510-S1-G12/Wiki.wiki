@@ -521,7 +521,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 | Scenario name | Overlapping class schedule |
 |--|--|
 | Quality attributes | Time efficiency, responsiveness |
-| App status and context | Diego, an economics student, finishes one class at 11:50 a.m. and must be in another at 12:10 p.m. He opens SUMAQ to check if he can grab a quick snack in between. |
+| App status and context | Diego, an economics student, finishes one class at 11:50 a.m. and must be in another at 12:30 p.m. He opens SUMAQ to check if he can grab a quick snack in between. |
 | Changes in the context | Normally, he would waste time walking around campus trying to guess which restaurant has the shortest waiting time. |
 | System reaction | SUMAQ shows a **“Quick Eats” recommendation panel** with real-time waiting times and approximate walking distances. Diego immediately identifies a café with 5-minute waiting time and 3 minutes walking distance, ensuring he can eat without being late. |
 
@@ -532,7 +532,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 | Quality attributes | Personalization, usability |
 | App status and context | Miguel, a biology student who is vegetarian, opens SUMAQ to find lunch options close to his faculty. |
 | Changes in the context | Many restaurant menus mix vegetarian and non-vegetarian dishes, making it harder for Miguel to quickly find meals that fit his diet. |
-| System reaction | SUMAQ applies Miguel’s saved preferences and filters menus automatically, showing only vegetarian dishes with price and wait time estimates. The app highlights new vegetarian options he hasn’t tried before. |
+| System reaction | SUMAQ applies Miguel’s saved preferences and filters menus, showing only vegetarian dishes with price and wait time estimates. The app highlights new vegetarian options he hasn’t tried before. |
 
 
 
