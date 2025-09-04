@@ -412,9 +412,37 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 5. She taps Submit. The system confirms: “Thank you for your review, it has been successfully submitted”
 6. Pepa sees her review appear in her profile under Review History, helping her and others remember the experience for future visits.
 
-## Functional scenario 11:
+## Functional Scenario 11: Finding a quick meal between classes
 
-## Functional scenario 12:
+**Persona:** Juan Martínez, sophomore law student.  
+
+**Context:** It’s Tuesday at noon. Juan just finished a class and has another one in 40 minutes. He wants to eat something balanced and fast without wasting time in long lines.  
+
+**Steps:**  
+1. Juan opens the **SUMAQ** app on his Android phone. The home screen loads with nearby restaurants.  
+2. He taps the **“Fast Service” filter**, which sorts restaurants by estimated waiting and serving time.  
+3. The app shows several options. Juan sees one restaurant with an average service time of 12 minutes and a healthy menu option.  
+4. He checks details: daily menu, price, location, and busiest hours.  
+5. Juan taps **“Reserve Order”**, so the restaurant starts preparing his meal before he arrives.  
+6. He picks up his food quickly, eats, and arrives to his next class on time, satisfied and less stressed.  
+
+---
+
+## Functional Scenario 12: Exploring new options
+
+**Persona:** Laura Sánchez, freshman psychology student.  
+
+**Context:** It’s Thursday afternoon. Laura is tired of eating at the same restaurant every day. She wants to try a new place that fits her budget and offers healthier meals.  
+
+**Steps:**  
+1. Laura opens the **SUMAQ** app and goes to the **“Discover” tab**.  
+2. The app displays new restaurants she hasn’t visited yet, with highlights like “Healthy Options” and “Student-Friendly Prices.”  
+3. She scrolls and finds a restaurant offering a quinoa and vegetable bowl at COP 18,000, which matches her health preference and budget filters.  
+4. Laura taps on the option and reads reviews from other students confirming that it’s affordable and tasty.  
+5. She saves the restaurant to her favorites list and decides to go there for lunch.  
+6. After eating, she feels happy with the variety, healthier choice, and the discovery of a new place.  
+
+
 
 # 9. Quality scenarios
 
