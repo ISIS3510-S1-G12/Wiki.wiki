@@ -256,7 +256,7 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 
 # 7. VD Map
 
-<img alt="VisualizationData" src="https://github.com/user-attachments/assets/b8cc8d63-c078-47e5-b5e5-35cd8e4dc47c" />
+<img alt="VisualizationData" src="https://github.com/user-attachments/assets/4ed84c4d-234f-478c-9c7b-561caef5f145" />
 
 # 8. Functional scenarios
 
