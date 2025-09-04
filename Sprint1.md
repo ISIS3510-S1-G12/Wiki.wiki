@@ -496,12 +496,13 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 
 |Member|Contribution|
 |---|---|
-|Gabriela Escobar||
-|María Pinzon||
-|Rodrigo Paz||
-|Angelica Ortiz||
-|Daniela Torres||
-|Maria Alejandra Londoño||
+|Gabriela Escobar| **MS2**: <br> - Interview, interview structure, summary, and identifying situation for carpooling problem <br>- Journey Map of the carpooling system <br>- Brainstorming explanation<br>- Contribution in the video of the prototype <br>**MS3**<br>- Empathy map of a 1st semester student <br>-Persona of a freshman student <br> **MS4** <br>- Creation of 2 PAS <br>- Contribution in creating and refining the buissness questions <br>- Contribution in creating the VD map<br> **Final Sprint deliverable** <br>- Checking and introducting the PAS <br>- Functional scenarios 9 and 10 <br>- Quality scenarios 7 and 8|
+|María Pinzon| |
+|Rodrigo Paz| |
+|Angelica Ortiz| |
+|Daniela Torres| |
+|Maria Alejandra Londoño| |
+
 
 
 
