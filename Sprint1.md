@@ -179,7 +179,8 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 <details>
 <summary><h3>Analytics persona</h3></summary>
 
-<img width="760" height="818" alt="analyticsPersona drawio" src="https://github.com/user-attachments/assets/0da39cde-1113-46c6-9b06-a0c07dea8c2b" />
+<img width="760" height="818" alt="analyticsPersona drawio (1)" src="https://github.com/user-attachments/assets/b602efcf-76ab-4d9e-8f84-ffaf64cacd23" />
+
 
 </details>
 
