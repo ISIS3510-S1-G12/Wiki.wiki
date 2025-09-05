@@ -137,7 +137,7 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 
 # 3. Context Canvas
 
-<img width="1000" height="750" alt="Captura de pantalla 2025-09-03 a la(s) 1 25 10 p m" src="https://github.com/user-attachments/assets/8d8527f1-b074-4455-b9bd-7da0738cbd6e" />
+<img width="500" height="375" alt="Captura de pantalla 2025-09-03 a la(s) 1 25 10 p m" src="https://github.com/user-attachments/assets/8d8527f1-b074-4455-b9bd-7da0738cbd6e" />
 
 
 # 4. Personas 
