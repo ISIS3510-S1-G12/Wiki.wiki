@@ -568,7 +568,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 | Changes in the context | Many restaurant menus mix vegetarian and non-vegetarian dishes, making it harder for Miguel to quickly find meals that fit his diet. |
 | System reaction | SUMAQ applies Miguel’s saved preferences and filters menus, showing only vegetarian dishes with price and wait time estimates. The app highlights new vegetarian options he hasn’t tried before. |
 
-### Quality scenario 11: Limited offline functionality  
+## Quality scenario 11: Limited offline functionality  
 
 | Scenario name     | Limited offline functionality |
 |--------------------------|-------------------------------|
@@ -579,7 +579,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 
 ---
 
-### Quality scenario 12: Excessive battery drain  
+## Quality scenario 12: Excessive battery drain  
 
 | Scenario name      | Excessive battery drain |
 |--------------------------|-------------------------|
