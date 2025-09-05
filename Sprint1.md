@@ -237,45 +237,59 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 **justification**:  Measures the adoption of critical permissions (location), which are necessary to enable key features like proximity to restaurants and maps.
 
 - What is the average amount of time that users spend in the app per session?
+
 **justification**: Helps evaluate engagement levels and detect whether users find value quickly or if they spend too long deciding, which may cause frustration.
 
 ### Type 2 — Direct User Experience Improvement
 - What percentage of today’s restaurant offers fall within the user’s budget range?
+
 **Justification**: Improves personalization and relevance by highlighting offers that students can realistically afford.
 
 - Which mealtime (lunch or dinner) does the user’s current time correspond to based on their schedule?
+
 **Justification**: Enhances the experience by anticipating needs according to the time of day, enabling timely recommendations or notifications.
 
 - Which of the user’s favorite restaurants are offering discounts today?
+
 **Justification**: Increases satisfaction by connecting users with personalized promotions in restaurants they already like.
 
 - How many days have passed since the user last tried a new restaurant?
+
 **Justification**: Encourages exploration of new dining options and helps prevent monotony in the user’s experience.
 
 ### Type 3 — Features Analysis
 - What is the relative frequency of interactions with the Offers tab compared to the Restaurant Map when users choose where to eat?
+
 **Justification**: Informs whether to prioritize improvements in the Offers tab or the Map based on where the user decides most.
 
 - What percentage of users click on the Chatbot assistant for recommendations versus those who ignore it?
+
 **Justification**: Evaluates the real usefulness of the chatbot, helping decide whether to invest more in it or simplify its functionality.
 
 - Which features are students using the least in the app (e.g., Favorites, Review History, Chatbot)?
+
 **Justification**: Identifies underused features that could be improved, redesigned, or removed to streamline the app.
 
 - How often do users check “Busiest Hours” before selecting a restaurant? 
+
 **Justification**: Measures the importance of the “Busiest Hours” feature to determine whether it should be further optimized or made more prominent in the User Interface.
 
 ### Type 4 — Benefits from Data
 - Based on geographical and temporal data from students and restaurants, which locations show the highest student concentration at specific times of day?
+
 **Justification**: Provides insights that external stakeholders can use for crowd management, safety, and resource planning.
+
 - Which restaurants have the highest loyalty rate (measured by repeat visits within a week)?
+
 **Justification**: Identifies highly loyal restaurants, allowing for potential strategic partnerships or promotional campaigns inside SUMAQ.
 
 ### Type 5 — Mixed (Cross-type)
 - Which parts of the app do users spend the most time on?
+
 **Justification**: his combines Type 1, since it measures session duration and engagement as an internal metric, with Type 3, because it identifies which features/screens retain the most user time to prioritize updates or removals.
 
 - Do users spend more time in certain parts of the app?
+
 **Justification**: This combines Type 1, monitoring time per feature as a system metric, with Type 2, because the insight can directly guide UI/UX improvements by highlighting where users concentrate their interactions.
 
 # 7. VD Map
