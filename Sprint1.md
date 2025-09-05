@@ -372,7 +372,7 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 5. The chatbot sets automatic reminders for each mealtime and tracks her spending in real time.  
 6. Thanks to SUMAQ, Laura eats regularly without overthinking, stays within budget, and keeps her energy up during exams.  
 
-## Functional scenario 6:Carlos Gómez, owner of a restaurant near campus. He wants to quickly promote a new vegetarian menu option to attract health-conscious students.  
+## Functional scenario 6:Promote a new vegetarian menu option to attract health-conscious students.  
 
 **Context**: It’s the first week of launch, and Carlos needs visibility for the new dish to compete with nearby restaurants.  
 
