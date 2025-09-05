@@ -555,6 +555,27 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 | Changes in the context | Many restaurant menus mix vegetarian and non-vegetarian dishes, making it harder for Miguel to quickly find meals that fit his diet. |
 | System reaction | SUMAQ applies Miguel’s saved preferences and filters menus, showing only vegetarian dishes with price and wait time estimates. The app highlights new vegetarian options he hasn’t tried before. |
 
+### Quality scenario 11: Limited offline functionality  
+
+| Scenario name     | Limited offline functionality |
+|--------------------------|-------------------------------|
+| **Quality attributes**   | Resilience, usability |
+| **App status and context** | Camila, a freshman student, opens SUMAQ while walking across campus to quickly check promotions. |
+| **Changes in the context** | She suddenly loses internet connection in a dead zone. Without offline access, she risks wasting time searching blindly. |
+| **System reaction** | SUMAQ displays cached data of her last viewed menus and promotions. The app notifies Camila that it will auto-refresh once connection is restored, allowing her to still make a decision. |
+
+---
+
+### Quality scenario 12: Excessive battery drain  
+
+| Scenario name      | Excessive battery drain |
+|--------------------------|-------------------------|
+| **Quality attributes**   | Efficiency, sustainability |
+| **App status and context** | Andrés, a master’s student, uses SUMAQ throughout the day to compare restaurants and promotions. His phone battery often runs low before classes end. |
+| **Changes in the context** | Heavy use of GPS and real-time updates drains his battery quickly, affecting his ability to keep using the app. |
+| **System reaction** | SUMAQ activates a *Battery Saver Mode* when it detects low power: it reduces update frequency, compresses images, and pauses background refresh. Andrés is notified that essential functions remain available without extra drain. |
+
+
 
 
 # 10. Video
