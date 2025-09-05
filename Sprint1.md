@@ -592,6 +592,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 
 
 # 10. Video
+https://youtu.be/prGPII3XXXg
 
 # 11. Contribution
 
