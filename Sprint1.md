@@ -233,6 +233,7 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 
 ### Type 1 — App’s Telemetry
 - How many devices have granted location access to the app?
+
 **justification**:  Measures the adoption of critical permissions (location), which are necessary to enable key features like proximity to restaurants and maps.
 
 - What is the average amount of time that users spend in the app per session?
