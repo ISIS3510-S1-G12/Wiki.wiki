@@ -277,8 +277,7 @@ The Problems–Alternatives–Solutions (PAS) method allows us to clearly identi
 **Justification**: This combines Type 1, monitoring time per feature as a system metric, with Type 2, because the insight can directly guide UI/UX improvements by highlighting where users concentrate their interactions.
 
 # 7. VD Map
-
-<img alt="VisualizationData" src="https://github.com/user-attachments/assets/4ed84c4d-234f-478c-9c7b-561caef5f145" />
+![VisualizationData (1)](https://github.com/user-attachments/assets/faa97ac1-fcae-4c45-b0e5-7f64ebca435a)
 
 # 8. Functional scenarios
 
