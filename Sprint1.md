@@ -376,27 +376,27 @@ Link: https://uniandes-my.sharepoint.com/:i:/g/personal/a_ortizb2_uniandes_edu_c
 ## Functional scenario 5:Planning meals during exam week with chatbot  
 **Persona**: Laura Martínez, first-semester design student. She often skips meals during exam periods because she feels stressed and has little time to decide where to eat.  
 
-**Context**: It’s the middle of finals week. Laura has back-to-back exams and wants to pre-plan her meals to avoid skipping them and to stay energized.  
+**Context**: It’s the middle of finals week. Laura has a lot of exams and wants to pre plan her meals to avoid skipping them and to stay energized.  
 
 **Steps**:  
 1. Laura opens the SUMAQ app on her Android phone.  
-2. She taps the chatbot icon and types: “Help me plan my meals for this exam week with a budget of COP 70,000.”  
+2. She taps the chatbot icon and types: “Help me plan my meals for this exam week with a budget of COP 100,000.”  
 3. The chatbot analyzes her budget and suggests daily menu options from different restaurants, balancing nutrition, variety, and price.  
 4. Laura reviews the plan, then confirms the recommended restaurants and meals.  
-5. The chatbot sets automatic reminders for each mealtime and tracks her spending in real time.  
+5. The chatbot sets automatic reminders for each mealtime.  
 6. Thanks to SUMAQ, Laura eats regularly without overthinking, stays within budget, and keeps her energy up during exams.  
 
-## Functional scenario 6:Promote a new vegetarian menu option to attract health-conscious students.  
+## Functional scenario 6:Promote a new vegetarian menu option.  
 
 **Context**: It’s the first week of launch, and Carlos needs visibility for the new dish to compete with nearby restaurants.  
 
 **Steps**:  
-1. Carlos logs into SUMAQ through the restaurant profile.  
-2. In the Menu section, he uploads the new “Veggie Bowl” with images, price, and description.  
-3. He tags it under “Vegetarian” so it appears in students dietary filters.  
+1. Carlos opens SUMAQ through the restaurant profile.  
+2. In the Menu section, he uploads the new Veggie Bowl with images, price, and description.  
+3. He tags it under Vegetarian so it appears in this filter for students.  
 4. SUMAQ highlights the dish in the Offers section and sends notifications to users who often search for vegetarian meals.  
 5. Students discover the promotion instantly and start ordering.  
-6. Carlos sees increased traffic to his restaurant and receives positive reviews, helping establish the dish as a bestseller.  
+6. Carlos sees increased traffic to his restaurant and receives positive reviews.  
 
 ## Functional scenario 7: Finding healthy options after the gym
 **Persona**: Marcela Suarez, architecture student. She enjoys training at the university gym and afterward looks for light, healthy meal options. 
@@ -575,8 +575,8 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 |--------------------------|-------------------------------|
 | Quality attributes   | Resilience, usability |
 | App status and context | Camila, a freshman student, opens SUMAQ while walking across campus to quickly check promotions. |
-| Changes in the context | She suddenly loses internet connection in a dead zone. Without offline access, she risks wasting time searching blindly. |
-| System reaction | SUMAQ displays cached data of her last viewed menus and promotions. The app notifies Camila that it will auto-refresh once connection is restored, allowing her to still make a decision. |
+| Changes in the context | She suddenly loses internet connection. Without offline access, she risks wasting time searching blindly. |
+| System reaction | SUMAQ displays cached data of her last viewed menus and promotions. The app notifies Camila that it will auto refresh once connection is restored, allowing her to still make a decision. |
 
 ---
 
@@ -587,7 +587,7 @@ App status and context | Martín Huertas, the owner of a nearby restaurant, upda
 | Quality attributes  | Efficiency, sustainability |
 | App status and context | Andrés, a master’s student, uses SUMAQ throughout the day to compare restaurants and promotions. His phone battery often runs low before classes end. |
 | Changes in the context | Heavy use of GPS and real-time updates drains his battery quickly, affecting his ability to keep using the app. |
-| System reaction | SUMAQ activates a Battery Saver Mode when it detects low power: it reduces update frequency, compresses images, and pauses background refresh. Andrés is notified that essential functions remain available without extra drain. |
+| System reaction | SUMAQ activates a Battery Saver Mode when it detects low power. It reduces update frequency, compresses images, and pauses background refresh. Andrés is notified that essential functions remain available without extra drain. |
 
 
 
