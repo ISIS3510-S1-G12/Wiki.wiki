@@ -3,3 +3,13 @@
 - **For restaurants**: Provides a channel to advertise menus and promotions, monitor customer feedback, and increase visibility among the university community.  
 
 # 2. UI/UX Desing 
+
+## Colour Palette
+
+## Fonts
+
+## Icons and Images
+
+## Prototype
+
+## Navigational Patterns
