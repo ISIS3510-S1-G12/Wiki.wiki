@@ -75,6 +75,16 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 
 
 ## Icons and Images
+- **Icons:**  
+- The Sumaq team used universal icons** so that users can quickly understand their meaning without additional explanation.  
+    - Example: magnifying glass for search, stars for ratings, chat bubble for chatbot, back arrow for returning.  
+  - Icons are line-based, minimalist, and consistent in style to maintain visual harmony in the app.  
+  - We did not use icons in the navigation bar, only text labels. This avoids confusion and ensures that users immediately understand the main sections.  
+
+- **Images:**  
+  - High quality food photography with natural lighting, so the user can get to know the food offer in the app.  
+  - Restaurant logos: circular or rounded shapes for familiarity and recognition.  
+  - Consistency in aspect ratio for dish photos to maintain alignment. 
 
 ## Prototype
 <img width="365" height="683" alt="Captura_de_pantalla_2025-09-12_a_la_s__8 24 14_p m -removebg-preview" src="https://github.com/user-attachments/assets/19421e7f-d37d-415c-af07-3291417ec3f7" />
@@ -89,11 +99,11 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 ### Navigation Patterns of the User Side
 
 #### 1. Tabbed navigation
-- Top bar with four tabs:  
-  - **Home** (highlighted in orange)  
-  - **Favorites**  
-  - **Offers**  
-  - **Review History**  
+- Navbar with four tabs:  
+  - Home 
+  - Favorites 
+  - Offers 
+  - Review History  
 - Allows quick switching between main sections.
 
 #### 2. Search-based navigation
@@ -101,12 +111,12 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 - Includes:  
   - Text field ("Search your restaurant")  
   - Search button (magnifying glass icon)  
-  - Chat/help icon  
+  - Chatbot 
 - Enables direct access to restaurants.
 
-#### 3. Spatial navigation
+#### 3. Map navigation
 - Map with restaurant pins.  
-- Provides a visual way to locate restaurants in the area.
+- Provides a visual way to locate restaurants in the area near to them.
 
 #### 4. List/card navigation
 - Scrollable list of restaurants under the map.  
@@ -117,33 +127,33 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
   - Restaurant logo or image  
 
 #### 5. Profile shortcut navigation
-- Avatar in the top-right corner leading to user settings or profile.
+- Avatar in the top right corner, leading to user settings or profile.
 
 
 ### Navigation Patterns of the Restaurant Side
 
 #### 1. Tabbed navigation
-- Tabs for switching between restaurant-specific sections:  
-  - **Menu** (highlighted)  
-  - **Offers**  
-  - **Review**  
+- Tabs for switching between restaurant specific sections:  
+  - Menu 
+  - Offers  
+  - Review  
 - Provides clear access to different types of restaurant content.
 
 #### 2. Back navigation
-- Back arrow next to the restaurant name ("Lucille").  
-- Allows returning to the previous screen (e.g., restaurant list).
+- Back arrow next to the restaurant name.  
+- Allows returning to the previous screen.
 
 #### 3. Spatial navigation
 - Embedded map showing the restaurant’s location.  
 - Helps users connect the menu with the physical place.
 
 #### 4. Contextual action
-- **Busiest Hours** button with an analytics icon.  
-- Offers time-based insights about the restaurant’s activity.
+- Busiest Hours button with an analytics icon.  
+- Offers time based insights about the restaurant’s activity.
 
 #### 5. Search-based navigation
-- Search bar labeled "Search a dish".  
-- Lets users quickly filter the menu.
+- Search bar labeled Search a dish or "Search your restaurant" with filters.  
+- Let's users quickly filter the menu.
 
 #### 6. List/card navigation
 - Scrollable menu items shown as cards.  
@@ -151,5 +161,4 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
   - Star rating  
   - Dish name  
   - Short description  
-  - Food image  
-  - "Edit" option for customization or modifications
+  - Food image
