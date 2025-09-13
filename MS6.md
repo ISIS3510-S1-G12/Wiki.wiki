@@ -24,26 +24,20 @@
 **Justification**
 
 * Mukta’s open and humanist forms make it ideal for titles that must immediately capture attention.
-
 * It projects clarity and transparency, aligning with SUMAQ’s promise of reducing uncertainty around menus, waiting times, and offers.
-
 * Its slightly warmer tone creates a welcoming first impression, which resonates with the app’s role as a daily guide for students and staff.
 
 **Usage**
 
 * **Main titles:** Use Mukta Bold/Extrabold to highlight core sections.
-
 * Acts as the visual anchor of each screen, making navigation intuitive.
-
 * **Consistency rule:** Restrict usage mainly to headings, keeping Mukta distinctive and impactful.
 
 **Benefits**
 
 * Ensures users quickly identify where they are within the app.
-
 * Gives SUMAQ a memorable and modern look while staying accessible.
-
-*  Performs well across different screen sizes without losing legibility.
+* Performs well across different screen sizes without losing legibility.
 
 
 ### Montserrat
@@ -57,17 +51,13 @@
 **Usage**
 
 * **Subtitles:** Use Montserrat to create a clear distinction from body text.
-
 * **Body text: ** Use Montserrat Regular for reviews, promotions, chatbot suggestions, etc.
-
 * **Role in hierarchy:** Serves as the foundation for continuous reading and data-heavy screens (e.g., offers list, restaurant details).
 
 **Benefits**
 
 * Optimized for long-form text and repetitive daily interactions.
-
 * Works seamlessly across captions, buttons, and labels without losing harmony.
-
 * Enhances SUMAQ’s credibility as a reliable source of real-time information.
 
 
