@@ -23,44 +23,54 @@
 
 **Justification**
 
-* Mukta’s open and humanist shapes create **clear and impactful titles**.
-* It maintains **excellent legibility on mobile devices**, even at smaller sizes.
-* Its design adds a **warm and approachable tone**, making key screens more inviting.
+* Mukta’s open and humanist forms make it ideal for titles that must immediately capture attention.
+
+* It projects clarity and transparency, aligning with SUMAQ’s promise of reducing uncertainty around menus, waiting times, and offers.
+
+* Its slightly warmer tone creates a welcoming first impression, which resonates with the app’s role as a daily guide for students and staff.
 
 **Usage**
 
-* **Titles (H1, H2):** Use Mukta Bold (700) for primary headings.
-* **Visual role:** Provides a strong anchor for hierarchy and highlights important sections.
-* **Weight strategy:** Limit usage to bold/semibold to keep its distinctive presence.
+* **Main titles:** Use Mukta Bold/Extrabold to highlight core sections.
+
+* Acts as the visual anchor of each screen, making navigation intuitive.
+
+* **Consistency rule:** Restrict usage mainly to headings, keeping Mukta distinctive and impactful.
 
 **Benefits**
 
-* **High readability:** Works well in both light and dark themes.
-* **Consistent tone:** Balances modern style with accessibility.
-* **Emphasis:** Ensures main titles are immediately recognizable.
+* Ensures users quickly identify where they are within the app.
 
+* Gives SUMAQ a memorable and modern look while staying accessible.
+
+*  Performs well across different screen sizes without losing legibility.
 
 
 ### Montserrat
 
 **Justification**
 
-* Montserrat’s geometric structure ensures **clarity and balance** across subtitles and body text.
-* Its versatility with multiple weights makes it ideal for **building hierarchy** in supporting content.
-* With a high x-height and consistent rhythm, it provides **reading comfort** for longer paragraphs.
+* Montserrat’s geometric precision and rhythm make it a perfect complement to Mukta.
+
+* It provides stability and readability for supporting text, such as subtitles, menus, and real-time restaurant details.
+
+* Its widespread use in UI design reinforces familiarity and trust, reducing friction for first-time users.
 
 **Usage**
 
-* **Subtitles (H3, H4):** Use Montserrat SemiBold (600) to differentiate from body text.
-* **Body text:** Use Montserrat Regular (400) for paragraphs and captions.
-* **Visual role:** Acts as the **foundation** for all supporting content in the interface.
+* **Subtitles:** Use Montserrat to create a clear distinction from body text.
+
+* **Body text: **Use Montserrat Regular for reviews, promotions, chatbot suggestions, etc.
+
+* **Role in hierarchy:** Serves as the foundation for continuous reading and data-heavy screens (e.g., offers list, restaurant details).
 
 **Benefits**
 
-* **Smooth readability:** Optimized for mobile UI and longer reading.
-* **Versatile hierarchy:** Works well across subtitles, buttons, and small labels.
-* **Modern look:** Complements Mukta without competing with it.
+* Optimized for long-form text and repetitive daily interactions.
 
+* Works seamlessly across captions, buttons, and labels without losing harmony.
+
+* Enhances SUMAQ’s credibility as a reliable source of real-time information.
 
 
 ## Icons and Images
