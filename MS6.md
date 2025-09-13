@@ -6,6 +6,8 @@
 
 ## Colour Palette
 
+Having two distinct color palettes for the User and Restaurant sides of the app provides a clear visual separation of roles while keeping a shared foundation of neutral and warm tones (#e5e5e6, #c37f53, #72322b). This duality enhances usability by helping each group—students/staff and restaurant owners—immediately recognize their environment and feel that the app is tailored to their specific needs. It reinforces SUMAQ’s mission of connecting both sides of the gastronomic experience while acknowledging that their perspectives and priorities are different.
+
 
 
 ### User side palette
