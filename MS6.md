@@ -51,9 +51,7 @@
 **Justification**
 
 * Montserrat’s geometric precision and rhythm make it a perfect complement to Mukta.
-
 * It provides stability and readability for supporting text, such as subtitles, menus, and real-time restaurant details.
-
 * Its widespread use in UI design reinforces familiarity and trust, reducing friction for first-time users.
 
 **Usage**
