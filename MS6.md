@@ -8,13 +8,17 @@
 
 Having two distinct color palettes for the User and Restaurant sides of the app provides a clear visual separation of roles while keeping a shared foundation of neutral and warm tones (#E5E5E6, #C37F53, #72322B). This duality enhances usability by helping each group: students/staff and restaurant owners immediately recognize their environment and feel that the app is tailored to their specific needs. It reinforces SUMAQ’s mission of connecting both sides of the gastronomic experience while acknowledging that their perspectives and priorities are different.
 
+<img width="70%" alt="Captura de pantalla 2025-09-12 a la(s) 10 19 11 p m" src="https://github.com/user-attachments/assets/9fe88dbc-f000-47d7-bb2d-00a0d5266b9e" />
+
 
 
 ### User side palette
 
 The use of purple (#792765) and rose (#A06596) for the User side communicates variety, creativity, and personalization, reflecting how SUMAQ helps students and staff break monotony and explore new food options. These tones suggest a sense of community and inclusiveness, encouraging users to discover promotions, track their budget, and enjoy a richer eating experience. In this way, the palette aligns with the app’s value proposition of making food choices more efficient, enjoyable, and diverse for the Uniandes community.
 
-<img width="500" height="500" alt="#792765 (2)" src="https://github.com/user-attachments/assets/9c86769e-fe40-4dee-bb36-0546520371ab" />
+<img width="70%" alt="Captura de pantalla 2025-09-12 a la(s) 10 18 45 p m" src="https://github.com/user-attachments/assets/3757d485-d0a4-4560-9a7d-c59df20d957f" />
+
+
 
 
 
@@ -76,7 +80,7 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 
 ## Icons and Images
 - **Icons:**  
-- The Sumaq team used universal icons** so that users can quickly understand their meaning without additional explanation.  
+- The Sumaq team used universal icons so that users can quickly understand their meaning without additional explanation.  
     - Example: magnifying glass for search, stars for ratings, chat bubble for chatbot, back arrow for returning.  
   - Icons are line-based, minimalist, and consistent in style to maintain visual harmony in the app.  
   - We did not use icons in the navigation bar, only text labels. This avoids confusion and ensures that users immediately understand the main sections.  
@@ -127,8 +131,7 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
   - Restaurant logo or image  
 
 #### 5. Profile shortcut navigation
-- Avatar in the top right corner, leading to user settings or profile.
-
+- Image of the user in the top right corner, leading to user profile.
 
 ### Navigation Patterns of the Restaurant Side
 
@@ -153,7 +156,7 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 
 #### 5. Search-based navigation
 - Search bar labeled Search a dish or "Search your restaurant" with filters.  
-- Let's users quickly filter the menu.
+- Lets users quickly filter the menu.
 
 #### 6. List/card navigation
 - Scrollable menu items shown as cards.  
