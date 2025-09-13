@@ -8,9 +8,6 @@
 
 Having two distinct color palettes for the User and Restaurant sides of the app provides a clear visual separation of roles while keeping a shared foundation of neutral and warm tones (#E5E5E6, #C37F53, #72322B). This duality enhances usability by helping each group: students/staff and restaurant owners immediately recognize their environment and feel that the app is tailored to their specific needs. It reinforces SUMAQ’s mission of connecting both sides of the gastronomic experience while acknowledging that their perspectives and priorities are different.
 
-<img width="70%" alt="Captura de pantalla 2025-09-12 a la(s) 10 19 11 p m" src="https://github.com/user-attachments/assets/9fe88dbc-f000-47d7-bb2d-00a0d5266b9e" />
-
-
 
 ### User side palette
 
@@ -27,7 +24,8 @@ The use of purple (#792765) and rose (#A06596) for the User side communicates va
 
 For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, and professionalism. These colors highlight the app as a reliable channel for communicating menus, promotions, and real-time availability. The cooler palette strengthens the perception of SUMAQ as a transparent and data-driven partner, helping restaurants optimize visibility and attract more customers. It emphasizes efficiency and reliability/values essential for businesses looking to grow and differentiate themselves in a competitive environment.
 
-<img width="500" height="500" alt="#792765 (3)" src="https://github.com/user-attachments/assets/8819173a-132c-4e7d-975a-37d942cbff40" />
+<img width="70%" alt="Captura de pantalla 2025-09-12 a la(s) 10 19 11 p m" src="https://github.com/user-attachments/assets/9fe88dbc-f000-47d7-bb2d-00a0d5266b9e" />
+
 
 
 ## Fonts
