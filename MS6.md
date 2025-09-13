@@ -166,7 +166,7 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 - Offers time based insights about the restaurant’s activity.
 
 #### 5. Search-based navigation
-- Search bar labeled Search a dish or "Search your restaurant" with filters.  
+- Search bar labeled Search a dish with filters.  
 - Lets users quickly filter the menu.
 
 #### 6. List/card navigation
