@@ -51,7 +51,7 @@
 **Usage**
 
 * **Subtitles:** Use Montserrat to create a clear distinction from body text.
-* **Body text: ** Use Montserrat Regular for reviews, promotions, chatbot suggestions, etc.
+* **Body text:** Use Montserrat Regular for reviews, promotions, chatbot suggestions, etc.
 * **Role in hierarchy:** Serves as the foundation for continuous reading and data-heavy screens (e.g., offers list, restaurant details).
 
 **Benefits**
