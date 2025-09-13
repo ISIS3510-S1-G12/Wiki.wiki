@@ -31,6 +31,9 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 
 ### Mukta
 
+<img width="176" height="72" alt="Captura de pantalla 2025-09-12 193531" src="https://github.com/user-attachments/assets/739ef44e-9119-4546-afc8-fbb680c85ab3" />
+
+
 **Justification**
 
 * Mukta’s open and humanist forms make it ideal for titles that must immediately capture attention.
