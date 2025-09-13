@@ -79,3 +79,70 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 ## Prototype
 
 ## Navigational Patterns
+# Navigation Patterns of the User Side
+
+## 1. Tabbed navigation
+- Top bar with four tabs:  
+  - **Home** (highlighted in orange)  
+  - **Favorites**  
+  - **Offers**  
+  - **Review History**  
+- Allows quick switching between main sections.
+
+## 2. Search-based navigation
+- Search bar below the tabs.  
+- Includes:  
+  - Text field ("Search your restaurant")  
+  - Search button (magnifying glass icon)  
+  - Chat/help icon  
+- Enables direct access to restaurants.
+
+## 3. Spatial navigation
+- Map with restaurant pins.  
+- Provides a visual way to locate restaurants in the area.
+
+## 4. List/card navigation
+- Scrollable list of restaurants under the map.  
+- Each card shows:  
+  - Star rating  
+  - Name and category  
+  - Offer information  
+  - Restaurant logo or image  
+
+## 5. Profile shortcut navigation
+- Avatar in the top-right corner leading to user settings or profile.
+
+
+# Navigation Patterns of the Restaurant Side
+
+## 1. Tabbed navigation
+- Tabs for switching between restaurant-specific sections:  
+  - **Menu** (highlighted)  
+  - **Offers**  
+  - **Review**  
+- Provides clear access to different types of restaurant content.
+
+## 2. Back navigation
+- Back arrow next to the restaurant name ("Lucille").  
+- Allows returning to the previous screen (e.g., restaurant list).
+
+## 3. Spatial navigation
+- Embedded map showing the restaurant’s location.  
+- Helps users connect the menu with the physical place.
+
+## 4. Contextual action
+- **Busiest Hours** button with an analytics icon.  
+- Offers time-based insights about the restaurant’s activity.
+
+## 5. Search-based navigation
+- Search bar labeled "Search a dish".  
+- Lets users quickly filter the menu.
+
+## 6. List/card navigation
+- Scrollable menu items shown as cards.  
+- Each card includes:  
+  - Star rating  
+  - Dish name  
+  - Short description  
+  - Food image  
+  - "Edit" option for customization or modifications
