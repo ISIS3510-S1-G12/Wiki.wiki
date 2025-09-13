@@ -77,6 +77,13 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 ## Icons and Images
 
 ## Prototype
+<img width="365" height="683" alt="Captura_de_pantalla_2025-09-12_a_la_s__8 24 14_p m -removebg-preview" src="https://github.com/user-attachments/assets/19421e7f-d37d-415c-af07-3291417ec3f7" />
+
+<img width="355" height="703" alt="Captura_de_pantalla_2025-09-12_a_la_s__8 25 20_p m -removebg-preview" src="https://github.com/user-attachments/assets/9ca07947-9cb5-435e-a13f-3ecec1330f18" />
+
+<img width="366" height="682" alt="Captura_de_pantalla_2025-09-12_a_la_s__8 26 28_p m -removebg-preview" src="https://github.com/user-attachments/assets/be3d0452-4490-4921-abc5-1b35435abf20" />
+
+### **Link:** https://www.figma.com/design/SnkpZFFoFKHR3ITLLfDl2i/moviles?node-id=2077-8133&t=zMGBuiDNzqkguR8A-1
 
 ## Navigational Patterns
 ### Navigation Patterns of the User Side
