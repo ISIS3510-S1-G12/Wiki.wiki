@@ -79,7 +79,19 @@ For restaurants, teal (#276F79) and light blue (#6BB8B2) convey trust, clarity, 
 ## Icons and Images
 - **Icons:**  
 - The Sumaq team used universal icons so that users can quickly understand their meaning without additional explanation.  
-    - Example: magnifying glass for search, stars for ratings, chat bubble for chatbot, back arrow for returning.  
+    - Magnifying glass for search  
+<img width="213" height="74" alt="image" src="https://github.com/user-attachments/assets/1b8f394c-1217-43fe-96dc-bf3ddcb34d3f" />
+
+    - Chat bubble for chatbot
+<img width="241" height="57" alt="image" src="https://github.com/user-attachments/assets/c080f4dd-e2ff-4f10-880a-6143eff5b53f" />
+
+    - Stars for rating
+<img width="160" height="126" alt="image" src="https://github.com/user-attachments/assets/20efa6d7-424b-4604-a450-b03693058c5c" />
+
+    - back arrow for returning
+<img width="91" height="83" alt="image" src="https://github.com/user-attachments/assets/8f92bbab-fb10-480f-85da-d9dab5cf4c3e" />
+
+
   - Icons are line-based, minimalist, and consistent in style to maintain visual harmony in the app.  
   - We did not use icons in the navigation bar, only text labels. This avoids confusion and ensures that users immediately understand the main sections.  
 
