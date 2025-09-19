@@ -17,4 +17,5 @@ This allows the app to optimize restaurant visibility, reduce food waste, and co
 
 # 2. Native prototype
 Flutter: https://github.com/ISIS3510-S1-G12/flutter.git
+
 Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
