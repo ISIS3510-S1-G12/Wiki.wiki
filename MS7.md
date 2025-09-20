@@ -66,3 +66,28 @@ Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
 
 
 #7
+
+<img width="436" height="947" alt="Captura de pantalla 2025-09-20 a la(s) 6 15 03 p  m" src="https://github.com/user-attachments/assets/5bfa9fac-d419-4a5a-b01e-4bae510bc20f" />
+
+<img width="437" height="944" alt="Captura de pantalla 2025-09-20 a la(s) 6 17 35 p  m" src="https://github.com/user-attachments/assets/1ac4de4e-7f2c-4615-aac1-35da7af897e0" />
+
+
+#8
+
+<img width="438" height="954" alt="Captura de pantalla 2025-09-20 a la(s) 6 16 11 p  m" src="https://github.com/user-attachments/assets/363ba7a5-dbdf-464a-b435-800cbd6271ee" />
+
+<img width="433" height="941" alt="Captura de pantalla 2025-09-20 a la(s) 6 17 19 p  m" src="https://github.com/user-attachments/assets/6c770037-7631-4ba7-99c2-7f9a6f1387d9" />
+
+
+#9
+
+<img width="437" height="946" alt="Captura de pantalla 2025-09-20 a la(s) 6 16 34 p  m" src="https://github.com/user-attachments/assets/e0f9c8b6-3fc5-4792-8db8-83281f821e4c" />
+
+<img width="441" height="947" alt="Captura de pantalla 2025-09-20 a la(s) 6 17 05 p  m" src="https://github.com/user-attachments/assets/9d86c5c4-7610-470b-bf9d-c100eabf6b79" />
+
+#10
+
+<img width="434" height="946" alt="Captura de pantalla 2025-09-20 a la(s) 6 18 27 p  m" src="https://github.com/user-attachments/assets/056a330e-9dd1-43fe-be29-42de80f2d775" />
+
+
+
