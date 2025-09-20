@@ -19,3 +19,50 @@ This allows the app to optimize restaurant visibility, reduce food waste, and co
 Flutter: https://github.com/ISIS3510-S1-G12/flutter.git
 
 Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
+
+
+--- 
+## Swift pages
+#1
+
+<img width="470" height="956" alt="Captura de pantalla 2025-09-20 a la(s) 5 46 00 p  m" src="https://github.com/user-attachments/assets/315d2bc7-6d0d-42e4-9686-661962612461" />
+
+#2
+
+<img width="452" height="946" alt="Captura de pantalla 2025-09-20 a la(s) 5 46 15 p  m" src="https://github.com/user-attachments/assets/972ef689-9f40-4ddd-869f-028076dd8c23" />
+
+
+#3 User side
+
+<img width="456" height="954" alt="Captura de pantalla 2025-09-20 a la(s) 6 00 16 p  m" src="https://github.com/user-attachments/assets/6f4add28-ee98-43d3-8fdd-b0e296e476af" />
+
+#3 Restaurant side
+
+<img width="440" height="957" alt="Captura de pantalla 2025-09-20 a la(s) 6 03 18 p  m" src="https://github.com/user-attachments/assets/0a7d8396-0f06-48b7-a0ee-f0207592a3d2" />
+
+
+#4 User side
+
+<img width="445" height="888" alt="Captura de pantalla 2025-09-20 a la(s) 6 00 32 p  m" src="https://github.com/user-attachments/assets/3cc3199b-f04a-46a4-acec-bb90386447e5" />
+
+#4 Restaurant side
+
+<img width="436" height="945" alt="Captura de pantalla 2025-09-20 a la(s) 6 05 11 p  m" src="https://github.com/user-attachments/assets/8a22474d-c976-4763-916f-6edc5b95e995" />
+
+# 5 User side
+
+<img width="436" height="950" alt="Captura de pantalla 2025-09-20 a la(s) 6 06 07 p  m" src="https://github.com/user-attachments/assets/28657e40-d894-4ac0-89e8-8e7e6e68b3eb" />
+
+#5 Restaurant side
+
+<img width="440" height="949" alt="Captura de pantalla 2025-09-20 a la(s) 6 03 41 p  m" src="https://github.com/user-attachments/assets/e727e74d-9fba-4823-99b6-9c2e800886e2" />
+
+# 6
+
+<img width="448" height="947" alt="Captura de pantalla 2025-09-20 a la(s) 6 01 32 p  m" src="https://github.com/user-attachments/assets/52ad9411-cf06-441f-b022-22ce9785eab7" />
+
+
+<img width="450" height="948" alt="Captura de pantalla 2025-09-20 a la(s) 6 02 12 p  m" src="https://github.com/user-attachments/assets/f1a4ea5e-d98b-472a-bff8-f114fd61354c" />
+
+
+# 7
