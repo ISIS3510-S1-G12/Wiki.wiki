@@ -97,6 +97,7 @@ Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
 
 #12 Restaurant detail - User Side
 
+<img width="469" height="981" alt="Captura de pantalla 2025-09-20 a la(s) 7 01 51 p  m" src="https://github.com/user-attachments/assets/10ae09ed-07de-41ea-aca9-f90fff42703d" />
 
 
 
