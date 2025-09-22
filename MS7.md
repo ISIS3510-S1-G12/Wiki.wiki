@@ -220,6 +220,8 @@ Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
 <img src="https://github.com/user-attachments/assets/9d86c5c4-7610-470b-bf9d-c100eabf6b79" width="400">
 
 13. ### Home - Restaurant Side
+![WhatsApp Image 2025-09-22 at 11 50 15](https://github.com/user-attachments/assets/6679c66c-caef-4248-bc53-bde854976a27)
+
 <img src="https://github.com/user-attachments/assets/056a330e-9dd1-43fe-be29-42de80f2d775" width="400">
 
 14. ### Upload your menu 
