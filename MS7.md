@@ -202,12 +202,14 @@ Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
 <img src="https://github.com/user-attachments/assets/e727e74d-9fba-4823-99b6-9c2e800886e2" width="400">
 
 9. ### Home page - User Side 
-<img src="https://github.com/user-attachments/assets/52ad9411-cf06-441f-b022-22ce9785eab7" width="400">
-<img src="https://github.com/user-attachments/assets/f1a4ea5e-d98b-472a-bff8-f114fd61354c" width="400">
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/2583a252-06f9-431b-9327-ae758ca09fc4" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/f6b4bd2b-e3dc-4b9d-a0a6-74581d903871" />
+
 
 10. ### Favorites - User Side 
-<img src="https://github.com/user-attachments/assets/5bfa9fac-d419-4a5a-b01e-4bae510bc20f" width="400">
-<img src="https://github.com/user-attachments/assets/1ac4de4e-7f2c-4615-aac1-35da7af897e0" width="400">
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/574cbdce-fd40-4a02-bb1e-42805fca62d0" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/01590924-8ec4-4f4f-80a3-a620ccaab989" />
+
 
 11. ### Offers - User Side 
 <img src="https://github.com/user-attachments/assets/363ba7a5-dbdf-464a-b435-800cbd6271ee" width="400">
@@ -225,7 +227,7 @@ Swift: https://github.com/ISIS3510-S1-G12/Swift-Sumaq.git
 <img src="https://github.com/user-attachments/assets/47820e9d-b454-49e5-895e-05d1243ec9fd" width="400">
 
 15. ### Restaurant detail - User Side
-<img src="https://github.com/user-attachments/assets/10ae09ed-07de-41ea-aca9-f90fff42703d" width="400">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2b7f485c-a4d3-4826-8849-f287c4d65430" />
 
 
 ---
