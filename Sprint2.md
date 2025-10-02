@@ -10,6 +10,26 @@
 
 # Business Questions
 
+## Swift
+
+## BQ 1:
+
+## BQ 2:
+
+## BQ 3:
+
+
+## Flutter
+
+
+## BQ 4:
+
+## BQ 5:
+
+## BQ 6:
+
+
+
 # Analytics pipeline
 
 # Architectural Design
