@@ -79,7 +79,9 @@
 ### Entity Relationship Diagram
 
 <img width="820" height="510" alt="diagramas e r - moviles sin post it (1)" src="https://github.com/user-attachments/assets/d708ccbd-e61f-472b-a8d5-0da49a9125bd" />
+
 ### Firestore Database
+
 <img width="700" height="200" alt="Captura de pantalla 2025-10-02 144550" src="https://github.com/user-attachments/assets/1fa112c3-cc9c-4a8b-a040-717855ab39f0" />
 
 ## Architecture
