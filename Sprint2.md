@@ -12,4 +12,4 @@
 
 # Analytics pipeline
 
-# Architectural Desing
+# Architectural Design
