@@ -71,6 +71,15 @@
 
 # Analytics pipeline
 
+
 # Architectural Design
+
+## Entity Relationship Diagram
+
+<img width="1640" height="1021" alt="diagramas e r - moviles sin post it" src="https://github.com/user-attachments/assets/adfb37b1-9685-43c1-b5fe-8ebcd122df00" />
+
+## Components Diagram
+
+
 
 # Implemented features
