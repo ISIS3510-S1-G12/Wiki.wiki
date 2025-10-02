@@ -80,6 +80,8 @@
 
 <img width="820" height="510" alt="diagramas e r - moviles sin post it (1)" src="https://github.com/user-attachments/assets/d708ccbd-e61f-472b-a8d5-0da49a9125bd" />
 
+An ER diagram is a clear picture of the information in the app, it shows what the main objects are and how they relate. It names the core entities: Users, Restaurants, Dishes, Offers, Reviews, Visits and shows the links between them with simple rules like “one restaurant has many dishes” or “one user can write many reviews.” By seeing this diagram, everyone shares the same mental model of the data, what belongs to what, and what cannot happen. It reduces ambiguity, reveals gaps or overlaps, and sets consistent names and meanings for fields. Because it’s visual, it helps teammates and other people quickly understand the scope of the information, how it is organized, and how changes in one part affect others. In short, the ER diagram is the simple, common language of the data: a map that makes the structure and logic of the information easy to see and discuss.
+
 ### Firestore Database
 
 <img width="700" height="200" alt="Captura de pantalla 2025-10-02 144550" src="https://github.com/user-attachments/assets/1fa112c3-cc9c-4a8b-a040-717855ab39f0" />
