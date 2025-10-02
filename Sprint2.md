@@ -12,23 +12,60 @@
 
 ## Swift
 
-## BQ 1:
+# BQ 1:
 
 **Type:**
 
-## BQ 2:
+**Rationale:**
 
-## BQ 3:
+**Implementation:**
+
+# BQ 2:
+
+**Type:**
+
+**Rationale:**
+
+**Implementation:**
+
+# BQ 3:
+
+**Type:**
+
+**Rationale:**
+
+**Implementation:**
 
 
 ## Flutter
 
 
-## BQ 4:
+# BQ 4:
 
-## BQ 5:
+**Type:**
 
-## BQ 6:
+**Rationale:**
+
+**Implementation:**
+
+
+# BQ 5:
+
+**Type:**
+
+**Rationale:**
+
+**Implementation:**
+
+
+# BQ 6:
+
+**Type:**
+
+**Rationale:**
+
+**Implementation:**
+
 
 
 
