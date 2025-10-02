@@ -1,4 +1,4 @@
-<h1 align="center"> Sprint 1 </h1>
+<h1 align="center"> Sprint 2 </h1>
 
 
 <h2 align="center">Microsprints deliverables:</h2>
