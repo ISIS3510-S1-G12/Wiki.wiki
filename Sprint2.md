@@ -81,10 +81,12 @@
 <img width="820" height="510" alt="diagramas e r - moviles sin post it (1)" src="https://github.com/user-attachments/assets/d708ccbd-e61f-472b-a8d5-0da49a9125bd" />
 
 
+## Architecture
+
 ## Components Diagram
 
 
-<img width="900" height="500" alt="Diagrama de componentes - Página 1 (6)" src="https://github.com/user-attachments/assets/b7aa8749-cb59-4a6f-b2cd-d1e5475a58ac" />
+<img width="800" height="450" alt="Diagrama de componentes - Página 1 (6)" src="https://github.com/user-attachments/assets/b7aa8749-cb59-4a6f-b2cd-d1e5475a58ac" />
 
 
 
