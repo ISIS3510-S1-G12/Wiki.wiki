@@ -93,7 +93,7 @@ In modeling the data, we decided to use references instead of embedding for fore
 
 ## Architecture
 
-## Components Diagram
+### Components Diagram
 
 
 
@@ -103,7 +103,8 @@ The component diagram provides a high-level and general view of the SUMAQ applic
 
 The importance of this diagram lies in its role as a conceptual map because it provides a global understanding of how the application should function, both for the Flutter and Swift versions, ensuring that all teams see the same structure of components, dependencies, and data flows. By staying at a general level, it serves as a shared architectural guide that aligns the development of both platforms and ensures consistency across different implementations.
 
+## Swift
 
-
+## Flutter
 
 # Implemented features
