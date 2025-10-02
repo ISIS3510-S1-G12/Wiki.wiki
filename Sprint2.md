@@ -74,7 +74,9 @@
 
 # Architectural Design
 
-## Entity Relationship Diagram
+## Database
+
+### Entity Relationship Diagram
 
 <img width="820" height="510" alt="diagramas e r - moviles sin post it (1)" src="https://github.com/user-attachments/assets/d708ccbd-e61f-472b-a8d5-0da49a9125bd" />
 
