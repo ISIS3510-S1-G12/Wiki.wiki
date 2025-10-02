@@ -99,6 +99,10 @@ In modeling the data, we decided to use references instead of embedding for fore
 
 <img width="800" height="450" alt="Diagrama de componentes - Página 1 (6)" src="https://github.com/user-attachments/assets/b7aa8749-cb59-4a6f-b2cd-d1e5475a58ac" />
 
+The component diagram provides a high-level and general view of the SUMAQ application, showing how the main modules, external APIs, and Firebase services interact. It highlights that the interface adapts its design depending on the role (color scheme changes for restaurants or users) and connects to Firebase Authentication to manage secure access. It also shows that Offers and Reviews are directly linked to the Menu/Dishes component, since every review or promotion must be associated with a specific dish. All components share the same app database, while Reviews additionally uses Firebase Storage to handle images uploaded by users as part of their comments. External services such as the Open Street API enrich the interface with map data, and Firebase Analytics combined with an analytics pipeline collect usage information to obtain insights and answer BQs.
+
+The importance of this diagram lies in its role as a conceptual map because it provides a global understanding of how the application should function, both for the Flutter and Swift versions, ensuring that all teams see the same structure of components, dependencies, and data flows. By staying at a general level, it serves as a shared architectural guide that aligns the development of both platforms and ensures consistency across different implementations.
+
 
 
 
