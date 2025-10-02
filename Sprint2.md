@@ -79,11 +79,12 @@
 ### Entity Relationship Diagram
 
 <img width="820" height="510" alt="diagramas e r - moviles sin post it (1)" src="https://github.com/user-attachments/assets/d708ccbd-e61f-472b-a8d5-0da49a9125bd" />
-
+<img width="700" height="200" alt="Captura de pantalla 2025-10-02 144550" src="https://github.com/user-attachments/assets/1fa112c3-cc9c-4a8b-a040-717855ab39f0" />
 
 ## Architecture
 
 ## Components Diagram
+
 
 
 <img width="800" height="450" alt="Diagrama de componentes - Página 1 (6)" src="https://github.com/user-attachments/assets/b7aa8749-cb59-4a6f-b2cd-d1e5475a58ac" />
