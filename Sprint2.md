@@ -80,6 +80,9 @@
 
 ## Components Diagram
 
+<img width="1980" height="1012" alt="Diagrama de componentes - Página 1 (5)" src="https://github.com/user-attachments/assets/6ae588a0-a718-437d-92c7-41aced80767e" />
+
+
 
 
 # Implemented features
