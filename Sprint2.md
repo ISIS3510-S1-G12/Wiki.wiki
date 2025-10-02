@@ -86,6 +86,11 @@ The ER diagram provides a concise and clear view of SUMAQ’s information struct
 
 <img width="700" height="200" alt="Captura de pantalla 2025-10-02 144550" src="https://github.com/user-attachments/assets/1fa112c3-cc9c-4a8b-a040-717855ab39f0" />
 
+Firebase is a strong choice for SUMAQ’s backend because it provides a cloud-native, serverless environment that integrates authentication, real-time database updates, file storage, and hosting in one platform. For a mobile app like this, the main advantages are real-time synchronization (restaurant menus and offers update instantly for all users), scalability (it can handle growth in the number of students and restaurants without complex server setups), offline support (data is cached on the device and synced later), and secure access rules (fine-grained control over who can read or write).
+
+In modeling the data, we decided to use references instead of embedding for foreign keys. This means, for example, that a Review document stores a reference to the User and the Restaurant, rather than containing all their data inside. The reason is that references avoid data duplication, keep documents small, and make updates consistent—if a restaurant changes its name, we update it once, and every review still points correctly to it. References also reflect the logical relationships in the ER diagram (one-to-many, many-to-many), and they support independent lifecycles. In short, referencing keeps the database clean, consistent, and easier to maintain as the app grows.
+
+
 ## Architecture
 
 ## Components Diagram
