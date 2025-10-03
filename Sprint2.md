@@ -78,7 +78,7 @@
 
 ### Entity Relationship (ER) Diagram
 
-<img width="1640" height="1051" alt="diagramas e r - moviles sin post it" src="https://github.com/user-attachments/assets/27a1b773-6fd0-481f-90b5-30d03dfef22e" />
+<img width="1640" height="1400" alt="diagramas e r - moviles sin post it" src="https://github.com/user-attachments/assets/27a1b773-6fd0-481f-90b5-30d03dfef22e" />
 
 
 The ER diagram provides a concise and clear view of SUMAQ’s information structure. It identifies the core entities: Users, Restaurants, Dishes, Offers, Reviews, Visits, and Chatbot Interactions with their key attributes and the relationships among them (e.g., one Restaurant has many dishes and Offers, one user writes many Reviews). The cardinalities clarify permissible multiplicities (one-to-many, many-to-one) and thus reveal business rules: reviews are attributable to a single restaurant and user, visits are time-stamped, user-restaurant events, offers are issued by restaurants within validity windows, etc. We produced the ER diagram to serve as a shared conceptual schema for the team because it fixes a common vocabulary, clarifies the meaning and boundaries of each concept, and exposes omissions or overlaps early. By making constraints and associations explicit, it supports sound reasoning about data integrity and consistent extensions of the model as the app grows. In short, the ER diagram is important because it formalizes the domain in a precise, visual form that aligns the team and sustains a coherent, evolvable information structure.
