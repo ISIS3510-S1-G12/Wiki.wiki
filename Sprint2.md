@@ -111,6 +111,11 @@ The importance of this diagram lies in its role as a conceptual map because it p
 
 The Swift app follows the MVC pattern to keep responsibilities clean and the codebase easy to reason about. Views are lightweight UI layers that render data and forward user actions. Controllers receive those actions, coordinate logic and services (e.g., calling Firebase/Auth, Firestore, Storage or location APIs), and update or invoke the Model. Models hold the domain data and rules, when the Model changes, it notifies the Controller, which then updates the UI. The diagram is not a formal artifact, but a visual sketch illustrating the flow from user actions to the controller and then to the model. When the model changes, it updates the view through the controller, with examples of the concrete classes used. We chose MVC because it enforces separation of concerns, reduces coupling, improves testability, supports parallel work across the team, and aligns with common iOS development practices, making onboarding and maintenance simpler. The diagram’s utility is to give a clear, high-level picture of how the project is structured and how responsibilities interact, so everyone shares the same mental model before diving into files or implementation details.
 
+### Singleton
+
+### Repository
+
+### Observer
 
 ## Flutter
 
