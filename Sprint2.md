@@ -28,10 +28,11 @@ Firebase Analytics automatically records session lifecycle and engagement via se
 **Type:** 5
 
 **Rationale:**
-Time concentration by feature reveals where users get value and where they may be stuck. It guides roadmap prioritization (invest in high-value areas), content curation (e.g., offers vs. menus), performance work (slow screens = long dwell), and UI simplification (if a step consumes disproportionate attention). It also enables benchmarking between Flutter and Swift builds to ensure parity.
+Time concentration by feature reveals where users get value and where they may be stuck. It guides roadmap prioritization, content curation (e.g., offers vs. menus), performance work , and UI simplification. It also enables benchmarking between Flutter and Swift builds to ensure parity.
 
 **Implementation:**
-Use screen-level analytics in the Swift app. Ensure the app logs screen_view with consistent parameters, like screen_name, and rely on Firebase Analytics Average engagement time per screen in the dashboard. For composite features that span multiple screens (e.g., “Explore Offers”), log a custom event on entry and exit (e.g., feature_open, feature_close with the feature name). In BigQuery, compute dwell time per screen or feature by summing user_engagement tied to each screen_name or by taking the time delta between feature_open and feature_close within a session. Segment by user role to compare usage patterns.
+Use screen-level analytics in the Swift app. Log the screen_view event with a consistent screen_name, and rely on the Firebase Analytics dashboard for Average engagement time per screen. When a feature spans multiple screens, emit two custom events: feature_open on entry and feature_close on exit. In BigQuery, compute dwell time per screen or feature by summing user_engagement for each screen_name, or by taking the time difference between feature_open and feature_close within the same session. 
+
 
 
 
@@ -40,11 +41,10 @@ Use screen-level analytics in the Swift app. Ensure the app logs screen_view wit
 **Type:** 5
 
 **Rationale:**
-This comparative question quantifies **distribution of attention** across sections and across **user segments**. It helps confirm hypotheses like “students linger on Offers, restaurants on Reviews,” identify learning curves or confusion, and detect opportunities for shortcuts or guidance. It also supports A/B evaluations and seasonality checks (e.g., lunch peaks on Menus vs. evening peaks on Favorites).
+This comparative question quantifies distribution of attention across sections and across user segments. It helps confirm hypotheses like “students linger on Offers, restaurants on Reviews,” identify learning curves or confusion, and detect opportunities for shortcuts or guidance. 
 
 **Implementation:**
-Reuse the same instrumentation as BQ2 to avoid duplication. Ensure **consistent `screen_view` naming** and add a parameter `section` when useful (e.g., `menus`, `offers`, `reviews`, `favorites`). In **GA4**, compare **Average engagement time** by screen/section. In **BigQuery**, group by `section` and segment by `user_role`, `platform`, or `app_version`, then test differences statistically if needed. If a section spans multiple screens, aggregate via the `feature_open`/`feature_close` custom events to derive precise feature-level dwell times.
-
+Reuse the instrumentation from BQ2 to avoid duplication. Keep screen and section names consistent and include a section parameter when it adds clarity (menus, offers, reviews, favorites). Use Firebase Analytics to compare Average engagement time by screen and by section. In BigQuery, group by section and segment by user role. For sections that span multiple screens, aggregate using feature_open and feature_close events to obtain precise feature-level dwell times.
 
 
 ## Flutter
