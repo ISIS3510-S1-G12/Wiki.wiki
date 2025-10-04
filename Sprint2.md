@@ -12,25 +12,25 @@
 
 ## Swift
 
-# BQ 1:
+# BQ 1: What is the average amount of time that users spend in the app per session?
 
-**Type:**
-
-**Rationale:**
-
-**Implementation:**
-
-# BQ 2:
-
-**Type:**
+**Type:** 1
 
 **Rationale:**
 
 **Implementation:**
 
-# BQ 3:
+# BQ 2: Which parts of the app do users spend the most time on?
 
-**Type:**
+**Type:** 5
+
+**Rationale:**
+
+**Implementation:**
+
+# BQ 3: Do users spend more time in certain parts of the app?
+
+**Type:** 5
 
 **Rationale:**
 
@@ -121,6 +121,9 @@ In the Swift app we apply the Singleton pattern for components that must be glob
 ### Repository
 <img width="625" height="270" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/93731e93-9f4b-475e-8c80-30500ccbbba6" />
 
+In the Swift app we adopt the Repository pattern to isolate domain logic from data-access details. A repository offers a clean set of operations—save, fetch, update, delete—over domain models, while hiding Firestore specifics, network calls, paging, and caching. We use this approach across core aggregates such as dishes, users, restaurants, offers, and reviews, so controllers interact with a stable, testable interface instead of scattering Firebase code through the UI. The diagram grounds the idea with the reviews case: a Reviews Repository coordinates a Query Object (to construct reusable, composable Firestore queries) and a Data Mapper (to translate between Firestore documents and Review domain objects). Controllers like "ReviewController" or views such as "AddReviewView" call the repository to persist or query, and the repository handles the translation and data access behind the scenes.
+
+This separation brings clear benefits because it reduces coupling to Firestore, improves unit testing via mock repositories, centralizes error handling and performance concerns, and keeps models independent of serialization formats. The diagram is intentionally general and technology-agnostic, it shows the flow and responsibilities rather than files or folders, so the same structure can be read and applied to dishes, users, restaurants, or offers. Its value is to make the boundary between domain and persistence explicit, align the team on where queries and mappings live, and provide a consistent blueprint for evolving the data layer without disrupting the rest of the app.
 
 
 ### Observer
