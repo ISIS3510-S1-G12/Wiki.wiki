@@ -58,7 +58,7 @@ Reuse the instrumentation from BQ2 to avoid duplication. Keep screen and section
 Measures the adoption of critical permissions (location), which are necessary to enable key features like proximity to restaurants and maps. A low percentage may indicate privacy concerns or unclear value communication to users.
 
 **Implementation:**  
-Track permission status via Firebase Analytics or a custom event. When the app requests location access, log an event such as `location_permission_granted` with a parameter `status` (granted, denied, permanently_denied).  
+Track permission status via Firebase Analytics or a custom event. When the app requests location access, log an event such as location_permission_granted with a parameter status (granted, denied, permanently_denied).  
 
 # BQ 5: What is the relative frequency of interactions with the Offers tab compared to the Restaurant Map when users choose where to eat?
 
@@ -68,8 +68,8 @@ Track permission status via Firebase Analytics or a custom event. When the app r
 Informs whether to prioritize improvements in the Offers tab or the Map based on where users decide most. If Offers drives more decisions, enhance deals and personalization; if Map dominates, optimize navigation and map performance.
 
 **Implementation:**  
-Log custom events like `offers_tab_selected` and `map_tab_selected` whenever users enter those sections.  
-Add an event `restaurant_selected` with a parameter `source` (offers, map, search, etc.) to identify where the choice originated.  
+Log custom events like offers_tab_selected and map_tab_selected whenever users enter those sections.  
+Add an event restaurant_selected with a parameter source (offers, map, search, etc.) to identify where the choice originated.  
 
 
 # BQ 6: Which features are students using the least in the app (e.g., Favorites, Review History, Chatbot)?
@@ -80,8 +80,7 @@ Add an event `restaurant_selected` with a parameter `source` (offers, map, searc
 Identifies underused features that could be improved, redesigned, or removed to streamline the app and focus on high-value interactions. Understanding feature usage among students supports better alignment with their needs.
 
 **Implementation:**  
-For each feature (Favorites, Review History, Chatbot, etc.), log events such as `favorites_opened`, `review_history_viewed`, `chatbot_used`.  
-Filter data for users with `role = student`.  
+For each feature (Favorites, Review History, Chatbot, etc.), log events such as favorites_opened and review_history_viewed in Firebase Analytics.  
 
 
 # List of implemented features
