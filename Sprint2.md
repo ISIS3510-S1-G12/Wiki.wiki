@@ -106,6 +106,11 @@ The importance of this diagram lies in its role as a conceptual map because it p
 
 ## Swift
 
+### MVC
+<img width="1480" height="531" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/9a25a8f1-58f9-4ef0-baf2-955f655497b8" />
+
+
+
 ## Flutter
 
 # Implemented features
