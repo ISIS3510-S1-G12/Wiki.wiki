@@ -76,6 +76,118 @@ Reuse the instrumentation from BQ2 to avoid duplication. Keep screen and section
 
 **Implementation:**
 
+# List of implemented features
+
+# Implemented Features – Swift (SUMAQ)
+
+##  User Side
+
+### Authentication & Session
+- **Login / Register:**  
+  Users can register or log in using Firebase Authentication.  
+  The session persists across views (Singleton pattern).  
+
+
+### Section 1 – Home (Map & Restaurants)
+- **Map View (Sensor – GPS):**  
+  Integrates OpenStreetMap tiles as external service.  
+- **Restaurant Detail View:**  
+  When selecting a restaurant pin, user can see restaurant photo, description, and actions:
+  - **Add Favorite:** Adds restaurant ID to user’s favorites collection.
+  - **Remove Favorite:** Removes the restaurant from favorites.
+  - **Visited Button:** Marks restaurant as visited.
+  - **People (Smart Feature – Bluetooth):**  
+    Detects nearby devices to estimate occupancy and display “people in restaurant”.
+  - **Do a Review (Camera Sensor):**  
+    Opens a form where user can write a review and optionally take or upload a photo.  
+    Uses Firebase Storage.
+- **Meal Time Notification (Context-aware / Type 2):**  
+  Shows alert at top of home screen (Breakfast / Lunch / Dinner) according to user’s local hour.
+
+###  Section 2 – Favorites
+- **Favorites List:**  
+  Displays all favorite restaurants of the logged-in user.  
+  Updates in real time when a restaurant is added or removed.
+- **Favorites Notifications (Analytics & Smart Feature):**  
+  Shows statistics such as:
+  - Total favorites.
+  - Favorites with active offers.
+  - Percentage of favorites with offers.
+  - List of restaurants with offers today.
+
+### Section 3 – Offers
+- **Offers Feed:**  
+  Aggregates all current offers from restaurants registered in the app.  
+  Each offer shows name, discount, and expiration date.
+- **Type 2 Question Integration**  
+
+
+###  Section 4 – Reviews
+- **User Reviews List:**  
+  Displays all reviews written by the current user.  
+  Auto-refreshes when a new review is created (Observer pattern).  
+- **Image Uploads (Sensor / External Service):**  
+  Each review may include an image uploaded to Firebase Storage.
+
+---
+
+##  Restaurant Side
+
+###  Authentication & Session
+- **Login / Register for Restaurants:**  
+  Restaurants authenticate via Firebase Auth; session persists.
+
+### Section 1 – Menu
+- **Add New Dish:**  
+  Form to create and upload a new dish.  
+  Once created, the dish appears in the restaurant’s own menu list.
+- **View Menu:**  
+  Displays all dishes belonging to the logged-in restaurant.
+
+###  Section 2 – Offers
+- **Create Offer:**  
+  Button to create a new offer.  
+- **View Offers:**  
+  Displays all offers created by the restaurant.  
+  Updates dynamically after each addition.
+
+### Section 3 – Reviews
+- **Restaurant Reviews View:**  
+  Shows all reviews made by users for this restaurant.  
+
+---
+
+##  Notifications Summary
+| Type | Context | Description |
+|------|----------|-------------|
+| **Favorites Summary** | User Side | Alerts about favorites count, favorites with offers, % favorites with offers, and restaurants with offers today. |
+| **Meal Time Reminder** | User Side | Push/in-app alert suggesting “Breakfast”, “Lunch”, or “Dinner” according to current hour (Type 2 Question). |
+
+---
+
+##  Integrations & Analytics
+
+- **Sensor usage:** GPS (Map), Camera (Review photo).  
+- **Smart features:** Bluetooth crowd estimation.  
+- **External services:** OpenStreetMap tiles (Map), Firebase (Auth, Firestore, Storage, Analytics).  
+- **Analytics events** 
+---
+
+## Sprint 2 Requirements
+
+| Requirement | Implemented Feature(s) |
+|--------------|------------------------|
+| (a) Sensor in the phone | Camera in Reviews, GPS in Map |
+| (b) Type 2 Question 1 | Save offers and user budget  |
+| (c) Type 2 Question 2 | Meal time alert (Breakfast/Lunch/Dinner) |
+| (d) Type 2 Question 3 | Favorites notification |
+| (e) Type 2 Question 4 | Add visited buttom |
+| (f) Context aware | |
+| (g) Smart feature | Bluetooth “People” count |
+| (h) User authentication | Firebase Auth  |
+| (i) External service | OpenStreetMap  |
+
+---
 
 
 
