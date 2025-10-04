@@ -113,6 +113,8 @@ The Swift app follows the MVC pattern to keep responsibilities clean and the cod
 
 ### Singleton
 
+<img width="450" height="400" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/9bccf9c3-3fa0-4616-8bb0-90914164afa1" />
+
 ### Repository
 
 ### Observer
