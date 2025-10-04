@@ -307,6 +307,43 @@ Using the Observer pattern is a good fit here because review creation, favorites
 
 ## Flutter
 
-# Implemented features
+# Implemented views
+
+# Swift 
+
+There are more views implemented, but these are the main views:
+
+##  User Side
+
+| Section | View (SwiftUI) | Responsible |
+|---|---|---|
+| Auth | LoginView | Gabriela Escobar |
+| Auth | RegisterView | Gabriela Escobar |
+| Auth | LogInAndRegisterView | Gabriela Escobar |
+| Role Choice | ChoiceUserView | Gabriela Escobar |
+| App Entry | ContentView | Gabriela Escobar |
+| Home (Map) | HomeUserView | Maria Pinzon |
+| Home (Map) | OSMMarkView | Maria pinzon |
+| Restaurant Detail (User) | UserRestaurantDetailView | Maria Pinzon |
+| Restaurant Detail (User) | DetailRestauFromUserView | Maria Pinzon |
+| Restaurant Detail (User) | PeopleNearbyView | Maria Pinzon |
+| Restaurant Detail (User) | AddReviewView | Rodrigo Paz |
+| Favorites | FavoritesUserView | Rodrigo Paz |
+| Favorites | FavoritesNotification | Rodrigo Paz |
+| Offers | OffersUserView | Maria Pinzon |
+| Reviews | ReviewHistoryUser | Rodrigo Paz |
+
+---
+
+##  Restaurant Side
+
+| Section | View (SwiftUI) | Responsible |
+|---|---|---|
+| Home  | RestaurantHomeView | Gabriela Escobar |
+| Menu | NewDishView | Rodrigo Paz|
+| Offers | RestaurantOffersView | Maria Pinzon |
+| Offers | NewOfferView | Maria Pinzon|
+| Reviews | RestaurantReviewView | Rodrigo Paz  |
+
 
 # Video
