@@ -162,6 +162,9 @@ These services provide scalability, reliability, and low-latency data access for
 ### MVC
 <img width="720" height="260" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/9a25a8f1-58f9-4ef0-baf2-955f655497b8" />
 
+<img width="245" height="368" alt="Captura de pantalla 2025-10-04 a la(s) 4 52 32 p m" src="https://github.com/user-attachments/assets/0c0520f6-da21-4ee0-b45d-730e84d64a70" />
+
+
 The Swift app follows the MVC pattern to keep responsibilities clean and the codebase easy to reason about. Views are lightweight UI layers that render data and forward user actions. Controllers receive those actions, coordinate logic and services (e.g., calling Firebase/Auth, Firestore, Storage or location APIs), and update or invoke the Model. Models hold the domain data and rules, when the Model changes, it notifies the Controller, which then updates the UI. The diagram is not a formal artifact, but a visual sketch illustrating the flow from user actions to the controller and then to the model. When the model changes, it updates the view through the controller, with examples of the concrete classes used. We chose MVC because it enforces separation of concerns, reduces coupling, improves testability, supports parallel work across the team, and aligns with common iOS development practices, making onboarding and maintenance simpler. The diagram’s utility is to give a clear, high-level picture of how the project is structured and how responsibilities interact, so everyone shares the same mental model before diving into files or implementation details.
 
 ### Singleton
