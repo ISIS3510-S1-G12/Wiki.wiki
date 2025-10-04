@@ -81,7 +81,7 @@ Reuse the instrumentation from BQ2 to avoid duplication. Keep screen and section
 
 # Analytics pipeline
 
-<img width="680" height="150" alt="AP" src="https://github.com/user-attachments/assets/516843af-8ee9-44da-b108-d99bcf805b2d" />
+<img width="884" height="195" alt="AP" src="https://github.com/user-attachments/assets/516843af-8ee9-44da-b108-d99bcf805b2d" />
 
 
 
