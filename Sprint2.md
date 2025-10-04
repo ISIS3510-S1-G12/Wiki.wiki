@@ -115,6 +115,9 @@ The Swift app follows the MVC pattern to keep responsibilities clean and the cod
 
 <img width="450" height="400" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/9bccf9c3-3fa0-4616-8bb0-90914164afa1" />
 
+In the Swift app we apply the Singleton pattern for components that must be globally unique and consistently shared across screens—i.e., one source of truth accessed by many views. This is useful for cross-cutting state and services that coordinate behavior app-wide (authentication state, role, lightweight profile/cache, configuration, etc.). The diagram illustrates this idea with the session as an example: several views obtain the same controller and read the same underlying instance, so updates propagate uniformly and we avoid duplicated state, divergent copies, or race conditions. Keeping such responsibilities centralized also clarifies where side effects live and makes the UI react predictably when the shared state changes. We use this pattern selectively only for truly global concern to preserve testability (protocols/mocks) and keep coupling in check. The diagram is a conceptual sketch that communicates this design choice at a high level: one shared instance, many consumers, clear data flow.
+
+
 ### Repository
 
 ### Observer
