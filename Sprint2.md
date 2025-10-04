@@ -134,8 +134,6 @@ The importance of this diagram lies in its role as a conceptual map because it p
 - The mobile app serves as the main interface for all interactions, such as browsing restaurants, managing user profiles, and viewing promotions.  
 - All events and user actions are logged for analytics and operational purposes.
 
----
-
 ### 2. Backend Platforms
 The backend infrastructure relies on **Firebase** services:
 
@@ -148,14 +146,10 @@ The backend infrastructure relies on **Firebase** services:
 
 These services provide scalability, reliability, and low-latency data access for the application.
 
----
-
 ### 3. Analytics Platforms
 - **Firebase Analytics** tracks user interactions, feature usage, and key engagement events within the app.  
 - Analytics data is automatically exported to **BigQuery** for further analysis and reporting.  
 - **BigQuery** allows the creation of custom queries and dashboards to gain insights into user behavior, engagement, and loyalty.
-
----
 
 ### 4. Notification Services
 - **Firebase In-App Messaging** sends contextual messages and recommendations directly within the app to enhance user engagement.  
