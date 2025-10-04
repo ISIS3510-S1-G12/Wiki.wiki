@@ -119,6 +119,9 @@ In the Swift app we apply the Singleton pattern for components that must be glob
 
 
 ### Repository
+<img width="625" height="270" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/93731e93-9f4b-475e-8c80-30500ccbbba6" />
+
+
 
 ### Observer
 <img width="430" height="215" alt="Captura de pantalla 2025-10-03 234626" src="https://github.com/user-attachments/assets/458c4603-8f94-47c0-a9c5-077b237699e2" />
