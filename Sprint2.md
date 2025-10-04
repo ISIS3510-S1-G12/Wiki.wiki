@@ -125,6 +125,43 @@ The component diagram provides a high-level and general view of the SUMAQ applic
 
 The importance of this diagram lies in its role as a conceptual map because it provides a global understanding of how the application should function, both for the Flutter and Swift versions, ensuring that all teams see the same structure of components, dependencies, and data flows. By staying at a general level, it serves as a shared architectural guide that aligns the development of both platforms and ensures consistency across different implementations.
 
+### System Architecture Diagram
+<img width="820" height="600" alt="Captura de pantalla 2025-10-04 a la(s) 12 55 37 p m" src="https://github.com/user-attachments/assets/c8d754e8-e5d2-4250-b28b-c4a01da85584" />
+
+
+### 1. Users and Mobile Application Layer
+- Users and Restaurants interact through a mobile application built using **Flutter** (cross-platform framework) and **Swift** (for iOS integration).  
+- The mobile app serves as the main interface for all interactions, such as browsing restaurants, managing user profiles, and viewing promotions.  
+- All events and user actions are logged for analytics and operational purposes.
+
+---
+
+### 2. Backend Platforms
+The backend infrastructure relies on **Firebase** services:
+
+- **Firebase Database (Firestore)**  
+  Stores all application data, including users, restaurants, favorites, visits, and reviews.  
+  Enables real-time data synchronization between users and devices.
+
+- **Firebase Storage**  
+  Manages images and other media assets (e.g., restaurant photos, user avatars, and offer images).
+
+These services provide scalability, reliability, and low-latency data access for the application.
+
+---
+
+### 3. Analytics Platforms
+- **Firebase Analytics** tracks user interactions, feature usage, and key engagement events within the app.  
+- Analytics data is automatically exported to **BigQuery** for further analysis and reporting.  
+- **BigQuery** allows the creation of custom queries and dashboards to gain insights into user behavior, engagement, and loyalty.
+
+---
+
+### 4. Notification Services
+- **Firebase In-App Messaging** sends contextual messages and recommendations directly within the app to enhance user engagement.  
+- **Push Notifications** are sent to users’ devices to deliver alerts, promotions, or reminders even when the app is inactive.
+
+
 ## Swift
 
 ### MVC
