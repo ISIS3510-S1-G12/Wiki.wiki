@@ -83,7 +83,7 @@ Reuse the instrumentation from BQ2 to avoid duplication. Keep screen and section
 
 <img width="884" height="195" alt="AP" src="https://github.com/user-attachments/assets/516843af-8ee9-44da-b108-d99bcf805b2d" />
 
-
+Link: https://lucid.app/lucidchart/25e76a2a-9da3-47b2-9b32-5c91c69af890/edit?viewport_loc=-2573%2C-1684%2C4117%2C1837%2C0_0&invitationId=inv_d6890c4d-90e0-44cd-878c-b58ab346bd77
 
 # Architectural Design
 
