@@ -121,6 +121,10 @@ In the Swift app we apply the Singleton pattern for components that must be glob
 ### Repository
 
 ### Observer
+<img width="430" height="215" alt="Captura de pantalla 2025-10-03 234626" src="https://github.com/user-attachments/assets/458c4603-8f94-47c0-a9c5-077b237699e2" />
+
+
+<img width="525" height="90" alt="Captura de pantalla 2025-10-03 234753" src="https://github.com/user-attachments/assets/dfde04d5-9cf3-490d-afec-8c085689d8b3" />
 
 ## Flutter
 
