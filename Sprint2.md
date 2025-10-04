@@ -117,6 +117,7 @@ In modeling the data, we decided to use references instead of embedding for fore
 
 ### Components Diagram
 
+<img width="800" height="450" alt="Diagrama de componentes - Página 1 (7)" src="https://github.com/user-attachments/assets/989beeaf-8cbd-4668-b571-6acd5c434ca1" />
 
 
 <img width="800" height="450" alt="Diagrama de componentes - Página 1 (6)" src="https://github.com/user-attachments/assets/b7aa8749-cb59-4a6f-b2cd-d1e5475a58ac" />
