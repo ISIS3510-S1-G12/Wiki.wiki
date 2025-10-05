@@ -96,6 +96,18 @@ Measures the adoption of critical permissions (location), which are necessary to
 
 **Implementation:**  
 Track permission status via Firebase Analytics or a custom event. When the app requests location access, log an event such as location_permission_granted with a parameter status (granted, denied, permanently_denied).  
+<img width="452" height="597" alt="Captura de pantalla 2025-10-04 234620" src="https://github.com/user-attachments/assets/e4c2c819-9b76-44ed-a80b-66d6e4d5669f" />
+<img width="445" height="597" alt="Captura de pantalla 2025-10-04 234634" src="https://github.com/user-attachments/assets/cbe078e7-2549-4e1c-bd29-200a673c4ce5" />
+
+
+*Event:* location_permission_granted1  
+*Parameter:* status → granted  
+*Session Parameter:* ga_session_number → 1
+
+*Results:*
+- 1 user has granted location permission successfully.  
+- The event was logged correctly based on the implementation.  
+- This confirms that the analytics setup for tracking location permission status is working as expected.
 
 # BQ 5: What is the relative frequency of interactions with the Offers tab compared to the Restaurant Map when users choose where to eat?
 
@@ -117,12 +129,17 @@ Add an event restaurant_selected with a parameter source (offers, map, search, e
 Identifies underused features that could be improved, redesigned, or removed to streamline the app and focus on high-value interactions. Understanding feature usage among students supports better alignment with their needs.
 
 **Implementation:**  
-For each feature (Favorites, Review History, Chatbot, etc.), log events such as favorites_opened and review_history_viewed in Firebase Analytics.  
+Track tab selections through Firebase Analytics using a custom event. Each time the user switches tabs via the TabController, log an event named tab_selected with a parameter tab_name (e.g., home, offers, favorites). This allows you to monitor how many times each tab is accessed. In Firebase Console, you’ll see the tab_selected event along with the parameter values for each tab, making it easy to analyze user interaction across different sections of the app and where the user spends the least amount of their time.
+   
+<img width="453" height="585" alt="Captura de pantalla 2025-10-04 233940" src="https://github.com/user-attachments/assets/8a775208-e5b3-4f8f-bba5-1699548643db" />   
+
+<img width="449" height="595" alt="Captura de pantalla 2025-10-04 233957" src="https://github.com/user-attachments/assets/7a4344ff-5a52-4da6-bbf0-c0aa598abd81" />
+
 
 
 # List of implemented features
 
-# Implemented Features – Swift (SUMAQ)
+# Implemented Features
 
 ##  User Side
 
@@ -140,12 +157,12 @@ For each feature (Favorites, Review History, Chatbot, etc.), log events such as 
   - **Add Favorite:** Adds restaurant ID to user’s favorites collection.
   - **Remove Favorite:** Removes the restaurant from favorites.
   - **Visited Button:** Marks restaurant as visited.
-  - **People (Smart Feature – Bluetooth):**  
+  - **People (Smart Feature – Bluetooth - Context Aware):**  
     Detects nearby devices to estimate occupancy and display “people in restaurant”.
   - **Do a Review (Camera Sensor):**  
     Opens a form where user can write a review and optionally take or upload a photo.  
     Uses Firebase Storage.
-- **Meal Time Notification (Context-aware / Type 2):**  
+- **Meal Time Notification (Type 2):**  
   Shows alert at top of home screen (Breakfast / Lunch / Dinner) according to user’s local hour.
 
 ###  Section 2 – Favorites
