@@ -365,10 +365,10 @@ There are more views implemented, but these are the main views:
 
 | Section | View (SwiftUI) | Responsible |
 |---|---|---|
+| Role Choice | ChoiceUserView | Gabriela Escobar | 
 | Auth | LoginView | Gabriela Escobar |
 | Auth | RegisterView | Gabriela Escobar |
 | Auth | LogInAndRegisterView | Gabriela Escobar |
-| Role Choice | ChoiceUserView | Gabriela Escobar |
 | App Entry | ContentView | Gabriela Escobar |
 | Home (Map) | HomeUserView | Maria Pinzon |
 | Home (Map) | OSMMarkView | Maria pinzon |
@@ -383,15 +383,88 @@ There are more views implemented, but these are the main views:
 
 ---
 
+- Role Choice  
+<img width="279" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 20 00 p m" src="https://github.com/user-attachments/assets/2bdd3ef5-1747-4c58-8293-bd4fab0f71d1" />
+
+- Auth
+
+Register
+
+<img width="291" height="636" alt="Captura de pantalla 2025-10-04 a la(s) 9 20 59 p m" src="https://github.com/user-attachments/assets/621a4fb6-d903-4680-9e4c-f0ad51ad3c28" />
+
+Login
+
+<img width="283" height="635" alt="Captura de pantalla 2025-10-04 a la(s) 9 22 14 p m" src="https://github.com/user-attachments/assets/e1cbb99e-6cce-494c-9148-1569c7d07bdf" />
+
+- Home
+<img width="292" height="635" alt="Captura de pantalla 2025-10-04 a la(s) 9 28 06 p m" src="https://github.com/user-attachments/assets/beffab7f-1507-496e-a82b-5ad0fb40525b" />
+
+Restaurant Detail:
+
+Home Detail
+
+<img width="286" height="636" alt="Captura de pantalla 2025-10-04 a la(s) 9 23 20 p m" src="https://github.com/user-attachments/assets/4dece3ed-1b1f-4ec0-a87d-f71a4667be5d" />
+
+Offers Detail
+
+<img width="287" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 25 18 p m" src="https://github.com/user-attachments/assets/a0cc94af-233f-457b-85d2-1e9754596573" />
+
+Reviews Detail
+
+<img width="289" height="630" alt="Captura de pantalla 2025-10-04 a la(s) 9 28 29 p m" src="https://github.com/user-attachments/assets/c77a27fe-4f0c-4375-b313-6e0e3ed8bcab" />
+
+<img width="287" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 30 49 p m" src="https://github.com/user-attachments/assets/83a657d2-e193-428e-9fa0-cadf41b4a82f" />
+
+- Favorites
+
+<img width="287" height="639" alt="Captura de pantalla 2025-10-04 a la(s) 9 26 24 p m" src="https://github.com/user-attachments/assets/5da477d2-a5de-4a94-bcd1-b19499152e99" />
+
+- Offers
+
+<img width="288" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 27 02 p m" src="https://github.com/user-attachments/assets/28b82c32-e03a-48db-92e7-083100b7feda" />
+
+- Review History
+
+<img width="286" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 37 15 p m" src="https://github.com/user-attachments/assets/771c0481-cb5f-413a-a39b-ee9d570bd276" />
+
+
 ##  Restaurant Side
 
 | Section | View (SwiftUI) | Responsible |
 |---|---|---|
 | Home  | RestaurantHomeView | Gabriela Escobar |
-| Menu | NewDishView | Rodrigo Paz|
+| Home | NewDishView | Rodrigo Paz|
 | Offers | RestaurantOffersView | Maria Pinzon |
 | Offers | NewOfferView | Maria Pinzon|
 | Reviews | RestaurantReviewView | Rodrigo Paz  |
+
+- Auth
+
+Register
+
+<img width="281" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 31 50 p m" src="https://github.com/user-attachments/assets/f680cc61-1d7d-4caf-a0d8-0b5eb887d3f5" />
+
+Login
+
+<img width="283" height="633" alt="Captura de pantalla 2025-10-04 a la(s) 9 33 22 p m" src="https://github.com/user-attachments/assets/9e7a4e49-3c25-4fc9-8f4a-d13278ec6cdf" />
+
+
+- Home
+
+<img width="285" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 32 17 p m" src="https://github.com/user-attachments/assets/b43f2898-0154-4730-9246-0f94cfb232ea" />
+
+<img width="284" height="632" alt="Captura de pantalla 2025-10-04 a la(s) 9 34 23 p m" src="https://github.com/user-attachments/assets/3d2eb539-4cba-42fd-ba7e-7b9006cbe605" />
+
+- Offers
+
+<img width="286" height="628" alt="Captura de pantalla 2025-10-04 a la(s) 9 33 53 p m" src="https://github.com/user-attachments/assets/321fb9c3-9b1c-4dcf-94d9-76660a83b7a3" />
+
+<img width="287" height="632" alt="Captura de pantalla 2025-10-04 a la(s) 9 34 08 p m" src="https://github.com/user-attachments/assets/0d169220-5d84-4437-a9b5-b3aeb1218e86" />
+
+
+- Reviews 
+
+<img width="291" height="625" alt="Captura de pantalla 2025-10-04 a la(s) 9 34 46 p m" src="https://github.com/user-attachments/assets/61b73490-1850-4a96-9349-b9b47bafdcb7" />
 
 
 # Video
