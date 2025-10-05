@@ -217,8 +217,8 @@ For each feature (Favorites, Review History, Chatbot, etc.), log events such as 
 | (b) Type 2 Question 1 | Save offers and user budget  |
 | (c) Type 2 Question 2 | Meal time alert (Breakfast/Lunch/Dinner) |
 | (d) Type 2 Question 3 | Favorites notification |
-| (e) Type 2 Question 4 | Add visited buttom |
-| (f) Context aware | |
+| (e) Type 2 Question 4 | Add visited button and notification |
+| (f) Context aware | Bluetooth|
 | (g) Smart feature | Bluetooth “People” count |
 | (h) User authentication | Firebase Auth  |
 | (i) External service | OpenStreetMap  |
