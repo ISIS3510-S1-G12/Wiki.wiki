@@ -237,11 +237,11 @@ For each feature (Favorites, Review History, Chatbot, etc.), log events such as 
 
 # Analytics pipeline
 
-<img width="884" height="195" alt="AP" src="https://github.com/user-attachments/assets/516843af-8ee9-44da-b108-d99bcf805b2d" />
+<img width="800" height="200" alt="Diagramas - Analytics Pipeline" src="https://github.com/user-attachments/assets/dd4df90e-7946-446d-a833-eb4e8f5fff40" />
 
 Link: https://lucid.app/lucidchart/25e76a2a-9da3-47b2-9b32-5c91c69af890/edit?viewport_loc=-2573%2C-1684%2C4117%2C1837%2C0_0&invitationId=inv_d6890c4d-90e0-44cd-878c-b58ab346bd77
 
-The analytics pipeline begins with user interactions in the SUMAQ app and the app logs structured events to Firebase Analytics. From there the data follows two complementary paths. One path syncs to Google Analytics where engagement indicators such as session metrics and screen performance are visible in the standard dashboard for fast monitoring and trend tracking. The other path exports raw events to BigQuery where data is stored and transformed to clean fields, enrich with attributes, compute derived measures such as dwell time by feature and cohort retention, and verify data quality. The processed tables connect to Looker Studio to build tailored dashboards that support segmentation, release comparisons, and goal tracking. This design provides quick visibility through Google Analytics while keeping a scalable foundation for deeper analysis in BigQuery and flexible reporting in Looker Studio.
+The analytics pipeline begins with user interactions in the SUMAQ app and the app logs structured events to Firebase Analytics. From there the data follows two complementary paths. One path syncs to Google Analytics where engagement indicators such as session metrics and screen performance are visible in the standard dashboard for fast monitoring and trend tracking. The other path exports raw events to BigQuery where data is stored and transformed to clean fields, enrich with attributes, compute derived measures such as dwell time by feature and cohort retention, and verify data quality.
 
 The diagram is useful because it makes this flow easy to understand at a glance. It shows the sources of events, the two data paths, and the points where teams consume information. By mapping responsibilities and interfaces it aligns product, engineering, and analytics on the same vocabulary and reduces ambiguity about where each metric is produced and where it is visualized. It also helps plan ownership and troubleshooting since it is clear which step feeds which system and where to look if a number is missing or incorrect.
 
