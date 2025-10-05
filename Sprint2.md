@@ -314,6 +314,47 @@ Using the Observer pattern is a good fit here because review creation, favorites
 
 ## Flutter
 
+### MVVM
+<img width="80%"  alt="Diagramas - Página 7" src="https://github.com/user-attachments/assets/f9a39e8c-9157-454f-8ee5-d561084f69dd" />
+
+<img width="30%"  alt="Captura de pantalla 2025-10-04 a la(s) 7 36 34 p m" src="https://github.com/user-attachments/assets/03c0de1e-778b-4c52-8608-b2db9aca5ce0" />
+
+The Flutter app follows the MVVM (Model–View–ViewModel) pattern to maintain a clean separation of responsibilities and ensure scalability across the project.Views are the UI components such as UserOffersPage, UserHomePage, and RestaurantOffersPage that display data and forward user interactions. They remain lightweight, containing no business logic. Instead, they observe and react to changes in the ViewModel state.
+ViewModels act as intermediaries between the UI and the underlying data models. Each ViewModel (for example, UserViewModel, RestaurantViewModel, OfferViewModel) holds the presentation logic, transforms raw data into UI-ready state, and exposes observable properties to the View. When users trigger actions such as selecting an offer or submitting a form, the ViewModel processes these UI events, updates the Models as needed, and emits updated data back to the View.Models contain the core business entities and rules, such as UserModel, RestaurantModel, OfferModel, or ReviewModel. They represent the source of truth for the domain layer and notify the ViewModels of model change events. This ensures that when data updates (for example, when new offers are fetched or a restaurant is reviewed), the ViewModel automatically reflects the changes and the View rebuilds accordingly.
+
+### Repository
+
+<img width="80%" alt="Diagramas - Página 8" src="https://github.com/user-attachments/assets/d2f51643-4d70-47d8-b1cd-cf49d1845973" />
+
+The Flutter app uses the Repository Pattern to separate data access from presentation logic and maintain a clean architecture. The Restaurant ViewModel, used by RestaurantHomePage, interacts only with the Restaurant Repository to fetch or persist data. It never communicates directly with Firebase.
+
+The Restaurant Repository manages all Firebase operations through two internal components:  
+- Query Object: Builds and executes Firebase queries, for example fetching restaurants or offers.  
+- Data Mapper: Converts Firebase documents into app models like RestaurantModel or OfferModel and maps data back when saving.
+
+The Firebase Datastore handles actual storage and retrieval. The Repository coordinates reads and writes, keeping Firebase logic isolated from the ViewModel.
+
+### Strategy
+
+<img width="80%"  alt="Diagramas - Página 9 (1)" src="https://github.com/user-attachments/assets/1006760a-7507-47b7-be6c-8785e3cad856" />
+
+The Flutter app applies the Strategy Pattern to handle different restaurant filtering behaviors in a flexible and extensible way.The Filter Context acts as the entry point for filtering operations. It maintains a reference to a specific filtering strategy and delegates the filtering logic to it. This allows the filtering behavior to be changed dynamically at runtime without modifying the context itself. The abstract class RestaurantFilter defines the common interface for all filtering strategies, exposing the execute() method that each concrete strategy implements differently.The strategies implemented an used are:return restaurants that currently have active offers, return restaurants without active offers.
+
+### Observer
+
+<img width="80%"  alt="Diagramas - Página 10" src="https://github.com/user-attachments/assets/3ce3c1f0-f10f-472d-8449-2b83750957cb" />
+
+
+
+<img width="40%" alt="Captura de pantalla 2025-10-04 a la(s) 7 34 54 p m" src="https://github.com/user-attachments/assets/299cff7d-190d-4304-bd16-c5d215a37cba" />
+
+The Flutter app uses the Observer Pattern to keep the user interface automatically updated when data changes in the ViewModel. In this diagram, the RestaurantViewModel acts as the subject or observable. It holds the application state related to restaurants and exposes a mechanism to notify observers whenever that state changes. When the ViewModel’s data is updated, it calls notifyListeners(), triggering updates in all registered observers.
+
+The RestaurantHomePage acts as the observer. It listens to changes in the RestaurantViewModel and rebuilds its UI whenever new data is emitted. This ensures that the screen always displays the most recent restaurant information without manual refreshes or redundant logic.
+
+This pattern promotes a reactive data flow, where the View reacts automatically to model changes. It also reduces coupling between the UI and the business logic, since the ViewModel does not need to directly manipulate the View. Flutter’s built-in ChangeNotifier and Consumer widgets implement this pattern natively, making it an ideal fit for ViewModel-driven architectures.
+
+
 # Implemented views
 
 # Swift 
