@@ -43,26 +43,30 @@ On average, each user interacts with the app for about **13 minutes per session*
 
 ### Interpretation: These results indicate **good engagement**, suggesting that users spend time exploring **offers, restaurants, and reviews** rather than quickly exiting.
 
+For the BQ 2 and 3 we used this query from BigQuery:
+<img width="862" height="464" alt="image" src="https://github.com/user-attachments/assets/0c57a01a-9a61-461f-82fc-0897926bb5ca" />
+
 
 # BQ 2: Which parts of the app do users spend the most time on?
 
 **Type:** 5
 
 **Rationale:**  
-Understanding which **screens or sections** capture the most user attention (e.g., **Home**, **Restaurant Detail**, **Favorites**, **Offers**, **Reviews**) helps identify **where users find the most value**.  
 
-Tracking this over time highlights **patterns of engagement**, enabling product teams to:
-- Prioritize improving **popular screens**.
-- Detect **underperforming areas** that need UX enhancements.
-- Assess the impact of **new features or navigation changes**.
-
+Understanding which screens or sections capture the most user attention (for example, Home, Restaurant Detail, Favorites, Offers, or Reviews) helps identify where users find the most value.
 
 **Implementation:**  
 
-In Swift, the implementation for answering this question was done by **registering screen events with Firebase Analytics in each main app view**.  
-In each SwiftUI view, such as UserHomeView, FavoritesUserView, or UserRestaurantDetailView, the .onAppear and .onDisappear modifiers were added to send **custom events** to the analytics service.
+In the Swift app, each main view logs screen events to Firebase Analytics to measure engagement time per section.
+This was implemented by adding custom tracking to the .onAppear and .onDisappear lifecycle methods of every main SwiftUI view, such as UserHomeView, FavoritesUserView, OffersUserView, and UserRestaurantDetailView.
 
+ **Results (from BigQuery)**
+| screen_name | num_events | total_minutes | avg_seconds_per_screen |
+|-------------|------------|---------------|------------------------|
+| /users      | 6          | 32.05         | 320.49                 |
 
+Firebase automatically labeled the Home screen as /users, which corresponds to ScreenName.home in our Swift code.
+This result shows that users spend about 32 minutes total (Around 5 minutes per session) on the Home screen, confirming that it’s the main hub where they explore restaurants, detail restaurants and dishes.
 
 
 # BQ 3: Do users spend more time in certain parts of the app?
@@ -70,11 +74,15 @@ In each SwiftUI view, such as UserHomeView, FavoritesUserView, or UserRestaurant
 **Type:** 5
 
 **Rationale:**
-This comparative question quantifies distribution of attention across sections and across user segments. It helps confirm hypotheses like “students linger on Offers, restaurants on Reviews,” identify learning curves or confusion, and detect opportunities for shortcuts or guidance. 
+By identifying which screens receive the most attention, we can validate user navigation patterns, detect friction, and prioritize improvements in underused areas.
 
 **Implementation:**
-Reuse the instrumentation from BQ2 to avoid duplication. Keep screen and section names consistent and include a section parameter when it adds clarity (menus, offers, reviews, favorites). Use Firebase Analytics to compare Average engagement time by screen and by section. In BigQuery, group by section and segment by user role. For sections that span multiple screens, aggregate using feature_open and feature_close events to obtain precise feature-level dwell times.
+We use Firebase Analytics to compare Average engagement time by screen and by section. BigQuery, to obtain precise feature-level dwell times. The implementation builds directly on the tracking already set up for BQ2.
+Each main view in the Swift app, such as UserHomeView, UserRestaurantDetailView, FavoritesUserView, and OffersUserView, uses .onAppear and .onDisappear to send analytics events through the AnalyticsService.
 
+**Results:**
+Currently, the dataset includes engagement data primarily for the Home screen (/users), which corresponds to ScreenName.home in Swift.
+This indicates that most user attention and interaction occur in the Home view, where users explore restaurants, dishes, and detail options.
 
 ## Flutter
 
