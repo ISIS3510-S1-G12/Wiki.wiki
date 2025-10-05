@@ -405,6 +405,9 @@ Home Detail
 
 <img width="286" height="636" alt="Captura de pantalla 2025-10-04 a la(s) 9 23 20 p m" src="https://github.com/user-attachments/assets/4dece3ed-1b1f-4ec0-a87d-f71a4667be5d" />
 
+<img width="289" height="634" alt="Captura de pantalla 2025-10-04 a la(s) 9 40 10 p m" src="https://github.com/user-attachments/assets/1d4f567d-0f29-437e-9a37-3290aa004ea1" />
+
+
 Offers Detail
 
 <img width="287" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 25 18 p m" src="https://github.com/user-attachments/assets/a0cc94af-233f-457b-85d2-1e9754596573" />
