@@ -412,52 +412,48 @@ There are more views implemented, but these are the main views:
 
 ---
 
-- Role Choice  
-<img width="279" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 20 00 p m" src="https://github.com/user-attachments/assets/2bdd3ef5-1747-4c58-8293-bd4fab0f71d1" />
+## Role Choice
+<img width="280" src="https://github.com/user-attachments/assets/2bdd3ef5-1747-4c58-8293-bd4fab0f71d1" />
 
-- Auth
+## Auth
 
-Register
+### Register
+<img width="280" src="https://github.com/user-attachments/assets/621a4fb6-d903-4680-9e4c-f0ad51ad3c28" />
 
-<img width="291" height="636" alt="Captura de pantalla 2025-10-04 a la(s) 9 20 59 p m" src="https://github.com/user-attachments/assets/621a4fb6-d903-4680-9e4c-f0ad51ad3c28" />
-
-Login
-
-<img width="283" height="635" alt="Captura de pantalla 2025-10-04 a la(s) 9 22 14 p m" src="https://github.com/user-attachments/assets/e1cbb99e-6cce-494c-9148-1569c7d07bdf" />
-
-- Home
-<img width="292" height="635" alt="Captura de pantalla 2025-10-04 a la(s) 9 28 06 p m" src="https://github.com/user-attachments/assets/beffab7f-1507-496e-a82b-5ad0fb40525b" />
-
-Restaurant Detail:
-
-Home Detail
-
-<img width="286" height="636" alt="Captura de pantalla 2025-10-04 a la(s) 9 23 20 p m" src="https://github.com/user-attachments/assets/4dece3ed-1b1f-4ec0-a87d-f71a4667be5d" />
-
-<img width="289" height="634" alt="Captura de pantalla 2025-10-04 a la(s) 9 40 10 p m" src="https://github.com/user-attachments/assets/1d4f567d-0f29-437e-9a37-3290aa004ea1" />
+### Login
+<img width="280" src="https://github.com/user-attachments/assets/e1cbb99e-6cce-494c-9148-1569c7d07bdf" />
 
 
-Offers Detail
+## Home
+<img width="280" src="https://github.com/user-attachments/assets/beffab7f-1507-496e-a82b-5ad0fb40525b" />
 
-<img width="287" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 25 18 p m" src="https://github.com/user-attachments/assets/a0cc94af-233f-457b-85d2-1e9754596573" />
 
-Reviews Detail
+## Restaurant Detail  
+### Home Detail
+<img width="280" src="https://github.com/user-attachments/assets/4dece3ed-1b1f-4ec0-a87d-f71a4667be5d" />  
+<img width="280" src="https://github.com/user-attachments/assets/1d4f567d-0f29-437e-9a37-3290aa004ea1" />
 
-<img width="289" height="630" alt="Captura de pantalla 2025-10-04 a la(s) 9 28 29 p m" src="https://github.com/user-attachments/assets/c77a27fe-4f0c-4375-b313-6e0e3ed8bcab" />
 
-<img width="287" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 30 49 p m" src="https://github.com/user-attachments/assets/83a657d2-e193-428e-9fa0-cadf41b4a82f" />
+## Offers Detail
+<img width="280" src="https://github.com/user-attachments/assets/a0cc94af-233f-457b-85d2-1e9754596573" />
 
-- Favorites
 
-<img width="287" height="639" alt="Captura de pantalla 2025-10-04 a la(s) 9 26 24 p m" src="https://github.com/user-attachments/assets/5da477d2-a5de-4a94-bcd1-b19499152e99" />
+## Reviews Detail
+<img width="280" src="https://github.com/user-attachments/assets/c77a27fe-4f0c-4375-b313-6e0e3ed8bcab" />  
+<img width="280" src="https://github.com/user-attachments/assets/83a657d2-e193-428e-9fa0-cadf41b4a82f" />
 
-- Offers
 
-<img width="288" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 27 02 p m" src="https://github.com/user-attachments/assets/28b82c32-e03a-48db-92e7-083100b7feda" />
+## Favorites
+<img width="280" src="https://github.com/user-attachments/assets/5da477d2-a5de-4a94-bcd1-b19499152e99" />
 
-- Review History
 
-<img width="286" height="629" alt="Captura de pantalla 2025-10-04 a la(s) 9 37 15 p m" src="https://github.com/user-attachments/assets/771c0481-cb5f-413a-a39b-ee9d570bd276" />
+## Offers
+<img width="280" src="https://github.com/user-attachments/assets/28b82c32-e03a-48db-92e7-083100b7feda" />
+
+
+## Review History
+<img width="280" src="https://github.com/user-attachments/assets/771c0481-cb5f-413a-a39b-ee9d570bd276" />
+
 
 
 ##  Restaurant Side
@@ -470,33 +466,129 @@ Reviews Detail
 | Offers | NewOfferView | Maria Pinzon|
 | Reviews | RestaurantReviewView | Rodrigo Paz  |
 
-- Auth
+## Auth
 
-Register
+### Register
+<img width="280" src="https://github.com/user-attachments/assets/f680cc61-1d7d-4caf-a0d8-0b5eb887d3f5" />
 
-<img width="281" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 31 50 p m" src="https://github.com/user-attachments/assets/f680cc61-1d7d-4caf-a0d8-0b5eb887d3f5" />
-
-Login
-
-<img width="283" height="633" alt="Captura de pantalla 2025-10-04 a la(s) 9 33 22 p m" src="https://github.com/user-attachments/assets/9e7a4e49-3c25-4fc9-8f4a-d13278ec6cdf" />
+### Login
+<img width="280" src="https://github.com/user-attachments/assets/9e7a4e49-3c25-4fc9-8f4a-d13278ec6cdf" />
 
 
-- Home
-
-<img width="285" height="631" alt="Captura de pantalla 2025-10-04 a la(s) 9 32 17 p m" src="https://github.com/user-attachments/assets/b43f2898-0154-4730-9246-0f94cfb232ea" />
-
-<img width="284" height="632" alt="Captura de pantalla 2025-10-04 a la(s) 9 34 23 p m" src="https://github.com/user-attachments/assets/3d2eb539-4cba-42fd-ba7e-7b9006cbe605" />
-
-- Offers
-
-<img width="286" height="628" alt="Captura de pantalla 2025-10-04 a la(s) 9 33 53 p m" src="https://github.com/user-attachments/assets/321fb9c3-9b1c-4dcf-94d9-76660a83b7a3" />
-
-<img width="287" height="632" alt="Captura de pantalla 2025-10-04 a la(s) 9 34 08 p m" src="https://github.com/user-attachments/assets/0d169220-5d84-4437-a9b5-b3aeb1218e86" />
+## Home
+<img width="280" src="https://github.com/user-attachments/assets/b43f2898-0154-4730-9246-0f94cfb232ea" />  
+<img width="280" src="https://github.com/user-attachments/assets/3d2eb539-4cba-42fd-ba7e-7b9006cbe605" />
 
 
-- Reviews 
+## Offers
+<img width="280" src="https://github.com/user-attachments/assets/321fb9c3-9b1c-4dcf-94d9-76660a83b7a3" />  
+<img width="280" src="https://github.com/user-attachments/assets/0d169220-5d84-4437-a9b5-b3aeb1218e86" />
 
-<img width="291" height="625" alt="Captura de pantalla 2025-10-04 a la(s) 9 34 46 p m" src="https://github.com/user-attachments/assets/61b73490-1850-4a96-9349-b9b47bafdcb7" />
 
+## Reviews
+<img width="280" src="https://github.com/user-attachments/assets/61b73490-1850-4a96-9349-b9b47bafdcb7" />
+
+# Flutter 
+
+There are more views implemented, but these are the main views:
+
+##  User Side
+
+| Section | View (FlutterUI) | Responsible |
+|---|---|---|
+| Role Choice | UserPage | Maria Alejandra Londoño | 
+| Auth | Login_widget,Register_widget | Maria Alejandra Londoño |
+| Auth | User_Login, User_Register | Maria Alejandra Londoño |
+| Home (Map) | UserHomePage| Maria Alejandra Londoño|
+| Home (Favorites) | UserFavoritesPage | Angelica Ortiz|
+| User (Form) | UserFormPage | Angelica Ortiz |
+| Home (Offers) | UserOfertasPage| Angelica Ortiz |
+| Home (Offers Restaurant) | RestaurantOffersPage | Angelica Ortiz |
+| Restaurant Detail (User) | WriteReviewPage | DanielaTorres |
+| Home(History Review) | UserReviewHistory | DanielaTorres |
+
+
+## Role Choice
+<img width="280" src="https://github.com/user-attachments/assets/af8804eb-d416-4b41-851f-fd5ff1b79cc4" />  
+<img width="280" src="https://github.com/user-attachments/assets/bdea8131-5459-4e2a-a29e-34d289be7aaf" />
+
+
+## Auth
+
+### Register
+<img width="280" src="https://github.com/user-attachments/assets/23fdda33-cdef-4644-9b61-ac0d080e29c5" />  
+<img width="280" src="https://github.com/user-attachments/assets/8285df56-29d2-4c19-b0ff-1b339da816ce" />
+
+### Login
+<img width="280" src="https://github.com/user-attachments/assets/d65e4019-0dbe-4e73-a14d-927e501969db" />
+
+
+## Home
+<img width="280" src="https://github.com/user-attachments/assets/2150db85-32c5-4f0a-8480-f9fc1ef1bcb0" />  
+<img width="280" src="https://github.com/user-attachments/assets/7d6a7f56-f802-412f-8fcb-162ef4a43f57" />
+
+## Restaurant Detail
+<img width="280" src="https://github.com/user-attachments/assets/9f6ef01a-a99a-4294-ac64-481dff368e50" />  
+<img width="280" src="https://github.com/user-attachments/assets/ce4f00ef-091e-4619-84ec-65fa72568102" />  
+<img width="280" src="https://github.com/user-attachments/assets/bc9ad21c-5e15-4a6f-be2f-31ed52084b56" />
+
+
+## Offers Detail
+<img width="280" src="https://github.com/user-attachments/assets/c60a76d2-ec6f-43a0-a2dd-f5c0b85bdb73" />
+
+
+## Reviews Detail
+<img width="280" src="https://github.com/user-attachments/assets/e3524914-c28e-4ad9-ac6a-c0a58298a98d" />
+
+
+## Favorites
+<img width="280" src="https://github.com/user-attachments/assets/cc993e8f-8447-4eba-9c94-5e0b03ee7786" />  
+<img width="280" src="https://github.com/user-attachments/assets/e7b44740-b27b-452d-99d6-f59450a57d96" />
+
+## Offers
+<img width="280" src="https://github.com/user-attachments/assets/cf119e04-57ef-4c55-99c9-2e9b73a3b81d" />  
+<img width="280" src="https://github.com/user-attachments/assets/30879b69-d88b-4c29-91b6-39fce55a4d45" />
+
+
+## Review History
+<img width="280" src="https://github.com/user-attachments/assets/9bb9243d-917a-491f-9601-d6521326e4da" />
+
+
+##  Restaurant Side
+
+| Section | View (SwiftUI) | Responsible |
+|---|---|---|
+| Auth |Restaurant_Login, RestaurantRegister | Maria Alejandra Londoño |
+| Home (Offers Restaurant) | RestaurantOffersPage | Angelica Ortiz |
+| Home (Restaurant) | RestaurantHomePage | DanielaTorres |
+| Home (Restaurant) | EditMenuPage | DanielaTorres |
+| Home (Restaurant) | DishFormPage | DanielaTorres |
+
+## Auth
+
+### Register
+<img width="280" src="https://github.com/user-attachments/assets/104f97f2-d1f8-422e-9326-7e3af865d383" />  
+<img width="280" src="https://github.com/user-attachments/assets/b90ddcbd-4fd2-4df7-ad37-07cd16de04fe" />
+
+### Login
+<img width="280" src="https://github.com/user-attachments/assets/655104e3-a336-4e3e-90bd-09132f56ecd6" />
+
+## Home
+<img width="280" src="https://github.com/user-attachments/assets/0e6d3dce-25d4-4f3e-972a-5a1215be87e0" />  
+<img width="280" src="https://github.com/user-attachments/assets/754028ad-fe6f-4b60-9c02-58791cf8c3e0" />  
+<img width="280" src="https://github.com/user-attachments/assets/be74d4d2-3d27-4791-867f-d5deb836edcf" />  
+<img width="280" src="https://github.com/user-attachments/assets/5a8703bd-431d-4114-8838-c943cc30932b" />
+
+
+## Offers
+<img width="280" src="https://github.com/user-attachments/assets/130fb58f-d240-44b8-a177-54d81e12631d" />  
+<img width="280" src="https://github.com/user-attachments/assets/5374972a-f437-4a4e-b951-92636acb8802" />
+
+
+## Reviews
+<img width="280" src="https://github.com/user-attachments/assets/5ec932c6-e7d3-439a-be58-a6b1c31f8fc0" />
+
+---
 
 # Video
+https://youtu.be/3sogwCOfHkQ
