@@ -20,18 +20,47 @@
 Average session duration is a core engagement signal. It helps detect whether users find value quickly or spend too long deciding, which can indicate friction. Tracking this metric over time allows us to assess the impact of UX changes, releases, and marketing campaigns.
 
 **Implementation:**
+
 Firebase Analytics automatically records session lifecycle and engagement via session_start and user_engagement, so this metric is available out of the box. In the Analytics dashboards you can see Average engagement time per session, track its trend over time, and apply the built-in filters and comparisons, so no extra code or custom timers needed.
+
+
+| Firebase Event     | Purpose                                    | Trigger                                                |
+|--------------------|--------------------------------------------|--------------------------------------------------------|
+| session_start    | Marks the beginning of a new user session  | When the app opens or returns from background          |
+| user_engagement  | Records foreground active time             | Automatically emitted periodically                     |
+| session_end      | Ends the current session                   | When the app is closed or inactive for >30 minutes     |
+
+<img width="898" height="523" alt="image" src="https://github.com/user-attachments/assets/9512dab8-d8f4-4494-8f8f-1292d751a2ae" />
+
+
+ ### Results
+According to **Firebase Analytics**, the metric **"Tiempo de interacción medio por usuario activo"** (*Average engagement time per active user*) shows:
+
+- **Average engagement time:** 13 minutes and 18 seconds  
+- **Average sessions per user:** 1.9
+
+On average, each user interacts with the app for about **13 minutes per session**, opening it almost **two times per analyzed period**.  
+
+### Interpretation: These results indicate **good engagement**, suggesting that users spend time exploring **offers, restaurants, and reviews** rather than quickly exiting.
 
 
 # BQ 2: Which parts of the app do users spend the most time on?
 
 **Type:** 5
 
-**Rationale:**
-Time concentration by feature reveals where users get value and where they may be stuck. It guides roadmap prioritization, content curation (e.g., offers vs. menus), performance work , and UI simplification. It also enables benchmarking between Flutter and Swift builds to ensure parity.
+**Rationale:**  
+Understanding which **screens or sections** capture the most user attention (e.g., **Home**, **Restaurant Detail**, **Favorites**, **Offers**, **Reviews**) helps identify **where users find the most value**.  
 
-**Implementation:**
-Use screen-level analytics in the Swift app. Log the screen_view event with a consistent screen_name, and rely on the Firebase Analytics dashboard for Average engagement time per screen. When a feature spans multiple screens, emit two custom events: feature_open on entry and feature_close on exit. In BigQuery, compute dwell time per screen or feature by summing user_engagement for each screen_name, or by taking the time difference between feature_open and feature_close within the same session. 
+Tracking this over time highlights **patterns of engagement**, enabling product teams to:
+- Prioritize improving **popular screens**.
+- Detect **underperforming areas** that need UX enhancements.
+- Assess the impact of **new features or navigation changes**.
+
+
+**Implementation:**  
+
+In Swift, the implementation for answering this question was done by **registering screen events with Firebase Analytics in each main app view**.  
+In each SwiftUI view, such as UserHomeView, FavoritesUserView, or UserRestaurantDetailView, the .onAppear and .onDisappear modifiers were added to send **custom events** to the analytics service.
 
 
 
