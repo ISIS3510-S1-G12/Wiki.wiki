@@ -18,4 +18,12 @@ Via notification (push): optional notifications can be triggered when new review
 
 ## 6. Data expiration policy
 
+In SUMAQ, data expiration focuses on keeping information relevant without deleting essential content such as restaurants, user profiles, or reviews. All key entities remain persistently stored in the local database and in Firebase, ensuring the app always has a complete dataset available, even when offline.
+
+Expiration is applied only to temporary or fast-changing attributes, mainly to control how often the app refreshes data rather than how long it is kept. For example, promotions, queue times, and crowd levels are revalidated every 10–15 minutes when connectivity is available. Other semi-dynamic information like schedules, images, or ratings is refreshed every 24 hours, while static data such as restaurant names, locations, and menus has no expiration and is only updated when the backend signals a change or the user triggers a manual refresh.
+
+Each stored object includes a timestamp (lastUpdatedAt) used to decide whether to fetch fresh data or use the cached version. If the device is offline, the app continues showing cached data even if the timestamp is old, marking it as “last updated X time ago” to maintain transparency.
+
+This policy ensures SUMAQ stays reliable and consistent: core data never disappears, temporary data stays fresh when possible, and users always have access to useful information, both online and offline, without unnecessary downloads or data loss.
+
 ## 7. How are you going to detect eventual connectivity events? On demand? with a background service?
