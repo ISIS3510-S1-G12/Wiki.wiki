@@ -1,5 +1,17 @@
 ## 1. Identify single points of failure (SPoF) in your app
 
+- Firebase Services:  
+  If any of these services fail or the user is offline, key features such as login, offer retrieval, and restaurant data become unavailable.
+
+- Network Dependency:
+  The app relies on real-time API calls to load restaurant lists, offers, and maps. A network outage prevents content loading and updates.
+
+- Map SDKs:
+  Require an active internet connection for map tiles, restaurant markers, and location search.
+
+- Firestore Reads Without Cache: 
+  On a fresh install or after cache clearing, there is no local data available, making the app unusable until the first successful sync.
+
 ## 2. What features will require an offline experience?
 
 ## 3. Storage limitations in the device
