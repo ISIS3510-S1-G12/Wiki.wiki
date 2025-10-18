@@ -14,6 +14,18 @@
 
 ## 2. What features will require an offline experience?
 
+Several features in SUMAQ would benefit from or require an offline experience to ensure usability and continuity when users temporarily lose connectivity for example, when they are inside university buildings or areas with poor signal. Since the app relies heavily on Firebase (which supports offline caching) and real-time data updates, the following features should be designed to function in offline mode:
+
+Feature | Reason for Offline Support | Offline Data Stored | Behavior When Offline | Sync Behavior (When Online)
+-- | -- | -- | -- | --
+Favorites (User Side) | Users should access their saved restaurants even without internet. | Cached restaurant names, images, offers, and details. | Displays last known list and info from local cache. | Updates data automatically once connection is restored.
+Restaurant Menu & Offers (Restaurant Side) | Restaurant owners may need to modify menus or offers during connection loss. | Locally stored menu and offer drafts. | Allows creation and editing of new items locally. | Uploads new or modified data to Firestore once online.
+User Reviews | Users may want to post a review immediately after eating, regardless of connectivity. | Review text, photos, timestamps, and restaurant IDs. | Allows users to write reviews and attach images offline. | Queues and uploads reviews to Firebase once network returns.
+Visited Button / Meal-Time Notifications | The feature depends mainly on local time and user input. | Visit status and local time events. | Allows marking restaurants as visited locally. | Syncs actions with Firestore automatically when back online.
+Map View (Partial Support) | Users may still want to see last visited areas without network. | Cached OpenStreetMap tiles and last GPS location. | Displays static cached map tiles and markers. | Reloads live map and nearby data when connection returns.
+Authentication Session Persistence | Prevent users from being logged out during temporary disconnections. | Cached Firebase Auth credentials. | Keeps session active and grants access to cached content. | Verifies session and refreshes tokens upon reconnection.
+
+
 ## 3. Storage limitations in the device
 
 When designing a connectivity strategy for the SUMAQ app, storage limitations on the device are an essential consideration that directly influence how data synchronization and offline access are managed across platforms. On iOS, the app includes a 64 MB memory cache limit for images and stores temporary files in the device’s documents directory, which is subject to iOS’s dynamic storage management and the user’s available free space. These constraints require a careful balance between caching and on demand fetching, emphasizing efficient image compression and downsampling (currently maximum dimension of 1600 px) to minimize file sizes. The connectivity strategy should include explicit policies for cache eviction and ensure the app remains responsive even on devices with limited capacity.  
