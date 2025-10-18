@@ -54,3 +54,16 @@ Each stored object includes a timestamp (lastUpdatedAt) used to decide whether t
 This policy ensures SUMAQ stays reliable and consistent: core data never disappears, temporary data stays fresh when possible, and users always have access to useful information, both online and offline, without unnecessary downloads or data loss.
 
 ## 7. How are you going to detect eventual connectivity events? On demand? with a background service?
+
+The app will detect connectivity events on demand and through real time listeners within the user interface layer rather than using a background service. Each time a network operation is triggered, such as fetching restaurants, offers, or user data, the app will first verify the current connectivity status. The system will subscribe to connectivity change events to react immediately when the network becomes available or unavailable. When the device goes offline, the application will notify the user with a banner or message and disable actions that require internet access. Once the connection is restored, cached data will synchronize automatically
+
+
+
+
+
+
+
+
+
+ChatGPT puede cometer errores. Comprueba la información importante.
+ChatGPT dice: Got it — here’s the same answer in Markdown code format **without mentioning Flutter or Swift**, written in a platform-agnostic way: ```markdown ## Connectivity Event Detection The app will detect connectivity events on demand and through real-time listeners within the user interface layer rather than using a background service. Each time a network operation is triggered, such as fetching restaurants, offers, or user data, the app will first verify the current connectivity status. The system will subscribe to connectivity change events to react immediately when the network becomes available or unavailable. When the device goes offline, the application will notify the user with an on-screen banner or message and disable actions that require internet access. Once the connection is restored, cached data will synchronize automatically. Continuous background monitoring will not be used to preserve battery life and comply with mobile operating system restrictions. ```
