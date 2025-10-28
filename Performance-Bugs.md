@@ -1,4 +1,52 @@
 # Swift
+
+## 1. Performance Points of Failure (PPoF) in the SUMAQ App
+
+### HTTP Requests
+1. **RestaurantsRepository.swift (lines 20–28)** — `all()`  
+   Loads all restaurants without pagination → high network usage and slow load.
+
+2. **OffersRepository.swift (lines 26–36)** — `listAll()`  
+   Loads all offers without pagination → excessive data transfer.
+
+3. **ReviewsRepository.swift (lines 88–101)** — `listForRestaurant(restaurantId:)`  
+   Fetches all reviews at once → large payload for popular restaurants.
+
+4. **DishesRepository.swift (lines 69–82)** — `listForRestaurant(uid:)`  
+   Loads all dishes for a restaurant → large payload for extensive menus.
+
+5. **UsersRepository.swift (lines 143–162)** — `getManyBasic(ids:)`  
+   Sequential chunked queries → multiple sequential network calls.
+
+---
+
+### Local I/O Access
+6. **ImageCache.swift (lines 28–43)** — `downsampled()`  
+   Performs heavy image processing on the main thread → UI freezes.
+
+---
+
+### Long Tasks Running Locally
+7. **MapController.swift (lines 22–70)** — `loadRestaurants()`  
+   Sequential geocoding loop → blocks main thread and delays map load.
+
+---
+
+### Painting Data to Scrollable Lists
+8. **HomeUserView.swift (lines 84–106, 143–148)**  
+   Renders all restaurant cards at once → memory spike and lag, no lazy loading.
+
+9. **UserRestaurantDetailView.swift (lines 435–499)**  
+   Renders all dishes, offers, and reviews in tabs simultaneously → UI slowdown.
+
+---
+
+### Bitmaps Usage
+10. **RemoteImage.swift (lines 32–61)** — `load()`  
+    Downloads full-resolution images and decodes on main thread → high memory and UI blocking.
+
+
+
 # Flutter
 ## 1. List of Performance Points of Failure
 
