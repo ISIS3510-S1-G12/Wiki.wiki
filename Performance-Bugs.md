@@ -14,7 +14,7 @@
 
 ## 2. Code Locations Involved with Each PPoF
 
-| PPoF | File  | Code Reference |
+| PPoF | File  | How |
 |------|-----------------|----------------|
 | HTTP Requests | /viewmodels/restaurant_viewmodel.dart fetchRestaurants() | Calls Firestore via _restaurantRepo.getRestaurants() |
 | Local I/O Access | /views/pages/user/user_home_page.dart | Uses SharedPreferences for offline restaurant caching |
