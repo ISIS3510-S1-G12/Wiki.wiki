@@ -75,8 +75,9 @@
 10. **UserRestaurantDetailView.swift** — lines **435–499**  
     Menu, Offers, and Reviews tabs rendering entire datasets at once.
 
+----
 
-## 3. Execution Decision for Each PPoF (Worker Thread / Async Function / No Need)
+## 3. Execution Decision for Each PPoF 
 
 ### HTTP Requests
 1. **RestaurantsRepository.swift** — `all()`  
