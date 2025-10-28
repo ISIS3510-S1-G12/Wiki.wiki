@@ -75,20 +75,59 @@
 10. **UserRestaurantDetailView.swift** — lines **435–499**  
     Menu, Offers, and Reviews tabs rendering entire datasets at once.
 
-## 3. Execution Decision for Each PPoF (Worker thread / Async / No need)
+# Swift
 
-| # | Location (File:Lines) | Execution Decision | Why |
-|---|------------------------|--------------------|-----|
-| 1 | MapController.swift:22–70 (`loadRestaurants`) | **Worker thread + Async** | Geocoding is CPU/network-bound and should not block UI; run in background with `withTaskGroup` / limited concurrency. |
-| 2 | RestaurantsRepository.swift:20–28 (`all()`) | **Async** | Pure network I/O; use async Firestore with pagination; UI only observes results on `@MainActor`. |
-| 3 | OffersRepository.swift:26–36 (`listAll()`) | **Async** | Network fetch; keep off main and page results. |
-| 4 | ReviewsRepository.swift:88–101 (`listForRestaurant`) | **Async** | Network calls may return large payloads; fetch asynchronously and page. |
-| 5 | DishesRepository.swift:69–82 (`listForRestaurant`) | **Async** | Network I/O; async with sectioned/paged loads. |
-| 6 | UsersRepository.swift:143–162 (`getManyBasic`) | **Worker thread + Async** | Fan-out of many requests; perform concurrent batches off main (limited parallelism). |
-| 7 | RemoteImage.swift:32–61 (`load` + base64 decode) | **Worker thread + Async** | Download is async; decoding/downsampling must run off the main thread to avoid jank. |
-| 8 | ImageCache.swift:28–43 (`downsampled`) | **Worker thread** | Heavy CGImage processing; move entirely to a background queue/`Task.detached`. |
-| 9 | HomeUserView.swift:84–106,143–148 (list render) | **No need (UI stays on main)** | Rendering must be on main; data fetching should be async and lists should be `Lazy*` to reduce work. |
-|10| UserRestaurantDetailView.swift:435–499 (tabs render) | **No need (UI stays on main)** | UI drawing remains on main; trigger per-tab data loads asynchronously and lazily. |
+## 3. Execution Decision for Each PPoF (Worker Thread / Async Function / No Need)
+
+### HTTP Requests
+1. **RestaurantsRepository.swift** — `all()`  
+   **Execution:** Async function  
+   **Reason:** Network-bound task; should be awaited asynchronously using Firestore async APIs with pagination.  
+
+2. **OffersRepository.swift** — `listAll()`  
+   **Execution:** Async function  
+   **Reason:** Network call that must not block the main thread; should run asynchronously with proper pagination and caching.  
+
+3. **ReviewsRepository.swift** — `listForRestaurant(restaurantId:)`  
+   **Execution:** Async function  
+   **Reason:** Fetching large payloads from Firestore must run asynchronously; UI should only update after awaited results.  
+
+4. **DishesRepository.swift** — `listForRestaurant(uid:)`  
+   **Execution:** Async function  
+   **Reason:** Firestore queries should be asynchronous to prevent UI delays and allow batched pagination.  
+
+5. **UsersRepository.swift** — `getManyBasic(ids:)`  
+   **Execution:** Worker thread + Async function  
+   **Reason:** Multiple batched queries in loops; should run concurrently using `TaskGroup` or background queue to avoid sequential waits.  
+
+
+### Local I/O Access
+6. **ImageCache.swift** — `downsampled()`  
+   **Execution:** Worker thread  
+   **Reason:** Heavy image downsampling using CGImage should never block UI; move processing to a background queue or `Task.detached`.  
+
+
+### Long Tasks Running Locally
+7. **MapController.swift** — `loadRestaurants()`  
+   **Execution:** Worker thread + Async function  
+   **Reason:** Geocoding multiple addresses must use background concurrency (`TaskGroup` with limited parallelism) to avoid blocking the main thread.  
+
+
+### Painting Data to Scrollable Lists
+8. **HomeUserView.swift**  
+   **Execution:** No need for worker thread  
+   **Reason:** Rendering must stay on the main thread, but data fetching should be asynchronous; implement `LazyVStack` for efficient rendering.  
+
+9. **UserRestaurantDetailView.swift**  
+   **Execution:** No need for worker thread  
+   **Reason:** UI rendering stays on main thread; use async tab data loading and pagination to prevent heavy rendering.  
+
+
+### Bitmaps Usage
+10. **RemoteImage.swift** — `load()`  
+    **Execution:** Worker thread + Async function  
+    **Reason:** Downloading and decoding large images should occur off the main thread; use async URLSession and background decoding to prevent UI blocking.
+
 
 
 # Flutter
