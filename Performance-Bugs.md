@@ -35,3 +35,14 @@
 | Bitmaps Usage | Async Function and Cache | Image loading and decoding handled off thread. |
 | Map Rendering | Main Thread | Map painting must run on UI thread. |
 | Frequent Callbacks | Async Function  | Use debouncing to prevent excessive event triggers and re renders. |
+
+## 4. Optimizatio Strategy for Each PPoF
+| PPoF | Optimization Strategy| Justification |
+|------|----------------|--------|
+| HTTP Requests | Caching and Async function (Future) |This strategy uses local cahing to avoid repeated network calls. It allows Firestore to handle requests asynchronously with Future or Stream to prevent UI blocking |
+| Local I/O Access |  Multi-threading (Isolate) and Caching |This allows to run disk read/write operations in an isolate to prevent UI frame drops. It implements caching layers to reduce frwquent I/O access.|
+| Long Tasks Locally |  Multi-threading (Isolate) | It runs geocoding or address-to-coordinate conversions on a background isolate using compute() or a custom isolate to avoid blocking the main thread. |
+| Painting Scrollable Lists | Micro-optimization, Lazy Loading and Widget Recycling | The strategy uses ListView.builder() which is already optimized, with efficient widget trees, constnat constructors and an AutomaticKeepAliveClientMixin for smootgscrolling in the app. |
+| Bitmaps Usage |Caching, Async Loading and Memory Managment | It uses cached_network_image for disk/memory chacing, for being able to load images asynchronously, and resize or compress large images to reduce memory footprint. |
+| Map Rendering | Main Thread Optimization and Marker Clustering| The Map rendering must stay on the UI thread, but it oprimizes vy reducing it's marker count, while using clustering and loading map layers lazily.|
+| Frequent Callbacks | Async Function and Debouncing/Throttling | This strategy apply debouncing to event listeners and run async updates to reduce unnecessary re-renders |
