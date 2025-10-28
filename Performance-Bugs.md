@@ -3,44 +3,92 @@
 ## 1. Performance Points of Failure (PPoF) in the SUMAQ App
 
 ### HTTP Requests
-1. **RestaurantsRepository.swift (lines 20–28)** — `all()`  
+1. **RestaurantsRepository.swift** — `all()`  
    Loads all restaurants without pagination → high network usage and slow load.
 
-2. **OffersRepository.swift (lines 26–36)** — `listAll()`  
+2. **OffersRepository.swift** — `listAll()`  
    Loads all offers without pagination → excessive data transfer.
 
-3. **ReviewsRepository.swift (lines 88–101)** — `listForRestaurant(restaurantId:)`  
+3. **ReviewsRepository.swift** — `listForRestaurant(restaurantId:)`  
    Fetches all reviews at once → large payload for popular restaurants.
 
-4. **DishesRepository.swift (lines 69–82)** — `listForRestaurant(uid:)`  
+4. **DishesRepository.swift** — `listForRestaurant(uid:)`  
    Loads all dishes for a restaurant → large payload for extensive menus.
 
-5. **UsersRepository.swift (lines 143–162)** — `getManyBasic(ids:)`  
+5. **UsersRepository.swift** — `getManyBasic(ids:)`  
    Sequential chunked queries → multiple sequential network calls.
 
 
 ### Local I/O Access
-6. **ImageCache.swift (lines 28–43)** — `downsampled()`  
+6. **ImageCache.swift** — `downsampled()`  
    Performs heavy image processing on the main thread → UI freezes.
 
 
 ### Long Tasks Running Locally
-7. **MapController.swift (lines 22–70)** — `loadRestaurants()`  
+7. **MapController.swift** — `loadRestaurants()`  
    Sequential geocoding loop → blocks main thread and delays map load.
 
 
 ### Painting Data to Scrollable Lists
-8. **HomeUserView.swift (lines 84–106, 143–148)**  
+8. **HomeUserView.swift**  
    Renders all restaurant cards at once → memory spike and lag, no lazy loading.
 
-9. **UserRestaurantDetailView.swift (lines 435–499)**  
+9. **UserRestaurantDetailView.swift**  
    Renders all dishes, offers, and reviews in tabs simultaneously → UI slowdown.
 
 
 ### Bitmaps Usage
-10. **RemoteImage.swift (lines 32–61)** — `load()`  
+10. **RemoteImage.swift** — `load()`  
     Downloads full-resolution images and decodes on main thread → high memory and UI blocking.
 
+----
+
+## 2. Locations in the Code Involved with the PPoFs
+
+1. **MapController.swift** — lines **22–70**  
+   Sequential geocoding inside `loadRestaurants()` blocking the main thread.
+
+2. **RestaurantsRepository.swift** — lines **20–28**  
+   `all()` method fetching all restaurants without pagination.
+
+3. **OffersRepository.swift** — lines **26–36**  
+   `listAll()` method loading all offers at once.
+
+4. **ReviewsRepository.swift** — lines **88–101**  
+   `listForRestaurant(restaurantId:)` method fetching all reviews in a single call.
+
+5. **DishesRepository.swift** — lines **69–82**  
+   `listForRestaurant(uid:)` method loading all dishes for each restaurant.
+
+6. **UsersRepository.swift** — lines **143–162**  
+   `getManyBasic(ids:)` method performing sequential Firestore batch queries.
+
+7. **ImageCache.swift** — lines **28–43**  
+   `downsampled()` performing heavy CGImage processing on the main thread.
+
+8. **RemoteImage.swift** — lines **32–61**  
+   `load()` downloading and decoding large images directly on the main thread.
+
+9. **HomeUserView.swift** — lines **84–106, 143–148**  
+   Restaurant list rendering without lazy loading, causing UI lag.
+
+10. **UserRestaurantDetailView.swift** — lines **435–499**  
+    Menu, Offers, and Reviews tabs rendering entire datasets at once.
+
+## 3. Execution Decision for Each PPoF (Worker thread / Async / No need)
+
+| # | Location (File:Lines) | Execution Decision | Why |
+|---|------------------------|--------------------|-----|
+| 1 | MapController.swift:22–70 (`loadRestaurants`) | **Worker thread + Async** | Geocoding is CPU/network-bound and should not block UI; run in background with `withTaskGroup` / limited concurrency. |
+| 2 | RestaurantsRepository.swift:20–28 (`all()`) | **Async** | Pure network I/O; use async Firestore with pagination; UI only observes results on `@MainActor`. |
+| 3 | OffersRepository.swift:26–36 (`listAll()`) | **Async** | Network fetch; keep off main and page results. |
+| 4 | ReviewsRepository.swift:88–101 (`listForRestaurant`) | **Async** | Network calls may return large payloads; fetch asynchronously and page. |
+| 5 | DishesRepository.swift:69–82 (`listForRestaurant`) | **Async** | Network I/O; async with sectioned/paged loads. |
+| 6 | UsersRepository.swift:143–162 (`getManyBasic`) | **Worker thread + Async** | Fan-out of many requests; perform concurrent batches off main (limited parallelism). |
+| 7 | RemoteImage.swift:32–61 (`load` + base64 decode) | **Worker thread + Async** | Download is async; decoding/downsampling must run off the main thread to avoid jank. |
+| 8 | ImageCache.swift:28–43 (`downsampled`) | **Worker thread** | Heavy CGImage processing; move entirely to a background queue/`Task.detached`. |
+| 9 | HomeUserView.swift:84–106,143–148 (list render) | **No need (UI stays on main)** | Rendering must be on main; data fetching should be async and lists should be `Lazy*` to reduce work. |
+|10| UserRestaurantDetailView.swift:435–499 (tabs render) | **No need (UI stays on main)** | UI drawing remains on main; trigger per-tab data loads asynchronously and lazily. |
 
 
 # Flutter
