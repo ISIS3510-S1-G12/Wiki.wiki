@@ -42,38 +42,38 @@
     Downloads full-resolution images and decodes on main thread → high memory and UI blocking.
 
 ----
-
 ## 2. Locations in the Code Involved with the PPoFs
 
-1. **MapController.swift** — lines **22–70**  
-   Sequential geocoding inside `loadRestaurants()` blocking the main thread.
+1. **RestaurantsRepository.swift** — lines **20–28**  
+   `all()` method fetching all restaurants without pagination, causing high network usage and long initial load.
 
-2. **RestaurantsRepository.swift** — lines **20–28**  
-   `all()` method fetching all restaurants without pagination.
+2. **OffersRepository.swift** — lines **26–36**  
+   `listAll()` method loading all offers at once, increasing latency and bandwidth usage.
 
-3. **OffersRepository.swift** — lines **26–36**  
-   `listAll()` method loading all offers at once.
+3. **ReviewsRepository.swift** — lines **88–101**  
+   `listForRestaurant(restaurantId:)` fetching all reviews in one call, creating large payloads for popular restaurants.
 
-4. **ReviewsRepository.swift** — lines **88–101**  
-   `listForRestaurant(restaurantId:)` method fetching all reviews in a single call.
+4. **DishesRepository.swift** — lines **69–82**  
+   `listForRestaurant(uid:)` loading all dishes for each restaurant, generating large requests for big menus.
 
-5. **DishesRepository.swift** — lines **69–82**  
-   `listForRestaurant(uid:)` method loading all dishes for each restaurant.
+5. **UsersRepository.swift** — lines **143–162**  
+   `getManyBasic(ids:)` performing sequential Firestore chunked queries, leading to multiple round trips.
 
-6. **UsersRepository.swift** — lines **143–162**  
-   `getManyBasic(ids:)` method performing sequential Firestore batch queries.
+6. **ImageCache.swift** — lines **28–43**  
+   `downsampled()` method running CGImage operations on the main thread, blocking UI during heavy image processing.
 
-7. **ImageCache.swift** — lines **28–43**  
-   `downsampled()` performing heavy CGImage processing on the main thread.
+7. **MapController.swift** — lines **22–70**  
+   `loadRestaurants()` performs sequential geocoding inside a loop, blocking the main thread and slowing map load.
 
-8. **RemoteImage.swift** — lines **32–61**  
-   `load()` downloading and decoding large images directly on the main thread.
+8. **HomeUserView.swift** — lines **84–106, 143–148**  
+   Renders the entire list of restaurants at once without lazy loading, causing UI lag and high memory consumption.
 
-9. **HomeUserView.swift** — lines **84–106, 143–148**  
-   Restaurant list rendering without lazy loading, causing UI lag.
+9. **UserRestaurantDetailView.swift** — lines **435–499**  
+   Loads and renders all dishes, offers, and reviews at once across tabs, impacting rendering performance.
 
-10. **UserRestaurantDetailView.swift** — lines **435–499**  
-    Menu, Offers, and Reviews tabs rendering entire datasets at once.
+10. **RemoteImage.swift** — lines **32–61**  
+    `load()` downloads and decodes large full-resolution images on the main thread, resulting in UI freezes and memory spikes.
+
 
 ----
 
