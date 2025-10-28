@@ -129,6 +129,88 @@
     **Reason:** Downloading and decoding large images should occur off the main thread; use async URLSession and background decoding to prevent UI blocking.
 
 
+## 4. Optimization Strategy for Each PPoF
+
+### HTTP Requests
+1. **RestaurantsRepository.swift — `all()`**  
+   **Strategy:**  
+   - **Pagination by cursor** (`limit`, `startAfter`)  
+   - **Server-side projection** (only fields for card list)  
+   - **SWR cache** (show cached page, refresh in background)  
+   - **Async function** with cancellation support  
+   - **Prefetch next page** when scroll nears end
+
+2. **OffersRepository.swift — `listAll()`**  
+   **Strategy:**  
+   - **Order + limit on server** (e.g., `orderBy(createdAt desc)`)  
+   - **Pagination** (page size 20–30)  
+   - **Result caching** (in-memory LRU + disk)  
+   - **Async function** + retry with backoff
+
+3. **ReviewsRepository.swift — `listForRestaurant(restaurantId:)`**  
+   **Strategy:**  
+   - **Infinite scroll pagination** (e.g., 20 per page)  
+   - **Lightweight DTO** (omit heavy/user extras)  
+   - **Index/query by `restaurantId + createdAt`** to avoid client-side sort  
+   - **Async function** with debounce when filters change
+
+4. **DishesRepository.swift — `listForRestaurant(uid:)`**  
+   **Strategy:**  
+   - **Segmented queries** by category/tab + **pagination**  
+   - **Cache per category** (mem+disk)  
+   - **Prefetch only visible section**  
+   - **Async function** (cancel previous loads on tab switch)
+
+5. **UsersRepository.swift — `getManyBasic(ids:)`**  
+   **Strategy:**  
+   - **Concurrent batching** with **`withTaskGroup`** (limit 3–4 in flight)  
+   - **Deduplicate IDs** before querying  
+   - **LRU cache** of user basics (keyed by id)  
+   - **Async function**; fall back to partial results if some batches fail
+
+
+### Local I/O Access
+6. **ImageCache.swift — `downsampled()`**  
+   **Strategy:**  
+   - Move downsampling to **background worker** (`Task.detached`)  
+   - **Compute target size** from container and downsample accordingly  
+   - **NSCache with cost** (bytes) + raise cap; **disk cache** for thumbnails  
+   - **Pool CGImageSource** or reuse buffers to reduce allocations
+
+
+### Long Tasks Running Locally
+7. **MapController.swift — `loadRestaurants()`**  
+   **Strategy:**  
+   - **Concurrent geocoding** via **`withTaskGroup`** with **bounded concurrency** (e.g., 3–5)  
+   - **Persistent cache** of coordinates (key: normalized address) with **TTL**  
+   - **Coalescing**: skip duplicate addresses in the same run  
+   - **Async function** + **cancellation** when view disappears
+
+
+### Painting Data to Scrollable Lists
+8. **HomeUserView.swift**  
+   **Strategy:**  
+   - Replace with **`LazyVStack`** + **`ScrollViewReader`**  
+   - **Paged fetching** tied to scroll position  
+   - **Skeletons/placeholders** (`.redacted`) while loading  
+   - **Stable IDs** and avoid heavy `onAppear` work
+
+9. **UserRestaurantDetailView.swift**  
+   **Strategy:**  
+   - **Lazy load per tab** (fetch on appear)  
+   - **Pagination within each tab** (menu/offers/reviews)  
+   - **Memoize** computed data per tab to avoid recomputation on switches  
+   - **Prefetch** only the next page of the **active** tab
+
+
+### Bitmaps Usage
+10. **RemoteImage.swift — `load()`**  
+    **Strategy:**  
+    - **Async download** with **`URLSession`** + **`URLCache`** and ETag  
+    - **Off-main decoding + downsampling** to target view size  
+    - **Memory + disk image cache** (keyed by URL + size variant)  
+    - **Placeholders**; **defer high-res** until cell is settled (cancel on reuse)
+
 
 # Flutter
 ## 1. List of Performance Points of Failure
