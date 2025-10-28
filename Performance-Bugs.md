@@ -128,6 +128,8 @@
     **Execution:** Worker thread + Async function  
     **Reason:** Downloading and decoding large images should occur off the main thread; use async URLSession and background decoding to prevent UI blocking.
 
+----
+
 
 ## 4. Optimization Strategy for Each PPoF
 
