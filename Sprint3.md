@@ -123,12 +123,35 @@ Currently, the application shows  a button that allows them to see the loyatlty 
 **Type:** 3
 
 **Rationale:**
+This query analyzes user engagement and retention with the “favorite restaurant” feature in the app.  
+By tracking both "add" and "remove" actions from the `favorite_restaurant` event in Firebase Analytics (exported to BigQuery), we can calculate what percentage of users remove a restaurant from their favorites within 7 days of adding it.
+
+This helps understand:  
+- How consistently users maintain their restaurant favorites.  
+- Whether users are experimenting (adding and removing often) or showing loyalty to a place.  
+- Potential UX or recommendation improvements to keep users engaged longer.
 
 **Implementation:**
+Each time the user presses the Favorite button, an event named `favorite_restaurant` is logged to Firebase Analytics.  
+This event contains three parameters:
 
+`restaurant_id` represents the unique identifier of the restaurant that the user interacted with.  
+`action` specifies whether the restaurant was "added" or "removed" from favorites.  
+`timestamp` records the exact time when the action occurred in milliseconds since epoch.
+
+The event is triggered every time the user taps the Favorite button in the restaurant detail page.  
+When the user adds a restaurant to favorites, the event is sent with the action "added".  
+When the user removes it, the same event is sent again with the action "removed".
+
+All these events are automatically exported to BigQuery, where they are used to analyze user behavior, such as calculating the percentage of users who remove a restaurant from favorites within a week after adding it.
+
+<img width="596" height="471" alt="Captura de pantalla 2025-10-31 a la(s) 5 29 56 p m" src="https://github.com/user-attachments/assets/3df5f957-5f29-4ca8-8ffe-9caa4bbcbcd9" />
+<img width="746" height="311" alt="Captura de pantalla 2025-10-31 a la(s) 5 30 18 p m" src="https://github.com/user-attachments/assets/09020bcb-7f13-4043-b58f-a2cc8d04487f" />
 
  ### Results
 
+<img width="439" height="61" alt="Captura de pantalla 2025-10-31 a la(s) 5 50 35 p m" src="https://github.com/user-attachments/assets/9448fc7d-c399-4fcd-8408-86c569125312" />
+With this we can see that 75% of the users remove restaurants within a week, so we need to search the reason why this is happening.
 # BQ 6: Is interaction with the Bluetooth associated with higher conversion to Visited button within the same session, or with higher screen abandonment. 
 
 **Type:** 3
