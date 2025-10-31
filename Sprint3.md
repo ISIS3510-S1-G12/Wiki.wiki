@@ -1,5 +1,13 @@
 <h1 align="center"> Sprint 3 </h1>
 
+
+<h2 align="center">Microsprints deliverables:</h2>
+
+<p align="center">
+  <a href="MS6"><img src="https://img.shields.io/badge/MS6%20-82d8d2?style=for-the-badge&logoColor=white" alt="MS6"></a>
+  <a href="MS7"><img src="https://img.shields.io/badge/MS7%20-8288d8?style=for-the-badge&logoColor=white" alt="MS7"></a>
+</p>
+
 # List of implemented features
 
 # Implemented Features
@@ -53,10 +61,17 @@
 
 **Type:** 3
 
-**Rationale:**
+**Rationale:** This metric evaluates the quality and completeness of user-generated content. It’s not enough to know how many reviews are being written, given that photos make the reviews more valuable within the app and feed visual components like restaurant cards. Measuring the percentage of reviews with photos helps assess both user engagement and whether the imageURL field is being correctly stored in Firestore, especially after implementing offline or eventual connectivity strategies. It can also inform product decisions such as adding photo prompts or improving upload UX.
 
-**Implementation:**
- ### Results
+
+**Implementation:** The data was obtained from the Reviews collection exported from Firebase to BigQuery using the firestore-bigquery-export extension, which enables direct querying of Firestore data. Since the exported table stores all document change events (IMPORT, CREATE, UPDATE, DELETE), we extracted only the most recent state per review using a CTE with ROW_NUMBER() partitioned by document_name. We then used JSON_VALUE(data, '$.imageURL') to retrieve the photo URL from the Firestore JSON field and calculated the percentage of reviews that included a non-empty image URL. Finally, the result was visualized in a Looker Studio dashboard as the KPI “% of Reviews with Photos.”
+
+<img width="817" height="361" alt="Captura de pantalla 2025-10-31 a la(s) 3 40 02 p m" src="https://github.com/user-attachments/assets/7904832d-057a-4c97-a40d-09826b8df737" />
+
+ ### Results:
+The query showed that 34.92% of reviews included a photo, meaning roughly one out of every three users who wrote a review also uploaded an image. This suggests that while users actively engage with the review feature, many still skip adding photos. From a product perspective, this metric highlights opportunities to encourage richer content; for example, by prompting users to attach images, ensuring photo uploads work seamlessly offline, and tracking this percentage over time as a key indicator of user engagement and feature performance.
+
+<img width="276" height="107" alt="Captura de pantalla 2025-10-31 a la(s) 3 39 11 p m" src="https://github.com/user-attachments/assets/c7a8f644-f70c-4aa8-9b04-93115724f7fc" />
 
 
 # BQ 2: Which restaurants have been added to favorites the most across all users, indicating higher popularity and potential business value?
@@ -136,6 +151,35 @@ Currently, the application shows  a button that allows them to see the loyatlty 
 
 ##  User Side
 
+### Favorites
+
+#### Implemented by Gabriela Escobar
+- **Scenario:** 
+The user tires to see their favorites restaurants and statistics, without having internet connection. 
+
+- **Design Solution:** 
+The Favorites view (FavoritesUserView) was redesigned using an offline-first strategy that integrates Firestore (remote), SQLite (local persistence), and Swift Concurrency (async/await) to ensure responsive and reliable updates. When the user opens the view, data is first loaded from the local SQLite database (LocalStore.shared.favorites) to provide instant feedback, while a background asynchronous Firestore fetch retrieves updated favorites. The remote data is then parsed and sorted using Grand Central Dispatch (GCD) on a background thread, avoiding UI blocking, and the refreshed results are written back to the local database for future offline sessions. If the network request fails, the app gracefully falls back to the cached SQLite data without displaying errors, maintaining a seamless and consistent user experience even under limited or no connectivity.
+
+- **Justification:**  
+This approach ensures eventual consistency between local and remote data sources while preserving a responsive interface. Users can still view their previously loaded favorites, even without connectivity, and updates automatically synchronize once the device reconnects.
+The use of async/await guarantees non-blocking I/O for Firestore operations, while GCD ensures CPU-bound work (sorting and parsing) is handled off the main thread — providing true multithreading compliance. The implementation satisfies the Eventual Connectivity pattern by: decoupling data access from connectivity status, providing a usable offline experience with cached local data, synchronizing changes automatically when the connection returns, and maintaining user trust and continuity, aligning with mobile UX best practices.
+<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/581f9611-5db1-48e4-94fe-0b033a413b94" /> 
+<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/853fc1d5-75df-4718-aefa-c5cc4e2ec74a" />
+
+
+### Home
+
+#### Implemented by Gabriela Escobar and Maria Alejandra Pinzon
+- **Scenario:** 
+The user looses connectivity when they are trying to open the home of SUMAQ.
+- **Design Solution:** 
+The Home view (UserHomeView) implements Eventual Connectivity through an offline-first approach integrated with Local Storage strategy and Swift Structured Concurrency. Data loading is orchestrated in parallel using a TaskGroup, which concurrently fetches restaurants, initializes the map, and retrieves new-restaurant notifications. When online, the app fetches the latest restaurants from Firestore and updates the local SQLite database asynchronously using a background Task.detached process. If offline, it seamlessly loads cached data from the local database. A real-time internet check determines whether to render the map or display an explanatory placeholder, ensuring that the app communicates the current connectivity state while remaining responsive.
+- **Justification:** 
+This implementation ensures that the Home screen remains functional and user-friendly regardless of network conditions. By combining async/await with Task Groups, the app achieves true concurrency, allowing independent tasks to execute in parallel while maintaining smooth UI updates on the main thread. The offline cache guarantees that users can still explore restaurant cards when no connection is available, and the map degrades gracefully with an informative message instead of failing silently. This design preserves usability, aligns with the Eventual Connectivity principle of deferred synchronization, and demonstrates a balance between resilience, responsiveness, and user trust.
+<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/6cdc307d-2921-4901-9729-8a337c8d5786" />
+<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/486838de-c118-40c0-b69d-230a54e8d55a" />
+
+
 ##  Restaurant Side
 
 # Flutter
@@ -177,7 +221,9 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 # Swift 
 
 ##  User Side
-
+| Section| Strategy | where it was used | How it was used |Purpose|Responsible|
+|--------|----------|-------------------|-----------------|-------|-----------|
+|Favorites|BD Local Relaciona| `UsersRepository.swift` |The repository now integrates Firestore (remote) with SQLite (local) through LocalStore.shared.favorites. When the user opens Favorites, the app first retrieves data instantly from SQLite to populate the UI without delay. In the background, a detached asynchronous task fetches the updated list from Firestore using async/await, then parses and sorts the results with GCD on a global queue to avoid blocking the main thread. The refreshed favorites are written back into SQLite, and a .userFavoritesDidChange notification triggers UI updates. If no connection is available, the cached data remains visible with no errors, ensuring full offline access. | To implement a smooth, responsive offline-first experience where Favorites data is always available, updated automatically when connectivity resumes, and processed efficiently through multithreading (GCD + async/await). | Gabriela Escobar|
 
 
 ##  Restaurant Side
@@ -198,7 +244,11 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 # Multi-threading Strategies
 # Swift 
 
-##  User Side
+## User Side
+| Section | Strategy | Used for | Benefit | Responsible |
+|----------|-----------|----------|----------|--------------|
+| **Favorites list** | **Grand Central Dispatch (GCD)** | Used to get and process the list of favorite restaurant IDs from Firestore in a background thread. Parsing and sorting operations run on a global queue to avoid blocking the main thread while preparing data for the UI. | Ensures that fetching and processing the favorites list happens smoothly without interrupting the main UI thread, improving load times and responsiveness. | **Gabriela Escobar** |
+| **Favorites page** | **Swift Concurrency (async/await)** | Used to coordinate asynchronous Firestore and local SQLite reads, allowing data to load in parallel and refresh automatically when updates arrive. The view tasks are cancellable to prevent inconsistent UI states. | Provides structured, safe, and readable concurrency for async operations, allowing the page to remain fluid while synchronizing data between local and remote sources. | **Gabriela Escobar** |
 
 
 
@@ -218,11 +268,12 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 ---
 
 # Caching Strategies
-
 # Swift 
 
-##  User Side
-
+## User Side
+| Section | Strategy | Used for | Implementation | Benefit | Responsible |
+|----------|-----------|-----------|----------------|-----------|--------------|
+| **Dishes card's images** | LRU (Least Recently Used) | Used to cache and quickly retrieve dish images displayed in the restaurant dishes view. | Implemented through a custom LRUCache<Key, Value> structure wrapped by ImageCache, which stores recently loaded UIImage objects in memory. When a new image is fetched, it’s downsampled for optimal memory use and inserted with a cost parameter. If the cache exceeds its size or memory limit, the least recently used images are automatically evicted. The RemoteImage view checks the cache first before downloading any image, ensuring synchronous retrieval for already cached assets. | Significantly improves image loading performance, reduces redundant network requests, and optimizes memory usage, allowing smooth scrolling and instant display of recently viewed dishes even when offline. | **Gabriela Escobar** |
 
 
 ##  Restaurant Side
