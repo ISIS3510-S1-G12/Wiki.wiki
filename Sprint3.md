@@ -288,3 +288,5 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 
 
 ##  Restaurant Side
+# Video
+https://youtu.be/eYmy9ofzTVc?si=v-u1uaySpCGRE1-O
