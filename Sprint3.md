@@ -152,13 +152,54 @@ All these events are automatically exported to BigQuery, where they are used to 
 
 <img width="439" height="61" alt="Captura de pantalla 2025-10-31 a la(s) 5 50 35 p m" src="https://github.com/user-attachments/assets/9448fc7d-c399-4fcd-8408-86c569125312" />
 With this we can see that 75% of the users remove restaurants within a week, so we need to search the reason why this is happening.
+
 # BQ 6: Is interaction with the Bluetooth associated with higher conversion to Visited button within the same session, or with higher screen abandonment. 
 
 **Type:** 3
 
-**Rationale:**
+**Rationale:** This analysis explores whether interacting with the Bluetooth feature leads to a higher probability of pressing the Visited button within the same session, or if it instead causes users to abandon the screen.
 
-**Implementation:**
+The goal is to determine if Bluetooth interaction encourages meaningful engagement (conversion) or if it introduces friction that leads to users leaving before completing the intended action.
+
+Understanding this relationship allows us to evaluate the effectiveness and usability of the Bluetooth feature, and identify if UX or feedback adjustments are needed to improve user flow.
+
+**Implementation:** This analysis was performed in Google Analytics 4 using a Conversion Funnel Exploration.
+
+Create the events
+
+<img width="685" height="388" alt="Captura de pantalla 2025-10-31 181027" src="https://github.com/user-attachments/assets/efdfd898-c7d6-416a-ae5c-5ca76d7595f0" />
+
+<img width="839" height="317" alt="Captura de pantalla 2025-10-31 181050" src="https://github.com/user-attachments/assets/d67de8f1-9c23-4fbb-9ef4-0074c809d00a" />
+
+In GA4, go to Explore → Funnel exploration.
+
+Create a new funnel named: Bluetooth to Visited Conversion.
+
+Configure the following steps:
+
+Step 1: bluetooth_click
+
+Step 2: visited_click
+
+Under Funnel options, select:
+
+Funnel type: Closed funnel (users must start at Step 1).
+
+Time window: Within the same session.
+
+Segment: All users.
+
+Run the funnel to visualize:
+
+<img width="2435" alt="Captura de pantalla 2025-10-31 181120" src="https://github.com/user-attachments/assets/90c223f5-95db-4c7d-b718-3814dee91586" />
+
+Total users who triggered bluetooth_click.
+
+Users who completed visited_click afterward.
+
+Drop-off rate (abandonment after Bluetooth).
+
+This setup allows us to see, in real time or aggregated data, how many users transition from Bluetooth interaction to actual visit confirmation.
 
 
  ### Results
