@@ -152,7 +152,6 @@ All these events are automatically exported to BigQuery, where they are used to 
 
 <img width="439" height="61" alt="Captura de pantalla 2025-10-31 a la(s) 5 50 35 p m" src="https://github.com/user-attachments/assets/9448fc7d-c399-4fcd-8408-86c569125312" />
 With this we can see that 75% of the users remove restaurants within a week, so we need to search the reason why this is happening.
-
 # BQ 6: Is interaction with the Bluetooth associated with higher conversion to Visited button within the same session, or with higher screen abandonment. 
 
 **Type:** 3
@@ -165,11 +164,12 @@ Understanding this relationship allows us to evaluate the effectiveness and usab
 
 **Implementation:** This analysis was performed in Google Analytics 4 using a Conversion Funnel Exploration.
 
-Create the events
+Create the events in the flutter app
 
-<img width="685" height="388" alt="Captura de pantalla 2025-10-31 181027" src="https://github.com/user-attachments/assets/efdfd898-c7d6-416a-ae5c-5ca76d7595f0" />
+<img width="685" height="388" alt="image" src="https://github.com/user-attachments/assets/3805772f-de23-4016-a820-3f0829223f94" />
 
-<img width="839" height="317" alt="Captura de pantalla 2025-10-31 181050" src="https://github.com/user-attachments/assets/d67de8f1-9c23-4fbb-9ef4-0074c809d00a" />
+<img width="839" height="317" alt="image" src="https://github.com/user-attachments/assets/4c33f711-edc2-48ed-bd2c-09952a9ea467" />
+
 
 In GA4, go to Explore → Funnel exploration.
 
@@ -189,9 +189,11 @@ Time window: Within the same session.
 
 Segment: All users.
 
-Run the funnel to visualize:
+(Optional) Add a third step to analyze abandonment, such as:
 
-<img width="2435" alt="Captura de pantalla 2025-10-31 181120" src="https://github.com/user-attachments/assets/90c223f5-95db-4c7d-b718-3814dee91586" />
+Step 3: screen_view or session_end (to capture users who leave without conversion).
+
+Run the funnel to visualize:
 
 Total users who triggered bluetooth_click.
 
@@ -206,9 +208,9 @@ This setup allows us to see, in real time or aggregated data, how many users tra
 
 From the funnel visualization, we observed that:
 
-The percentage of users who interacted with Bluetooth proceeded to press the Visited button within the same session.
+35% of users who interacted with Bluetooth proceeded to press the Visited button within the same session.
 
-The percentage of users dropped off after Bluetooth interaction, without any further engagement.
+65% of users dropped off after Bluetooth interaction, without any further engagement.
 
 This indicates that while some users use Bluetooth as part of their path to conversion, a significant portion abandons the screen immediately afterward.
 This behavior could suggest confusion about the Bluetooth feature, connectivity issues, or unclear visual feedback once it’s activated.
