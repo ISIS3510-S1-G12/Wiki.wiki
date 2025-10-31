@@ -204,6 +204,16 @@ This setup allows us to see, in real time or aggregated data, how many users tra
 
  ### Results
 
+From the funnel visualization, we observed that:
+
+The percentage of users who interacted with Bluetooth proceeded to press the Visited button within the same session.
+
+The percentage of users dropped off after Bluetooth interaction, without any further engagement.
+
+This indicates that while some users use Bluetooth as part of their path to conversion, a significant portion abandons the screen immediately afterward.
+This behavior could suggest confusion about the Bluetooth feature, connectivity issues, or unclear visual feedback once it’s activated.
+
+Improving the user experience around Bluetooth — such as showing clearer status indicators, connection progress, or confirming success — could reduce abandonment and improve overall conversion.
 
 
 ---
