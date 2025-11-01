@@ -460,13 +460,14 @@ Restaurant-Home | Stream | Used via StreamBuilder<DocumentSnapshot> to listen in
 # Caching Strategies
 # Swift 
 
-## User Side
-| Section | Strategy | Used for | Implementation | Benefit | Responsible |
-|----------|-----------|-----------|----------------|-----------|--------------|
-| **Dishes card's images** | LRU (Least Recently Used) | Used to cache and quickly retrieve dish images displayed in the restaurant dishes view. | Implemented through a custom LRUCache<Key, Value> structure wrapped by ImageCache, which stores recently loaded UIImage objects in memory. When a new image is fetched, it’s downsampled for optimal memory use and inserted with a cost parameter. If the cache exceeds its size or memory limit, the least recently used images are automatically evicted. The RemoteImage view checks the cache first before downloading any image, ensuring synchronous retrieval for already cached assets. | Significantly improves image loading performance, reduces redundant network requests, and optimizes memory usage, allowing smooth scrolling and instant display of recently viewed dishes even when offline. | **Gabriela Escobar** |
+## User and Restaurant Side
 
+Section | Strategy | Used for | Implementation | Benefit | Responsible
+-- | -- | -- | -- | -- | --
+Dishes card's images | LRU (Least Recently Used) | Used to cache and quickly retrieve dish images displayed in the restaurant dishes view. | Implemented through a custom LRUCache<Key, Value> structure wrapped by ImageCache, which stores recently loaded UIImage objects in memory. When a new image is fetched, it’s downsampled for optimal memory use and inserted with a cost parameter. If the cache exceeds its size or memory limit, the least recently used images are automatically evicted. The RemoteImage view checks the cache first before downloading any image, ensuring synchronous retrieval for already cached assets. | Significantly improves image loading performance, reduces redundant network requests, and optimizes memory usage, allowing smooth scrolling and instant display of recently viewed dishes even when offline. | Gabriela Escobar
+Offers card's images | LRU (Least Recently Used) | Used to cache and quickly retrieve images shown in the offers/promotions feed and cards. | Uses the same custom LRUCache wrapped by ImageCache. Offer images are downsampled (max dimension) before insertion and stored with cost. On access, RemoteImage resolves from memory first; on miss, it downloads once, inserts, and serves subsequent hits from cache. Eviction removes the least recently used offer creatives when limits are reached. | Faster loading of recurring offer creatives, smoother scrolling during peak hours, and lower bandwidth usage as popular promotions are served from memory. | Rodrigo Paz
+Reviews (author info) | NSCache | Cache basic user data (display name and avatar URL) reused across review lists and detail views. | Backed by NSCache<NSString, Wrapper> with count and total-cost limits. Views check cache first to render names/avatars immediately; a background fetch refreshes stale entries and repopulates the cache. iOS automatically evicts under memory pressure. | Instant UI for repeated authors, fewer duplicate network calls, and smoother lists with many reviews from the same users. | Rodrigo Paz
 
-##  Restaurant Side
 
 # Flutter
 ##  User Side
