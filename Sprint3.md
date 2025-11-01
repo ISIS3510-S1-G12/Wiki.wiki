@@ -426,6 +426,13 @@ Reviews | Combine | Stream review changes from the backend to the UI, delivering
 
 ##  Restaurant Side
 
+
+Section | Strategy | Used for | Benefit | Responsible
+-- | -- | -- | -- | --
+Restaurant reviews page | Grand Central Dispatch (GCD) | Load restaurant profile info and reviews concurrently on background queues, then notify the main thread to render when all tasks finish. | Faster load times and a responsive UI by keeping heavy work off the main thread. | Rodrigo Paz
+Restaurant reviews | Combine| Subscribe to backend changes for this restaurant’s reviews and deliver updates on the main thread; cancel subscriptions when the view disappears. | Instant updates without polling and consistent state across sessions with efficient resource use. | Rodrigo Paz
+
+
 # Flutter
 ##  User Side
 | Section| Strategy | Used for  |Benefit |Responsible|
