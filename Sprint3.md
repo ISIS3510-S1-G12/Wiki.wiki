@@ -80,9 +80,10 @@ The query showed that 34.92% of reviews included a photo, meaning roughly one ou
 
 # BQ 3: What is the average number of different restaurants explored per using during a single session at home screen?
 
-**Type:** Mixed (Type 1 and Type 3) 
+**Type:** 5 (Type 1 and Type 3) 
 
-**Rationale:**
+**Rationale:** It is Type 5 because it combines Type 1 telemetry and Type 3 feature analysis in one metric. It is Type 1 since it relies on internal event logging of home screen to measure unique restaurants explored per session. It is Type 3 because it evaluates the core discovery feature on the home screen and directly informs product changes such as card ordering, pagination, recommendations, and offer placement. The reason to implement this BQ is to verify that the home screen truly drives exploration, quickly spot technical issues that block browsing, and see how design changes affect real behavior so you can compare versions and decide what to improve next while keeping data aggregated for privacy.
+
 
 **Implementation:**
 
