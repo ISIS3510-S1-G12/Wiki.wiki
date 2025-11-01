@@ -152,6 +152,7 @@ All these events are automatically exported to BigQuery, where they are used to 
 
 <img width="439" height="61" alt="Captura de pantalla 2025-10-31 a la(s) 5 50 35 p m" src="https://github.com/user-attachments/assets/9448fc7d-c399-4fcd-8408-86c569125312" />
 With this we can see that 75% of the users remove restaurants within a week, so we need to search the reason why this is happening.
+
 # BQ 6: Is interaction with the Bluetooth associated with higher conversion to Visited button within the same session, or with higher screen abandonment. 
 
 **Type:** 3
@@ -189,10 +190,6 @@ Time window: Within the same session.
 
 Segment: All users.
 
-(Optional) Add a third step to analyze abandonment, such as:
-
-Step 3: screen_view or session_end (to capture users who leave without conversion).
-
 Run the funnel to visualize:
 
 Total users who triggered bluetooth_click.
@@ -206,11 +203,13 @@ This setup allows us to see, in real time or aggregated data, how many users tra
 
  ### Results
 
+<img width="2435" alt="Captura de pantalla 2025-10-31 181120" src="https://github.com/user-attachments/assets/9448c934-e711-4c33-b5ee-ed28550f8e76" />
+
 From the funnel visualization, we observed that:
 
-35% of users who interacted with Bluetooth proceeded to press the Visited button within the same session.
+Percentage of users who interacted with Bluetooth proceeded to press the Visited button within the same session.
 
-65% of users dropped off after Bluetooth interaction, without any further engagement.
+Percentage  of users dropped off after Bluetooth interaction, without any further engagement.
 
 This indicates that while some users use Bluetooth as part of their path to conversion, a significant portion abandons the screen immediately afterward.
 This behavior could suggest confusion about the Bluetooth feature, connectivity issues, or unclear visual feedback once it’s activated.
@@ -256,7 +255,8 @@ This implementation ensures that the Home screen remains functional and user-fri
 <img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/486838de-c118-40c0-b69d-230a54e8d55a" />
 
 
-##  Restaurant Side
+
+
 
 # Flutter
 
@@ -291,6 +291,21 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 <img width="402" height="856" alt="EVC-register-rest" src="https://github.com/user-attachments/assets/b8f71a9d-7916-404f-9c95-86e1a1478125" />
 <img width="385" height="840" alt="EVC-login-rest" src="https://github.com/user-attachments/assets/f39e6fc3-a2fb-4a28-bc4b-b86df91c2f7d" />
 
+Section | Strategy | Where it was used | How it was used | Purpose | Responsible
+-- | -- | -- | -- | -- | --
+Register (User) | Eventual Connectivity | In the User Register Form | Before sending registration data to Firestore, the app checks connectivity using _isOnline(). If the result is false, the data is saved locally in a Hive Box. When _isOnline() returns true again, the stored data is automatically uploaded to Firestore and removed from Hive. | To allow users to complete registration even without internet access and ensure data synchronization once the connection is restored. | María Alejandra Londoño
+Register (Restaurant) | Eventual Connectivity | In the Restaurant Register Form | The app verifies connection status with _isOnline() before submitting the restaurant data. If offline, the data is temporarily stored in Hive and uploaded automatically when _isOnline() detects internet availability. | To ensure restaurant registration works seamlessly offline and automatically syncs when connectivity is regained. | María Alejandra Londoño
+Visited Button | Eventual Connectivity | In the “Visited” button within restaurant detail pages | When a user marks a restaurant as “Visited,” the app checks _isOnline(). If offline, the action is saved in Hive. Once the app detects connectivity, it syncs the pending “Visited” actions with Firestore and clears the local data. | To let users mark restaurants as “Visited” even without internet, ensuring consistent synchronization later. | María Alejandra Londoño
+Favorite Button | Eventual Connectivity | In the “Favorite” button within restaurant detail pages | The app uses _isOnline() to check connection before updating Firestore. If offline, the favorite/unfavorite action is stored locally in Hive. When _isOnline() returns true, the pending actions are synchronized with Firestore. | To provide a smooth user experience when adding or removing favorites offline, syncing automatically once connectivity is available. | María Alejandra Londoño
+
+##Evidences
+
+![WhatsApp Image 2025-10-31 at 6 52 50 PM (1)](https://github.com/user-attachments/assets/4824db39-3cf6-4dd8-921e-74d9374e5202)
+
+![WhatsApp Image 2025-10-31 at 6 52 50 PM](https://github.com/user-attachments/assets/14f2c137-b584-4c63-9d87-1e935c46fee1)
+
+![WhatsApp Image 2025-10-31 at 6 52 49 PM](https://github.com/user-attachments/assets/b9a9fd2f-60f7-45c5-a7af-84f4bcb6ce1c)
+
 ---
 
 # Local Storage Strategies
@@ -312,8 +327,10 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 |Reviews|Key/Value Data Base with Hive|It ws used in the Reviews module|Hive was used to store small metadata and configuration values, such as, the last sync timestamp, the total number of loaded reviews. This allows the app to know when to re-sync data from Firestore and display locally cached reviews while waiting for an internet connection.|This ensures efficient synchronization between local data and Firestor. In order, to maintain lightweight, fast-access key/value data for quick app responses|Daniela Torres |
 |Reviews|Local Files|In the Reviews module, as temporary cache for the reviews images|When the user uploads an image in their review, the app temporarily saves the image in the local file system using the path_provider. If the user is offline, the review and its associated image path are stored locally. Once internet connectivity is restored, the app reads the stored review and image file, uploads the image to FIrebase STorage, asned the review data to Firestore and deltes the local image file once the upload is successful. |Allows users to attach images o reviews even while offline, to ensure no data loss for reviews cretaed without an internet connection. Enable automatic synchronization when connectivity returns|Daniela Torres|
 |Reviews|Shared Preferences|In Review module | With SharedPreferences stores lightweight configuration and user-specific data, such as, hasReviewed_<restaurantId> flags, with preferred sorting order for reviews and last connectivity state to toggle UI indicators. |This enhances user experience by preserving app preferences and maintaining consistent behavior between sessions.The iamges are uploaded to Firebase and saved locally SQLite and Hive, the user can still write reviews and attach images and is stored locally until conncection is restored. Once the app recover connectivity, the app automatically uploads stored images to Firebase.|Daniela Torres|
-##  Restaurant Side
-
+Register (User) | Local Storage using Hive Box | In the User Register Form | When a user fills out the registration form, the data (such as name, email, password, and profile details) is temporarily stored in a Hive Box if there is no internet connection. Once the connection is restored, the app automatically synchronizes the stored data with Firestore and clears the Hive Box. | To ensure that user registration data is not lost when there is no internet connection, improving reliability and user experience in offline scenarios. | María Alejandra Londoño
+Register (Restaurant) | Local Storage using Hive Box | In the Restaurant Register Form | The restaurant registration form stores all input fields (such as restaurant name, address, type, contact info, and owner ID) locally in a Hive Box when the internet connection is unavailable. When the device reconnects, the stored data is automatically uploaded to Firestore and removed from local storage. | To allow restaurant owners to complete the registration process even when offline, ensuring data persistence and synchronization once the internet connection is restored. | María Alejandra Londoño
+Visited Button | Local Storage using Hive Box | In the “Visited” button functionality within restaurant detail pages | When a user marks a restaurant as “Visited,” the action is first saved locally in a Hive Box if there is no internet connection. Once the connection is restored, the app automatically synchronizes the pending “Visited” data with Firestore and clears it from local storage. | To ensure that users can interact with the “Visited” feature even without an internet connection, maintaining consistency and synchronizing actions once online. | María Alejandra Londoño
+Favorite Button | Local Storage using Hive Box | In the “Favorite” button functionality within restaurant detail pages | When a user adds or removes a restaurant from favorites, the change is stored locally in a Hive Box if the device is offline. When connectivity returns, the app automatically updates Firestore with the correct favorite status and clears the local data. | To allow users to manage their favorite restaurants seamlessly even while offline, guaranteeing synchronization with Firestore once the connection is available. | María Alejandra Londoño
 
 
 ---
@@ -339,8 +356,11 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 | Home-Loyalty Rate|Future con handler + Future con async/await |Used in the PopularityViewModel and VisitViewModel, combining async/await for network calls with .then() handlers for UI transitions. For example: calculating weekly popularity (await _visitsRepository.getWeeklyVisitCounts()) and then updating the Provider state. |Allows chaining background operations while maintaining readable asynchronous code. It prevents from blocking the UI and ensures sequential logic such as (data → computation → UI update). | Daniela Torres |
 | Home-Loyalty Rate|Stream |Used in UserLoyaltyRankingPage via StreamBuilder<QuerySnapshot> to listen in real time to the Restaurants Firestore collection. |Enables live updates of restaurant data, names, ratings, etc. without reloading or refreshing the screen which is perfect for real-time loyalty rankings. | Daniela Torres |
 | Home-Loyalty Rate|Isolates|Used conceptually through Flutter’s concurrency model when computing loyalty and popularity data (inside getWeeklyLoyaltyRates() and calculateWeeklyPopularity()), which runs heavy data aggregation off the UI thread. |Distributes work across background isolates to avoid blocking animations and user interactions, improving app performance on lower-end devices. | Daniela Torres |
+Restaurant-Home | Future | Used to asynchronously fetch restaurant-related data such as weekly visit counts or dish information through FutureBuilder, for example: FutureBuilder<Map<String, int>>(future: visitVM.getWeeklyVisitCounts(), ...). | Prevents UI blocking while data loads.Allows showing placeholders or progress indicators until data arrives.Improves responsiveness by handling asynchronous Firestore or computation tasks efficiently. | María Alejandra Londoño
+Restaurant-Home | Future with Handler (then, catchError) | Used inside the Connectivity listener to handle synchronization of local data with Firestore. Example: dishRepository.syncLocalDishes().then((_) {...}).catchError((e) {...}); | Runs Firestore sync operations in the background.Allows explicit success/error handling (e.g., showing SnackBars on success or failure).Keeps UI smooth while ensuring background synchronization reliability. | María Alejandra Londoño
+Restaurant-Home | Future with async/await | Used to simplify asynchronous logic when waiting for local-to-remote data sync operations, such as: await dishRepository.syncLocalDishes();. | Makes asynchronous code cleaner and easier to read.Ensures sequential execution (e.g., wait for sync → then show confirmation).Prevents UI freezing while maintaining logical order of operations. | María Alejandra Londoño
+Restaurant-Home | Stream | Used via StreamBuilder<DocumentSnapshot> to listen in real time to Firestore document changes: FirebaseFirestore.instance.collection('Restaurants').doc(restaurantId).snapshots(). | Enables real-time UI updates when restaurant data changes in Firestore.Removes the need for manual refreshes or repeated fetch calls.Improves reactivity and keeps data synchronized automatically. | María Alejandra Londoño
 
-##  Restaurant Side
 ---
 
 # Caching Strategies
@@ -361,8 +381,9 @@ This approach provides immediate user feedback and prevents unnecessary Firebase
 |-------------|------------|---------------|--------------|------------------------|----------------|
 | Home-Review|CachedNetworkImage| Efficient image caching for user profile pictures and review photos inside UserReviewHistoryPage. |Each review image is rendered using: dart CachedNetworkImage(imageUrl: review.imageUrl!) This library automatically stores downloaded images in both memory and disk cache. When the same image URL is requested again, it is retrieved instantly from the local cache instead of performing another network call.  | <ul><li>Improves scrolling and UI responsiveness.</li><li>Reduces bandwidth consumption and Firebase Storage requests.</li><li>Allows images to persist temporarily when offline (eventual connectivity support).</li></ul>| Daniela Torres |
 | Home-Review|LRU Cache| Custom in-memory data caching for review objects inside UserReviewHistoryPage, implemented via ReviewCache(capacity: 50).|Structure: The ReviewCache uses a Least Recently Used (LRU) algorithm implemented through a LinkedHashMap that maintains access order. If capacity is reached, the least recently accessed one is removed. | Prevents repeated Firestore reads for recently viewed reviews.It improves performance by keeping hot data in memory.Also optimizes memory use through automatic eviction of stale entries. Finally, LRU was chosen over a simple Map because it automatically handles data eviction and keeps access time complexity at O(1)| Daniela Torres |
+Restaurant-Detail | CachedNetworkImage | Efficient image caching for restaurant photos inside the Restaurant Detail Card. | Each restaurant image is rendered using a ClipRRect widget with a rounded border and CachedNetworkImage. If the imageUrl starts with 'data:image', it decodes the Base64 image; otherwise, it loads from the network and caches it automatically in memory and disk. The widget also includes placeholders and error handling for better UX. | Reduces repeated image downloads from Firebase Storage.Improves scrolling performance and loading times in the restaurant list.Ensures images persist locally for offline display (eventual connectivity support).Provides fallback and placeholder for missing or failed images. | María Alejandra Londoño
+Restaurant-Reviews | In-memory Cache | Temporary storage of restaurant review objects in memory to improve response time when loading reviews in the restaurant detail section. | Implemented through a custom in-memory structure (ReviewCache) that stores a limited number of recently accessed reviews. When the cache reaches its limit, older entries are automatically replaced to maintain efficiency. This avoids repeated Firestore queries for reviews that were recently displayed. | Minimizes Firestore reads for recently viewed reviews.Improves performance and responsiveness when navigating between restaurants.Optimizes memory usage by replacing outdated entries automatically.Provides a smoother user experience with quicker review loading times. | María Alejandra Londoño
 
 
-##  Restaurant Side
 # Video
 https://youtu.be/eYmy9ofzTVc?si=v-u1uaySpCGRE1-O
