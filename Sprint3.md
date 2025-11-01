@@ -295,7 +295,38 @@ Improving the user experience around Bluetooth — such as showing clearer statu
 
 # Swift 
 
+### Login
+
+#### Implemented by Maria Alejandra Pinzon
+
+- **Scenario:**  
+When the user tries to log in without an active internet connection, the app must handle authentication gracefully, avoiding confusing error messages and offering a clear offline experience.
+
+- **Design Solution:**  
+The LoginView integrates Eventual Connectivity detection through a lightweight network validation layer combined with a Keychain based Local Storage strategy.  
+If the device is offline, the system attempts an offline login by validating the entered credentials against securely stored offline credentials in the Keychain. When the credentials match, the user is granted access offline, ensuring minimal disruption.  
+If they don’t match, instead of displaying a generic red error message, a friendly offline notice appears below the Log In button, explaining that the user can use previously saved credentials or reconnect to verify their account. The notice follows the same visual style used in the other Eventual Connectivity components.
+
+- **Justification:**  
+This approach improves user trust and accessibility by ensuring the app communicates network issues in a calm, informative manner rather than through alarming errors. It demonstrates ethical UX design by maintaining transparency about connectivity and data use while empowering users to continue interacting with the app offline when possible. The Keychain ensures that credentials remain private and secure.
+
+<img src="https://github.com/user-attachments/assets/1c4c88de-3f45-4b5a-9ecb-a3e62d730c2e" width="400px" />
+
+
 ##  User Side
+
+### Home
+
+#### Implemented by Gabriela Escobar and Maria Alejandra Pinzon
+- **Scenario:** 
+The user looses connectivity when they are trying to open the home of SUMAQ.
+- **Design Solution:** 
+The Home view (UserHomeView) implements Eventual Connectivity through an offline-first approach integrated with Local Storage strategy and Swift Structured Concurrency. Data loading is orchestrated in parallel using a TaskGroup, which concurrently fetches restaurants, initializes the map, and retrieves new-restaurant notifications. When online, the app fetches the latest restaurants from Firestore and updates the local SQLite database asynchronously using a background Task.detached process. If offline, it seamlessly loads cached data from the local database. A real-time internet check determines whether to render the map or display an explanatory placeholder, ensuring that the app communicates the current connectivity state while remaining responsive.
+- **Justification:** 
+This implementation ensures that the Home screen remains functional and user-friendly regardless of network conditions. By combining async/await with Task Groups, the app achieves true concurrency, allowing independent tasks to execute in parallel while maintaining smooth UI updates on the main thread. The offline cache guarantees that users can still explore restaurant cards when no connection is available, and the map degrades gracefully with an informative message instead of failing silently. This design preserves usability, aligns with the Eventual Connectivity principle of deferred synchronization, and demonstrates a balance between resilience, responsiveness, and user trust.
+<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/6cdc307d-2921-4901-9729-8a337c8d5786" />
+<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/486838de-c118-40c0-b69d-230a54e8d55a" />
+
 
 ### Favorites
 
@@ -312,18 +343,23 @@ The use of async/await guarantees non-blocking I/O for Firestore operations, whi
 <img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/581f9611-5db1-48e4-94fe-0b033a413b94" /> 
 <img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/853fc1d5-75df-4718-aefa-c5cc4e2ec74a" />
 
+### Offers  
 
-### Home
+#### Implemented by Maria Alejandra Pinzon  
 
-#### Implemented by Gabriela Escobar and Maria Alejandra Pinzon
-- **Scenario:** 
-The user looses connectivity when they are trying to open the home of SUMAQ.
-- **Design Solution:** 
-The Home view (UserHomeView) implements Eventual Connectivity through an offline-first approach integrated with Local Storage strategy and Swift Structured Concurrency. Data loading is orchestrated in parallel using a TaskGroup, which concurrently fetches restaurants, initializes the map, and retrieves new-restaurant notifications. When online, the app fetches the latest restaurants from Firestore and updates the local SQLite database asynchronously using a background Task.detached process. If offline, it seamlessly loads cached data from the local database. A real-time internet check determines whether to render the map or display an explanatory placeholder, ensuring that the app communicates the current connectivity state while remaining responsive.
-- **Justification:** 
-This implementation ensures that the Home screen remains functional and user-friendly regardless of network conditions. By combining async/await with Task Groups, the app achieves true concurrency, allowing independent tasks to execute in parallel while maintaining smooth UI updates on the main thread. The offline cache guarantees that users can still explore restaurant cards when no connection is available, and the map degrades gracefully with an informative message instead of failing silently. This design preserves usability, aligns with the Eventual Connectivity principle of deferred synchronization, and demonstrates a balance between resilience, responsiveness, and user trust.
-<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/6cdc307d-2921-4901-9729-8a337c8d5786" />
-<img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/486838de-c118-40c0-b69d-230a54e8d55a" />
+- **Scenario:**  
+When a user opens the Offers section without an active internet connection, the app must remain functional and clearly communicate that the data displayed comes from previously stored content. Users should still be able to view offers from their recent visits even while offline, without confusion or unexpected behavior.
+
+- **Design Solution:**  
+The OffersUserView implements Eventual Connectivity through a combination of local caching and Swift concurrency for UI updates.  
+When offline, the app automatically displays a  banner at the top of the screen. This banner appears only if there’s no network connection, following the principles of clarity and transparency. The offers displayed are fetched from locally cached data using the last valid session snapshot, ensuring instant load times and continuity of experience.  
+
+- **Justification:**  
+This design ensures usability, predictability, and ethical UX communication. By combining background concurrency for data grouping (GCD) and reactive state handling (Combine Multithreading), the app maintains smooth performance even in offline mode. The user stays informed about their connection status without disruptive pop ups, reinforcing trust and transparency in SUMAQ’s interface. The design prioritizes inclusivity allowing access to relevant content regardless of connectivity.
+
+
+<img src="https://github.com/user-attachments/assets/22e5295c-d33a-48db-8a3b-9f93a6129316" width="400px" />
+
 
 ### Reviews 
 
@@ -359,6 +395,32 @@ This implementation ensures that the Home screen remains functional and user-fri
 
 
 ## Restaurant Side
+
+### Home 
+
+#### Implemented by Maria Alejandra Pinzon
+
+- **Scenario:** 
+
+- **Design Solution:** 
+
+- **Justification:**
+
+<img src="https://github.com/user-attachments/assets/e7e53237-d1cd-48e5-8583-16156508b996" width="400px" />
+
+
+### Offers
+
+#### Implemented by Maria Alejandra Pinzon
+
+- **Scenario:** 
+
+- **Design Solution:** 
+
+- **Justification:**
+
+<img src="https://github.com/user-attachments/assets/e28935ca-5498-4c80-a502-2eb999432a74" width="400px" />
+
 
 ### Reviews
 
