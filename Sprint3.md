@@ -306,6 +306,19 @@ Favorite Button | Eventual Connectivity | In the “Favorite” button within re
 
 ![WhatsApp Image 2025-10-31 at 6 52 49 PM](https://github.com/user-attachments/assets/b9a9fd2f-60f7-45c5-a7af-84f4bcb6ce1c)
 
+| Section | Strategy | Used for | Implementation | Benefit | Responsible |
+|----------|-----------|----------|----------------|----------|--------------|
+| Home | Eventual Connectivity | Detects network status and ensures cached restaurant data is displayed when offline. | Implemented through the `_isOnline()` function using the `connectivity_plus` package. When the device goes offline, an alert dialog shows “No Internet Connection – Cached restaurants will be displayed until the connection is restored.” Data is loaded from local cache until connectivity returns. | <ul><li>Ensures continuous user access to restaurant information even without internet.</li><li>Provides a clear visual alert about offline status.</li><li>Improves user experience by automatically recovering from connectivity loss.</li></ul> | Angélica Ortiz |
+| Favorites | Eventual Connectivity | Maintains access to the user's favorite restaurants while offline. | When `_isOnline()` returns false, a modal displays “Offline Mode – Favorites will still be shown using cached data.” Favorites are loaded from the local database instead of Firestore until the connection is reestablished. | <ul><li>Guarantees offline access to saved favorites.</li><li>Reduces Firestore reads by prioritizing cached data.</li><li>Seamless transition between offline and online states.</li></ul> | Angélica Ortiz |
+| Offers | Eventual Connectivity | Provides offline visibility of cached promotional offers. | Uses the same connectivity check logic with a dialog message “Offers Unavailable (Offline) – Only cached offers will be visible until the connection is restored.” Cached offers are shown while awaiting reconnection. | <ul><li>Allows users to browse previously loaded offers without interruption.</li><li>Improves reliability and usability under poor network conditions.</li><li>Ensures consistency across Home, Favorites, and Offers modules.</li></ul> | Angélica Ortiz |
+
+###Evidences
+![WhatsApp Image 2025-10-31 at 7 09 12 PM](https://github.com/user-attachments/assets/37d8ddf6-a843-45d0-8eb7-9933e4604f86)
+
+![WhatsApp Image 2025-10-31 at 7 09 11 PM (1)](https://github.com/user-attachments/assets/0a7c72ac-0762-402b-bafa-7d65e13a4c28)
+
+![WhatsApp Image 2025-10-31 at 7 09 11 PM](https://github.com/user-attachments/assets/0dd45056-13b8-4217-894a-cbcb58dc9822)
+
 ---
 
 # Local Storage Strategies
