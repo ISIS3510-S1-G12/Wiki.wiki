@@ -85,7 +85,8 @@ The query showed that 34.92% of reviews included a photo, meaning roughly one ou
 **Rationale:** It is Type 5 because it combines Type 1 telemetry and Type 3 feature analysis in one metric. It is Type 1 since it relies on internal event logging of home screen to measure unique restaurants explored per session. It is Type 3 because it evaluates the core discovery feature on the home screen and directly informs product changes such as card ordering, pagination, recommendations, and offer placement. The reason to implement this BQ is to verify that the home screen truly drives exploration, quickly spot technical issues that block browsing, and see how design changes affect real behavior so you can compare versions and decide what to improve next while keeping data aggregated for privacy.
 
 
-**Implementation:**
+**Implementation:** It was implemented in three main steps. First, the app was instrumented to count how many different restaurants a user opens from the home screen in a session. The app kept a small list during the session and, when the user left the home screen or the app moved to the background, it sent one analytics event with the total number of unique restaurants explored in that session. Second, once the event was arriving in Firebase Analytics, the data was exported to BigQuery. There, a query was created to read those events, extract the value that represents the number of restaurants explored, and calculate the average per session. This query also counted the total number of sessions and users to make sure the results made sense. Finally, the result was taken from BigQuery and displayed in Looker Studio. A simple dashboard was created showing the average number of restaurants explored, how this value changes over time, and comparisons across app versions to quickly detect improvements or drops in exploration.
+
 
 <img width="898" height="525" alt="Captura de pantalla 2025-10-31 205752" src="https://github.com/user-attachments/assets/69ee8b40-6793-487d-a818-3ea559f1c1aa" />
 
@@ -93,6 +94,7 @@ The query showed that 34.92% of reviews included a photo, meaning roughly one ou
 
 
  ### Results
+The result shows that, on average, users explore a little more than two different restaurants each time they interact with the home screen. This suggests the home view is encouraging some level of discovery rather than users clicking only one option and leaving, which is a positive signal for the current design. However, the average is still relatively low, meaning users may be finding what they want quickly or they may not feel motivated to browse more options. As the user base grows, this value can serve as a benchmark to track whether new interface changes, recommendations, or offer placements increase exploration. It is also useful to compare different app versions to ensure updates do not unintentionally reduce engagement with restaurant options.
 
 <img width="474" height="112" alt="Captura de pantalla 2025-10-31 205921" src="https://github.com/user-attachments/assets/cdf9130c-d02e-4de6-a7ef-955e27a4bf09" />
 
