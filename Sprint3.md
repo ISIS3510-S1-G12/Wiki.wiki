@@ -3,7 +3,6 @@
 
 # List of implemented features
 
-# Implemented Features
 
 ##  User Side
 ### Authentication & Session
