@@ -86,7 +86,15 @@ The query showed that 34.92% of reviews included a photo, meaning roughly one ou
 
 **Implementation:**
 
+<img width="898" height="525" alt="Captura de pantalla 2025-10-31 205752" src="https://github.com/user-attachments/assets/69ee8b40-6793-487d-a818-3ea559f1c1aa" />
+
+<img width="639" height="36" alt="Captura de pantalla 2025-10-31 210410" src="https://github.com/user-attachments/assets/5fb2fadc-01dc-40ba-8b1a-ffb1787e73de" />
+
+
  ### Results
+
+<img width="474" height="112" alt="Captura de pantalla 2025-10-31 205921" src="https://github.com/user-attachments/assets/cdf9130c-d02e-4de6-a7ef-955e27a4bf09" />
+
 
 
 ## Flutter
