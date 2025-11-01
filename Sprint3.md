@@ -396,28 +396,36 @@ This design ensures usability, predictability, and ethical UX communication. By 
 
 ## Restaurant Side
 
-### Home 
+### Home  
 
-#### Implemented by Maria Alejandra Pinzon
+#### Implemented by Maria Alejandra Pinzon  
 
-- **Scenario:** 
+- **Scenario:**  
+When a restaurant user opens the Home screen while offline, the app must still display their menu items and essential information without causing confusion or showing blank views. The user should understand that they are viewing locally stored content and that any updates or new dishes they create will be synchronized once connectivity is restored.
 
-- **Design Solution:** 
+- **Design Solution:**  
+The RestaurantHomeView integrates Eventual Connectivity with a Local Storage Strategy using UserDefaults. When the device is offline, the app retrieves and displays cached dishes saved under the keys and values. A clear, friendly offline banner appears above the menu list with the message. This ensures the restaurant can still visualize their current dishes even without internet access. When online, the app fetches the latest menu data from Firestore and asynchronously updates the local cache using a detached background task. The system gracefully degrades and never leaves the user in an uncertain or broken state.
 
-- **Justification:**
+- **Justification:**  
+This implementation guarantees that the restaurant owner’s workflow is uninterrupted regardless of connectivity. SUMAQ achieves real time resilience while maintaining ethical, transparent communication with the user, ensuring that SUMAQ’s restaurant side home view remains functional, responsive, and consistent with the broader Eventual Connectivity principles adopted throughout the app.
 
 <img src="https://github.com/user-attachments/assets/e7e53237-d1cd-48e5-8583-16156508b996" width="400px" />
 
 
-### Offers
 
-#### Implemented by Maria Alejandra Pinzon
+### Offers  
 
-- **Scenario:** 
+#### Implemented by Maria Alejandra Pinzon  
 
-- **Design Solution:** 
+- **Scenario:**  
+When a restaurant user opens the Offers tab while offline, the app must continue displaying their previously created offers without disruption. The user should immediately understand that the information being shown is stored locally.
 
-- **Justification:**
+- **Design Solution:**  
+The OffersContent (RestaurantOffersView) view applies Eventual Connectivity through a combination of caching  and Swift structured concurrency.  
+Each restaurant’s offers are cached per session, allowing the app to instantly render saved data even when offline. When there’s no internet connection, a friendly offline notice appears at the top of the screen with the following message. This notice clearly communicates the app’s state without interrupting workflow. The cached data is served immediately while background tasks asynchronously attempt to refresh offers when the network becomes available again. 
+
+- **Justification:**  
+This design ensures operational resilience and clarity under unreliable connectivity conditions. By combining NSCache memory efficiency with async/await for background updates, the Offers view delivers fast local access while aligning with SUMAQ’s Eventual Connectivity framework.  
 
 <img src="https://github.com/user-attachments/assets/e28935ca-5498-4c80-a502-2eb999432a74" width="400px" />
 
