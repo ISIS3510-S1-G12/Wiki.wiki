@@ -411,10 +411,16 @@ Dishes | File-based JSON storage (manual persistence) | Guarda platos creados o 
 # Swift 
 
 ## User Side
-| Section | Strategy | Used for | Benefit | Responsible |
-|----------|-----------|----------|----------|--------------|
-| **Favorites list** | **Grand Central Dispatch (GCD)** | Used to get and process the list of favorite restaurant IDs from Firestore in a background thread. Parsing and sorting operations run on a global queue to avoid blocking the main thread while preparing data for the UI. | Ensures that fetching and processing the favorites list happens smoothly without interrupting the main UI thread, improving load times and responsiveness. | **Gabriela Escobar** |
-| **Favorites page** | **Swift Concurrency (async/await)** | Used to coordinate asynchronous Firestore and local SQLite reads, allowing data to load in parallel and refresh automatically when updates arrive. The view tasks are cancellable to prevent inconsistent UI states. | Provides structured, safe, and readable concurrency for async operations, allowing the page to remain fluid while synchronizing data between local and remote sources. | **Gabriela Escobar** |
+
+Section | Strategy | Used for | Benefit | Responsible
+-- | -- | -- | -- | --
+Favorites list | Grand Central Dispatch (GCD) | Used to get and process the list of favorite restaurant IDs from Firestore in a background thread. Parsing and sorting operations run on a global queue to avoid blocking the main thread while preparing data for the UI. | Ensures that fetching and processing the favorites list happens smoothly without interrupting the main UI thread, improving load times and responsiveness. | Gabriela Escobar
+Favorites page | Swift Concurrency (async/await) | Used to coordinate asynchronous Firestore and local SQLite reads, allowing data to load in parallel and refresh automatically when updates arrive. The view tasks are cancellable to prevent inconsistent UI states. | Provides structured, safe, and readable concurrency for async operations, allowing the page to remain fluid while synchronizing data between local and remote sources. | Gabriela Escobar
+Reviews | Closures | Track image upload progress from storage and relay progress to the UI without blocking. | Real-time feedback during uploads and smoother perceived performance. | Rodrigo Paz
+Reviews  | Grand Central Dispatch (GCD) | Load user info and reviews concurrently on background queues and notify the main thread when all are ready. | Shorter load times and a responsive interface by keeping heavy work off the main thread. | Rodrigo Paz
+Reviews  | Swift Concurrency (async/await) with TaskGroup | Create multiple reviews in controlled parallel batches, adding tasks as others finish and handling errors per item. | Prevents network overload, speeds up batches, and improves reliability with fine-grained error handling. | Rodrigo Paz
+Reviews | Combine | Stream review changes from the backend to the UI, delivering updates on the main thread and cancelling subscriptions when views disappear. | Instant updates without polling, consistent state across views, and efficient resource use. | Rodrigo Paz
+
 
 
 
