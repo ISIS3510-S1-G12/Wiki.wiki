@@ -516,7 +516,7 @@ Favorites | BD Local Relaciona | UsersRepository.swift | The repository now inte
 Review History | Relational DB | SUMAQ/storage/Database.swift, SUMAQ/storage/Store.swift, SUMAQ/storage/DAO/ReviewsDAO.swift, SUMAQ/data/repositories/ReviewsRepository.swift | Reviews are persisted in a local SQLite database (WAL + serialized access). The app reads from SQLite first to render instantly, then refreshes from Firestore in the background and updates the local table, keeping history usable offline and after restarts. | Fast offline access to reviews, fewer network calls, and a responsive UI even with poor connectivity. | Rodrigo Paz
 Review Images | Local files | SUMAQ/model/ReviewImageStore.swift, SUMAQ/view/LocalFileStore.swift, SUMAQ/data/repositories/ReviewsRepository.swift | Images for the current user’s reviews are saved under Documents/my_reviews/{reviewId}.jpg. The UI checks the local path first; if missing, it downloads asynchronously and saves atomically to disk, so future loads work offline. | Enable offline viewing, speed up image rendering, and reduce bandwidth usage while limiting storage to the user’s own images for privacy. | Rodrigo Paz
 Login | Keychain | SUMAQ/model/KeychainHelper.swift, SUMAQ/view/LoginView.swift | Last email and encrypted offline credentials are stored in the iOS Keychain with device-only access. If there is no internet, the app validates entered credentials against the saved record and grants limited offline access. | Preserve access without network while keeping credentials secure and non-synced across devices. | Rodrigo Paz
-
+Home Page | Relational DB (SQLite) | SUMAQ/view/HomeUserView.swift, SUMAQ/storage/Store.swift, SUMAQ/storage/DAO/RestaurantsDAO.swift | The Home screen integrates Firestore (remote) with SQLite (local) through LocalStore.shared.restaurants. When users open Home, the app tries Firestore first.. On network failure, it reads cached restaurants from SQLite via `RestaurantsDAO.all()` and renders them, keeping Home usable offline. All UI updates happen on `MainActor` for thread safety. | To implement an offline-first Home that shows restaurants even without connectivity, updates when online, and keeps write operations off the main thread. | Maria Alejandra Pinzon
 
 ##  Restaurant Side
 
@@ -557,7 +557,11 @@ Reviews | Closures | Track image upload progress from storage and relay progress
 Reviews  | Grand Central Dispatch (GCD) | Load user info and reviews concurrently on background queues and notify the main thread when all are ready. | Shorter load times and a responsive interface by keeping heavy work off the main thread. | Rodrigo Paz
 Reviews  | Swift Concurrency (async/await) with TaskGroup | Create multiple reviews in controlled parallel batches, adding tasks as others finish and handling errors per item. | Prevents network overload, speeds up batches, and improves reliability with fine-grained error handling. | Rodrigo Paz
 Reviews | Combine | Stream review changes from the backend to the UI, delivering updates on the main thread and cancelling subscriptions when views disappear. | Instant updates without polling, consistent state across views, and efficient resource use. | Rodrigo Paz
-
+| Offers page | Grand Central Dispatch (GCD) | Used to offload CPU-bound filtering and grouping operations to a background queue (QoS .userInitiated). Heavy search and grouping work executes on `filterQueue`, then results are delivered back on the main queue via `DispatchQueue.main.async`. Uses `DispatchWorkItem` to cancel in-flight computations when users keep typing. | Keeps the UI responsive during real-time search filtering. Avoids blocking the main thread with heavy filtering operations, providing smooth search experiences even with large datasets. | Maria Alejandra Pinzon |
+| People Nearby | Closures | Used for Bluetooth scanning callbacks to handle device discovery events asynchronously. Closure properties (onCentralStateChange, onScanStarted, onDeviceFound, etc.) are called on the main thread with DispatchQueue.main.async to update UI state reactively when Bluetooth events occur. | Allows real time updates of nearby device counts and scanning status without blocking the Bluetooth delegate callbacks or the main UI thread. Provides smooth, responsive Bluetooth discovery experience. | Maria Alejandra Pinzon |
+| Map loading | Swift Concurrency (async/await) | Uses a Throwing TaskGroup with bounded parallelism maxConcurrent = 4 to resolve multiple restaurant addresses concurrently. | Enables true parallelism devices when geocoding addresses, dramatically reducing map load times compared to sequential processing. The actor-protected cache prevents duplicate geocoding requests. | Maria Alejandra Pinzon |
+| Home page | Swift Concurrency (async/await) with TaskGroup | Orchestrates initial content loading  to run three concurrent tasks: loading restaurants, initializing map via MapController, and loading new restaurant notification state. All tasks complete before committing results to view state. | Significantly reduces initial screen load time by fetching restaurant data, map annotations, and notification state in parallel instead of sequentially. Users see content much faster on app launch. | Maria Alejandra Pinzon |
+| Offers page | Combine | Debounces and coalesces search input events reactively using PassthroughSubject. The Combine pipeline triggers background GCD computation only after the user pauses typing for 250ms. Cancels subscriptions when view disappears. | Reduces unnecessary filtering operations during rapid typing, saving CPU cycles and improving battery efficiency. Provides smooth, predictable search behavior with no stuttering. | Maria Alejandra Pinzon |
 
 
 
@@ -568,6 +572,10 @@ Section | Strategy | Used for | Benefit | Responsible
 -- | -- | -- | -- | --
 Restaurant reviews page | Grand Central Dispatch (GCD) | Load restaurant profile info and reviews concurrently on background queues, then notify the main thread to render when all tasks finish. | Faster load times and a responsive UI by keeping heavy work off the main thread. | Rodrigo Paz
 Restaurant reviews | Combine| Subscribe to backend changes for this restaurant’s reviews and deliver updates on the main thread; cancel subscriptions when the view disappears. | Instant updates without polling and consistent state across sessions with efficient resource use. | Rodrigo Paz
+
+
+
+
 
 
 # Flutter
