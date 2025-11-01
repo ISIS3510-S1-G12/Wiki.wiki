@@ -388,9 +388,7 @@ Section | Strategy | where it was used | How it was used | Purpose | Responsible
 Reviews  | Relational DB | SUMAQ/storage/Database.swift, SUMAQ/storage/Store.swift, SUMAQ/storage/DAO/ReviewsDAO.swift, SUMAQ/data/repositories/ReviewsRepository.swift, SUMAQ/view/RestaurantReviewView.swift | Restaurant reviews are stored locally in SQLite (WAL + serialized access). The screen loads from SQLite first for instant rendering and works offline; when connectivity returns, it refreshes from Firestore in the background and updates the local table so the next open is fast and up to date. | Provide a smooth, offline-first experience for restaurants to read reviews even with poor or no internet, reduce network calls, and keep the UI responsive. | Rodrigo Paz
 Login | Keychain | SUMAQ/model/KeychainHelper.swift, SUMAQ/view/LoginView.swift | The last email and encrypted offline credentials are saved to the iOS Keychain with device-only access. If there’s no internet, the app validates the entered credentials against the saved record and allows limited offline access to restaurant-facing views. | Ensure restaurants can access essential information without network while keeping credentials secure and not synced across devices. | Rodrigo Paz
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
 # Flutter
 ##  User Side
 | Section| Strategy | where it was used | How it was used |Purpose|Responsible|
