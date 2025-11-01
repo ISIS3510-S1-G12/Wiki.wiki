@@ -258,7 +258,7 @@ This implementation ensures that the Home screen remains functional and user-fri
 <img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/6cdc307d-2921-4901-9729-8a337c8d5786" />
 <img width="385" height="840" alt="image" src="https://github.com/user-attachments/assets/486838de-c118-40c0-b69d-230a54e8d55a" />
 
-## Reviews 
+### Reviews 
 
 #### All of the following scenarios were implemented by Rodrigo Paz
 
@@ -272,23 +272,15 @@ This implementation ensures that the Home screen remains functional and user-fri
 
 
 
-
-- **Scenario:** A restaurant owner wants to check customer reviews but has weak or no internet at the moment.
-
-- **Design Solution:** The restaurant review screen loads previously stored reviews from local storage, showing feedback immediately while the app checks connectivity. If there is no connection, the UI displays a clear “no internet” message and keeps the existing data visible. When a connection becomes available, reviews are refreshed in the background and written back to local storage so future offline access is also supported.
-
-- **Justification:**  This ensures business users can still access important customer feedback even in unstable network environments. It prevents data loss, avoids UI frustration, and maintains a professional, consistent experience. By syncing automatically when connectivity returns, the feature supports operational continuity for restaurants that may rely on university Wi-Fi or inconsistent signal.
-![WhatsApp Image 2025-10-31 at 21 43 04](https://github.com/user-attachments/assets/d6ff03c7-c86f-4a92-a025-57d4150b95ad)
-![WhatsApp Image 2025-10-31 at 21 43 04 (1)](https://github.com/user-attachments/assets/c3ea7763-bdde-4142-8b71-da38b9dc63dd)
-
 - **Scenario:** A user opens a restaurant’s detail page and wants to read reviews, but they temporarily lose internet or have low signal.
 
 - **Design Solution:** The reviews tab uses its own connectivity state so only that section reacts to network status. Cached restaurant reviews are shown first, allowing instant access. If the device is offline, a helpful offline message appears and real-time updates are paused. When internet is restored, the list updates with the newest reviews without interrupting navigation in the rest of the detail view.
 
 - **Justification:**  This approach keeps the restaurant detail page fully functional and avoids blocking menu and offer information when only reviews require internet. It improves resilience by handling each tab independently, offering a smooth experience even when signal changes mid-session. Users can still make dining decisions while being informed politely when fresh review content cannot load.
 
-![WhatsApp Image 2025-10-31 at 21 46 05](https://github.com/user-attachments/assets/26cc1ed9-ec19-4c15-963a-6a6f12125341)
-![WhatsApp Image 2025-10-31 at 21 46 09](https://github.com/user-attachments/assets/bb0d5abc-1f20-41e0-948d-82f2ee1b353d)
+<img src="https://github.com/user-attachments/assets/26cc1ed9-ec19-4c15-963a-6a6f12125341" width="385" height="840" />
+<img src="https://github.com/user-attachments/assets/bb0d5abc-1f20-41e0-948d-82f2ee1b353d" width="385" height="840" />
+
 
 - **Scenario:** The user tries to write and submit a new review while offline or in a low-connectivity environment.
 
@@ -296,9 +288,22 @@ This implementation ensures that the Home screen remains functional and user-fri
 
 - **Justification:**  This prevents users from entering text that cannot be submitted, avoiding lost effort and confusion. It protects data integrity by blocking unsynchronized writes and preserves trust through transparent messaging. The feature supports an offline-aware design while still making the review action discoverable and convenient once the network returns.
 
-![WhatsApp Image 2025-10-31 at 21 48 12](https://github.com/user-attachments/assets/7c5c4d53-8d5d-4733-9110-057c312cab20)
+<img src="https://github.com/user-attachments/assets/7c5c4d53-8d5d-4733-9110-057c312cab20" width="385" height="840" />
 
 
+## Restaurant Side
+
+### Reviews
+
+#### Implemented by Rodrigo Paz
+
+- **Scenario:** A restaurant owner wants to check customer reviews but has weak or no internet at the moment.
+
+- **Design Solution:** The restaurant review screen loads previously stored reviews from local storage, showing feedback immediately while the app checks connectivity. If there is no connection, the UI displays a clear “no internet” message and keeps the existing data visible. When a connection becomes available, reviews are refreshed in the background and written back to local storage so future offline access is also supported.
+
+- **Justification:**  This ensures business users can still access important customer feedback even in unstable network environments. It prevents data loss, avoids UI frustration, and maintains a professional, consistent experience. By syncing automatically when connectivity returns, the feature supports operational continuity for restaurants that may rely on university Wi-Fi or inconsistent signal.
+<img src="https://github.com/user-attachments/assets/d6ff03c7-c86f-4a92-a025-57d4150b95ad" width="385" height="840" />
+<img src="https://github.com/user-attachments/assets/c3ea7763-bdde-4142-8b71-da38b9dc63dd" width="385" height="840" />
 
 # Flutter
 
