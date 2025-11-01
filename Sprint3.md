@@ -267,8 +267,10 @@ This implementation ensures that the Home screen remains functional and user-fri
 - **Design Solution:** The review history screen first loads locally stored reviews from the device, allowing the user to immediately see previously saved content even when offline. A connectivity check runs on view load to determine network status. If offline, the screen shows a friendly message explaining the situation and keeps the cached reviews visible. When the connection returns, the view fetches updated reviews from the server in the background and refreshes the list without interrupting the user experience.
 
 - **Justification:**  This protects usability by ensuring users always have access to their review history, regardless of connectivity. It prevents blank screens, maintains continuity, and communicates clearly why fresh data cannot be fetched. The approach follows an offline-first pattern and builds trust by showing the app continues to work reliably under poor network conditions.
-![WhatsApp Image 2025-10-31 at 21 37 03](https://github.com/user-attachments/assets/7c0d1d39-4da0-45d8-9bc0-1d35eb18b88d)
-![WhatsApp Image 2025-10-31 at 21 37 00](https://github.com/user-attachments/assets/4bd98e3e-dfb6-48d9-8c57-f0edde116a0f)
+<img src="https://github.com/user-attachments/assets/7c0d1d39-4da0-45d8-9bc0-1d35eb18b88d" width="385" height="840" />
+<img src="https://github.com/user-attachments/assets/4bd98e3e-dfb6-48d9-8c57-f0edde116a0f" width="385" height="840" />
+
+
 
 
 - **Scenario:** A restaurant owner wants to check customer reviews but has weak or no internet at the moment.
