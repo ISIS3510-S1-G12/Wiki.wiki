@@ -1,48 +1,107 @@
 <h1 align="center"> Sprint 3 </h1>
 
 
-# List of implemented features
+# List of implemented features : same features as in Sprint 2
 
 
 ##  User Side
+
 ### Authentication & Session
 - **Login / Register:**  
-   When the application is offline, the user is shown a banner indicating that they are not able to register or log in using Firebase Authentication since there isn't a internet connection detected. The system implements eventual connectivity, automatically restoring functionality once the connection is re-established. 
+  Users can register or log in using Firebase Authentication.  
+  The session persists across views (Singleton pattern).  
+
 
 ### Section 1 – Home (Map & Restaurants)
-
-- **Loyalty Rate of restaurants:** 
-  When selected displays the loyalty rates of each restaurant ordered form highest to lowest rate. 
- 
+- **Map View (Sensor – GPS):**  
+  Integrates OpenStreetMap tiles as external service.  
+- **Restaurant Detail View:**  
+  When selecting a restaurant pin, user can see restaurant photo, description, and actions:
+  - **Add Favorite:** Adds restaurant ID to user’s favorites collection.
+  - **Remove Favorite:** Removes the restaurant from favorites.
+  - **Visited Button:** Marks restaurant as visited.
+  - **People (Smart Feature – Bluetooth - Context Aware):**  
+    Detects nearby devices to estimate occupancy and display “people in restaurant”.
+  - **Do a Review (Camera Sensor):**  
+    Opens a form where user can write a review and optionally take or upload a photo.  
+    Uses Firebase Storage.
+- **Meal Time Notification (Type 2):**  
+  Shows alert at top of home screen (Breakfast / Lunch / Dinner) according to user’s local hour.
 
 ###  Section 2 – Favorites
+- **Favorites List:**  
+  Displays all favorite restaurants of the logged-in user.  
+  Updates in real time when a restaurant is added or removed.
+- **Favorites Notifications (Analytics & Smart Feature):**  
+  Shows statistics such as:
+  - Total favorites.
+  - Favorites with active offers.
+  - Percentage of favorites with offers.
+  - List of restaurants with offers today.
 
 ### Section 3 – Offers
+- **Offers Feed:**  
+  Aggregates all current offers from restaurants registered in the app.  
+  Each offer shows name, discount, and expiration date.
+- **Type 2 Question Integration**  
+
 
 ###  Section 4 – Reviews
-- **Integrated offline caching:** 
-  Integrates offline caching for previously viewed reviews, which sync automatically once the connection is restored.
+- **User Reviews List:**  
+  Displays all reviews written by the current user.  
+  Auto-refreshes when a new review is created (Observer pattern).  
+- **Image Uploads (Sensor / External Service):**  
+  Each review may include an image uploaded to Firebase Storage.
 
-- **Employs an LRU cache:**
-   Employs a LRU cache for improved performance and reduced data consumption 
-
-- **Employs an image caching:**
-   Integrates an image caching for pictures taken or selected for a review.  
+---
 
 ##  Restaurant Side
-- **Login / Register:**  
-    When the application is offline, the user is shown a banner indicating that they are not able to register or log in using Firebase Authentication since there isn't a internet connection detected. The system implements eventual connectivity, automatically restoring functionality once the connection is re-established. 
+
+###  Authentication & Session
+- **Login / Register for Restaurants:**  
+  Restaurants authenticate via Firebase Auth; session persists.
 
 ### Section 1 – Menu
-
-- **Loyalty Rate of restaurants:** 
-  Integrates a banner that shows the loyalty rate of the users. 
+- **Add New Dish:**  
+  Form to create and upload a new dish.  
+  Once created, the dish appears in the restaurant’s own menu list.
+- **View Menu:**  
+  Displays all dishes belonging to the logged-in restaurant.
 
 ###  Section 2 – Offers
+- **Create Offer:**  
+  Button to create a new offer.  
+- **View Offers:**  
+  Displays all offers created by the restaurant.  
+  Updates dynamically after each addition.
 
 ### Section 3 – Reviews
+- **Restaurant Reviews View:**  
+  Shows all reviews made by users for this restaurant.  
 
+---
 
+##  Integrations & Analytics
+
+- **Sensor usage:** GPS (Map), Camera (Review photo).  
+- **Smart features:** Bluetooth crowd estimation.  
+- **External services:** OpenStreetMap tiles (Map), Firebase (Auth, Firestore, Storage, Analytics).  
+- **Analytics events** 
+---
+
+## Sprint 2 Requirements
+
+| Requirement | Implemented Feature(s) |
+|--------------|------------------------|
+| (a) Sensor in the phone | Camera in Reviews, GPS in Map |
+| (b) Type 2 Question 1 | offers and user budget  |
+| (c) Type 2 Question 2 | Meal time alert (Breakfast/Lunch/Dinner) |
+| (d) Type 2 Question 3 | Favorites notification |
+| (e) Type 2 Question 4 | visited  notification |
+| (f) Context aware | Bluetooth|
+| (g) Smart feature | Bluetooth “People” count |
+| (h) User authentication | Firebase Auth  |
+| (i) External service | OpenStreetMap  |
 
 ---
 # Business Questions
@@ -68,14 +127,23 @@ The query showed that 34.92% of reviews included a photo, meaning roughly one ou
 
 # BQ 2: Which restaurants have been added to favorites the most across all users, indicating higher popularity and potential business value?
 
-**Type:** 4
+**Type:** 4 
 
-**Rationale:**
+**Rationale:**  This query identifies which restaurants are most frequently marked as favorites by users. Analyzing this behavior helps infer popularity and business value. Restaurants that attract repeated user interest are potential key partners for promotions, loyalty programs, or featured placement within the SUMAQ app. It also reflects user engagement patterns, supporting decisions on personalized recommendations and offer targeting.
 
-**Implementation:**
+**Implementation:**  Firestore data exported via the Firestore to BigQuery extension. From the Users_raw_latest table, the query extract the list of favorite restaurant IDs for each user, normalize storage formats, and count distinct users per restaurant. Then join the result with Restaurants_raw_latest to retrieve restaurant names and display popularity rankings.
+
+<img width="1112" height="581" alt="image" src="https://github.com/user-attachments/assets/5e574589-64f4-4295-9d37-a767750882a1" />
+<img width="1123" height="438" alt="image" src="https://github.com/user-attachments/assets/16220345-3a43-4688-9d03-6517886a426c" />
 
 
- ### Results
+ ### Results: 
+
+The analysis shows that Wingstop is the restaurant most frequently added to users’ favorites, followed by Crepes & Waffles and Villa Paulina. These three stand out clearly as the top preferred dining options, suggesting higher brand recognition and stronger customer loyalty within the SUMAQ user base. This distribution indicates a concentration of user preference around a established brands, providing actionable insights for potential partnerships, featured promotions, or targeted marketing campaigns.
+
+<img width="806" height="486" alt="image" src="https://github.com/user-attachments/assets/587a238b-9e40-4410-b927-532786e8ff7b" />
+
+
 
 # BQ 3: What is the average number of different restaurants explored per using during a single session at home screen?
 
