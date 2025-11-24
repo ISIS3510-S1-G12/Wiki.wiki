@@ -52,6 +52,7 @@ This is a Type 5 question because it mixes telemetry (Type 1) with feature-perfo
 
 #### BQ1: Which restaurants receive the highest number of repeat reviews from the same users?
 Type: Type 3 – Features Analysis
+
 This question identifies restaurants where users leave multiple reviews over time. A high number of repeat reviews from the same users can indicate strong loyalty (users keep going back and updating their opinion) or persistent problems (users complain repeatedly). Understanding which restaurants generate the most repeat reviews helps SUMAQ decide whether to: (i) highlight these restaurants as “frequently reviewed” in the UI, (ii) provide restaurant owners with detailed feedback dashboards, or (iii) adjust how and when the app prompts users to submit additional reviews. For this process, we selected the top 5 restaurants that show the highest number of repeated reviews and analyzed their review patterns.
 ### Results:
 <img width="653" height="444" alt="image" src="https://github.com/user-attachments/assets/2f5b3e95-047f-4d37-9d73-7b3b2e2281fb" />
