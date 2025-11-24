@@ -4,6 +4,7 @@
 
 ## Business Questions
 
+### Swift
 - **What is the average amount of time that users spend in the app per session?**  
 This is a **Type 1** question because it relies on telemetry events (session_start, user_engagement) to monitor app performance and user behavior.  
 It was implemented to measure engagement depth, detect friction, and evaluate how UX or release changes affect user interaction.  
@@ -34,8 +35,6 @@ This is a **Type 5** question because it mixes telemetry (Type 1) with feature-p
 It was implemented to verify whether the Home screen successfully drives exploration and to measure how interface changes impact browsing depth.  
 The answer is that **users explore slightly more than 2 unique restaurants per session**, showing moderate exploration and providing a baseline to evaluate future improvements.
 
-
-### Swift
 
 ### Flutter
 
