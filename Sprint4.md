@@ -15,9 +15,7 @@ This is a Type 5 question because it combines telemetry (Type 1) with feature ev
 This is a Type 5 question because it compares engagement across app sections, merging performance data with UX insights. It was implemented to confirm navigation patterns, detect friction in less-used sections, and prioritize UI improvements. The answer is that the Home screen overwhelmingly dominates user attention, making it the main hub for interaction and exploration.
 
 - **What percentage of users who write a review also upload a photo?**  
-This is a **Type 3** question because it evaluates the quality of a core feature (reviews) and informs potential UI/UX improvements.  
-It was implemented to assess review completeness, validate the storage of imageURL in Firestore, and detect opportunities to encourage richer content.  
-The answer is that **34.92% of reviews contain a photo**, meaning roughly **1 in 3** users upload an image along with their review.
+This is a **Type 3** question because it evaluates the quality of a core feature (reviews) and informs potential UI/UX improvements. It was implemented to assess review completeness, validate the storage of imageURL in Firestore, and detect opportunities to encourage richer content. The answer is that **34.92% of reviews contain a photo**, meaning roughly **1 in 3** users upload an image along with their review.
 
 - **Which restaurants have been added to favorites the most?**  
 This is a Type 4 question because it extracts business value from user behavior data and can guide strategic partnerships. It was implemented to identify highly favored restaurants and uncover opportunities for promotions, loyalty programs, or featured placement. The answer is that Wingstop, Crepes & Waffles, and Villa Paulina are the top three restaurants most added to favorites, showing strong user preference and commercial potential.
