@@ -14,7 +14,7 @@
   <a href="Sprint1"><img src="https://img.shields.io/badge/Sprint%201-00C9A7?style=for-the-badge&logoColor=white" alt="Sprint 1"></a>
   <a href="Sprint2"><img src="https://img.shields.io/badge/Sprint%202-0097E6?style=for-the-badge&logoColor=white" alt="Sprint 2"></a>
   <a href="Sprint3.md"><img src="https://img.shields.io/badge/Sprint%203-9B59B6?style=for-the-badge&logoColor=white" alt="Sprint 3"></a>
-  <a href="Sprint4.md"><img src="https://img.shields.io/badge/Sprint%204-E67E22?style=for-the-badge&logoColor=white" alt="Sprint 4"></a>
+  <a href="Sprint4"><img src="https://img.shields.io/badge/Sprint%204-E67E22?style=for-the-badge&logoColor=white" alt="Sprint 4"></a>
 </p>
 
 ## 🧑‍🚀 Meet the Team
