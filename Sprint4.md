@@ -49,6 +49,7 @@ This is a Type 5 question because it mixes telemetry (Type 1) with feature-perfo
 ## b. Business Questions
 
 ### Swift
+
 #### BQ1: Which restaurants receive the highest number of repeat reviews from the same users?
 Type: Type 3 – Features Analysis
 This question identifies restaurants where users leave multiple reviews over time. A high number of repeat reviews from the same users can indicate strong loyalty (users keep going back and updating their opinion) or persistent problems (users complain repeatedly). Understanding which restaurants generate the most repeat reviews helps SUMAQ decide whether to: (i) highlight these restaurants as “frequently reviewed” in the UI, (ii) provide restaurant owners with detailed feedback dashboards, or (iii) adjust how and when the app prompts users to submit additional reviews. For this process, we selected the top 5 restaurants that show the highest number of repeated reviews and analyzed their review patterns.
@@ -65,6 +66,25 @@ Lucille, Villa Paulina, and La Puerta Urban Kitchen show a moderate level of rep
 Wingstop, on the other hand, pairs strong repeated review activity (5 extra reviews) with a high rating of 5, suggesting positive loyalty: users return frequently and feel encouraged to leave updated praise.
 
 Overall, repeated reviews help SUMAQ identify restaurants with unstable customer experiences (e.g., Tonino’s Pasta, Villa Paulina) versus those that foster positive loyalty (e.g., Wingstop). These insights can guide targeted feature improvements, owner dashboards, and smarter review-prompting strategies.
+
+#### BQ2: TBD
+Type: 
+This question..
+
+### Results:
+
+### Analysis:
+
+#### BQ3: How many reviews does the average user write per month?
+Type: Type 3 – Features Analysis
+
+This question..
+
+### Results:
+
+### Analysis:
+
+
 
 ### Flutter
 
