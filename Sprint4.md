@@ -78,9 +78,16 @@ This question..
 #### BQ3: How many reviews does the average user write per month?
 Type: Type 3 – Features Analysis
 
-This question..
+This question is classified as type 3 because it evaluates the performance and usefulness of an existing feature: the review system. Understanding how many reviews a user writes over time helps determine whether the feature encourages consistent participation, whether the interface facilitates contribution, and whether users find value in sharing their opinions. The rationale for implementing this metric is to monitor the health of user-generated content in the app, identify opportunities to improve the review flow, and support decisions on whether to introduce prompts, incentives, or interface changes that increase engagement with reviews. By analyzing the average number of reviews per user each month, the development and product teams gain a clear indicator of feature adoption and long-term user activity.
 
 ### Results:
+<img width="653" height="444" alt="image" src="https://github.com/user-attachments/assets/d8bf44f4-56e4-42f6-8f88-d0fff3540370" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/6d82cc0c-6041-4b36-92a9-2521fc07a190" />
+
+
+
+
+
 
 ### Analysis:
 
