@@ -116,36 +116,50 @@ The results show that users write a relatively consistent number of reviews acro
 #### Related feature: User profile editing and display
 #### Strategy: Online-first with local cache. User profile as a key–value cache using `UserDefaults` (per-user snapshot).
 #### Explanation: Every time the user edits and saves their profile, we persist a lightweight snapshot (`name`, `email`, `username`, `budget`, `diet`, `profile picture URL`) in `UserDefaults`, namespaced by `uid`. On load, the app first uses the latest data from `SessionController`/Firestore (when online) and then overlays any cached values from `UserDefaults`. If the device is offline, the screen still shows the last locally cached version and allows edits; when connectivity returns, the user can tap “Save changes” again to sync those edits to Firebase.
-#### Views:
+<details>
+<summary><strong>Views</strong></summary>
+
+<br>
+
 <img src="https://github.com/user-attachments/assets/7195e55f-d4ec-4beb-8631-892506cd6b03" width="196" height="426"/>
 
 **1. Review History — Before Editing**
 
 In the first screen, the user is viewing the Review History tab. At this stage, no changes have been made to the profile yet. The top navigation bar still shows the existing profile information stored in Firebase (e.g., the name “Belly Conklin”). This represents the baseline state of the application before the user enters the profile section to make any modifications.
 
+---
+
 <img src="https://github.com/user-attachments/assets/0ea156b2-6ecb-401a-b4fd-2293dbf7aed9" width="196" height="426"/>
 
 **2. Opening and Editing the Profile Screen while being Offline**
 
-In the second screen, the user navigates to the Profile view. The app loads the current user data by first reading from Firebase via the SessionController and then applying overrides from the local cache (UserDefaults) if any exist. The form shows fields such as Name, Email, Username, Budget, and Diet. Then, the user begins editing the profile information. The keyboard is visible because the user is currently modifying the fields, specifically the name. This state shows the modification process in progress, where any changes entered by the user are reflected live in the form inputs but have not yet been saved.
+In the second screen, the user navigates to the Profile view. The app loads the current user data by first reading from Firebase via the SessionController and then applying overrides from the local cache (UserDefaults) if any exist. Then, the user begins editing the profile information. The keyboard is visible because the user is modifying the fields. These edits are local and unsaved at this stage.
+
+---
 
 <img src="https://github.com/user-attachments/assets/228b1703-79ed-4bc9-b70d-cc0cade81047" width="196" height="426"/>
 
 **3. Saving While Offline**
 
-In the third screen, the user taps “Save changes” while the device has no internet connection. The app detects the offline state and displays a red warning: “You are offline. Changes were saved locally on this device…” At this moment, the profile updates are stored only in UserDefaults, ensuring they persist on the device even without connectivity. Firebase (Auth + Firestore) is not updated yet, but the UI keeps the new values because the cache now holds them.
+In the third screen, the user taps “Save changes” while the device has no internet connection. The app detects the offline state and displays a red warning: “You are offline. Changes were saved locally on this device…” The profile updates are stored only in UserDefaults. Firebase is NOT updated yet.
+
+---
 
 <img src="https://github.com/user-attachments/assets/52a8e69e-f715-471d-bcb0-95636ab1733a" width="196" height="426"/>
 
 **4. Saving Again With Internet (Synchronization)**
 
-In the fourth screen, the user presses “Save changes” again, now with an active internet connection. The app synchronizes the locally cached changes with Firebase: it uploads the updated profile picture (if changed), updates the user’s Firebase Auth display name and email, writes changes to the Firestore document, refreshes the SessionController, and then updates the local cache again. This is the successful sync state, where all data is now aligned across local storage and the cloud.
+Now with connection restored, the user presses “Save changes” again. The app synchronizes all local changes with Firebase Auth + Firestore, uploads the updated picture (if any), and refreshes the SessionController. Cloud + local data are now consistent.
+
+---
 
 <img src="https://github.com/user-attachments/assets/2c586f5c-d199-4023-95c7-4eb7f7fc8daf" width="196" height="426"/>
 
 **5. Review History — After Editing**
 
-In the final screen, the user returns to the Review History tab. The top bar now shows the updated profile information (e.g., the new edited name), confirming that the changes were successfully synchronized with Firebase. The reviews themselves remain unchanged, but the updated profile details appear throughout the app, proving that the profile update workflow completed correctly.
+Finally, the user returns to the Review History tab. The top navigation bar shows the updated profile name and picture, proving the synchronization process worked successfully.
+
+</details>
 
 ### Flutter
 
