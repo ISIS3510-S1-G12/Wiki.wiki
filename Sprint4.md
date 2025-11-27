@@ -116,7 +116,6 @@ The results show that users write a relatively consistent number of reviews acro
 #### Related feature: User profile editing and display
 #### Strategy: Online-first with local cache. User profile as a key–value cache using `UserDefaults` (per-user snapshot).
 #### Explanation: Every time the user edits and saves their profile, we persist a lightweight snapshot (`name`, `email`, `username`, `budget`, `diet`, `profile picture URL`) in `UserDefaults`, namespaced by `uid`. On load, the app first uses the latest data from `SessionController`/Firestore (when online) and then overlays any cached values from `UserDefaults`. If the device is offline, the screen still shows the last locally cached version and allows edits; when connectivity returns, the user can tap “Save changes” again to sync those edits to Firebase.
-<details>
 <summary><strong>Views</strong></summary>
 
 <br>
@@ -159,7 +158,7 @@ Now with connection restored, the user presses “Save changes” again. The app
 
 Finally, the user returns to the Review History tab. The top navigation bar shows the updated profile name and picture, proving the synchronization process worked successfully.
 
-</details>
+
 
 ### Flutter
 
