@@ -120,6 +120,29 @@ This is a Type 5 question because it combines user-generated review telemetry (T
 
 
 ## Revenue Model
+### 1. For Restaurants
+- **Premium Subscriptions:**  
+  Restaurants can subscribe to premium plans to access enhanced features, including:  
+  - Featured placement in the app  
+  - Analytics on customer behavior and engagement  
+
+- **Featured Offers:**  
+  Restaurants can pay a small fee to highlight daily menus or limited-time deals, increasing visibility among students during peak hours.  
+
+- **Sponsored Listings & Partnerships:**  
+  Restaurants and related brands can sponsor promotions or advertise within the app to boost exposure.  
+
+- **Data Insights:**  
+  Aggregated and anonymized data (from users who consent) can be sold to restaurants, helping them understand peak dining times, popular dishes, and overall trends.  
+
+### 2. For Students (Users)
+- **Rewards Program:**  
+  Students earn points by trying new restaurants or leaving reviews.  
+  - Points can be redeemed for discounts, sponsored by restaurants.  
+  - SUMAQ takes a small commission on each redemption, creating an additional revenue stream while incentivizing engagement.  
+
+## Summary
+SUMAQ’s revenue model combines **subscription fees, promotional payments, advertising, data insights, and rewards-based commissions**, enabling sustainable operations while providing value to both restaurants and student users.
 
 ## Collected Data
 In this project, the application collects and stores structured user-generated and operational data across multiple Firestore collections. Each collection captures a different aspect of user behavior, restaurant characteristics, and app interactions. The main data sets usd for analysis are: 
