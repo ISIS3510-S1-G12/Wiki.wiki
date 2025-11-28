@@ -140,9 +140,6 @@ This is a Type 5 question because it combines user-generated review telemetry (T
   Students earn points by trying new restaurants or leaving reviews.  
   - Points can be redeemed for discounts, sponsored by restaurants.   
 
-## Summary
-SUMAQ’s revenue model combines **subscription fees, promotional payments, advertising, data insights, and rewards-based commissions**, enabling sustainable operations while providing value to both restaurants and student users.
-
 ## Collected Data
 In this project, the application collects and stores structured user-generated and operational data across multiple Firestore collections. Each collection captures a different aspect of user behavior, restaurant characteristics, and app interactions. The main data sets usd for analysis are: 
 ### Collections Stored in Firestore
