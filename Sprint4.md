@@ -238,6 +238,7 @@ After aplying these micro-optimizations: UI rebuilds count was reduced significa
 
 # Implemented Views
 ## Swift
+### 1. Editing user
 
 ## Flutter
 ### 1. Visited Restaurants History
@@ -323,6 +324,7 @@ The results show that the highest average satisfaction scores are concentrated i
 
 
 ### Swift
+#### 1. Edit a user
 
 ### Flutter
 #### 1. Edit a Review
