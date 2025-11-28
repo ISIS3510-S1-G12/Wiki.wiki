@@ -1,7 +1,41 @@
-#  Value Proposition
+##  Value Proposition
 
 ## Implemented Features 
+### Swift
 
+### Flutter
+#### 1. Edit a Review
+This feature allows a user to make changes to a review they have already submitted. Users can update their comments, correct mistakes, or add additional details to ensure their review accurately reflects their experience.
+
+<img width="213" height="495" alt="image" src="https://github.com/user-attachments/assets/eaaf28b6-ff67-4d16-a45e-9714037d0bdc" />
+<img width="230" height="501" alt="image" src="https://github.com/user-attachments/assets/389d364d-aaa2-4a09-bb2a-749ffd30bc5c" />
+
+This feautres include Eventual Connectivity and Multithreading. 
+* **Eventual Connectivity**
+The key idea here is allowing the user to update a review even when offline, and then automatically synchronizing that update when connectivity is restored. This is achieved in two main parts:
+First in the updateReview method , where the app first checks whether the device is online. If it’s offline, the update is saved locally using _localDB.savePendingUpdate, and the UI is updated immediately with the new review values via _updateReviewInList, providing an optimistic, real-time experience. A message is also displayed to inform the user that the review will be sent once the device is back online. This ensures that users can continue interacting with the app seamlessly, even without an internet connection, following a classic offline-first design approach.
+
+<img width="238" height="513" alt="image" src="https://github.com/user-attachments/assets/6feab4f3-7b7e-44e4-a623-558ce8d44979" />
+
+<img width="740" height="711" alt="image" src="https://github.com/user-attachments/assets/07ea4c35-7d4b-4b48-8214-26074d183f06" />
+
+Then it automatically syncs on connectivity Restoration. The app subscribes to connectivity changes using a Stream<bool>. When connectivity is restored (isOnline == true), it reads any pending updates from the local database and sends each update to the backend via _repository.updateReview. Successfully synced updates are then removed from local storage. This approach ensures eventual consistency, meaning that all changes made while offline will eventually be reflected on the server once the device is back online.
+
+<img width="793" height="604" alt="image" src="https://github.com/user-attachments/assets/37e191b3-67e9-47a0-91d6-53fa5d87b3f4" />
+<img width="237" height="513" alt="image" src="https://github.com/user-attachments/assets/8d8d5e43-aa2c-49e6-b601-23ffb01f2d05" />
+<img width="205" height="183" alt="image" src="https://github.com/user-attachments/assets/56eb5eb7-7b3e-4278-9a6c-054f52c477c4" />
+
+* **Multithreading with Isolates**
+Flutter/Dart is single-threaded, so CPU-heavy or long-running tasks can block the UI. To avoid that, the code uses isolates via compute():
+
+<img width="626" height="62" alt="image" src="https://github.com/user-attachments/assets/64bf81cc-3f21-4069-ba72-5b0e5c2e45c5" />
+<img width="456" height="122" alt="image" src="https://github.com/user-attachments/assets/b1d91da6-00f8-4203-94a8-41fc9b70e2e8" />
+
+The compute() function runs savePendingUpdateIsolatePayload in a separate isolate, off the main thread. This prevents the UI from freezing while updates are being serialized or processed. Similarly, when loading reviews, the code uses the same approach to ensure smooth, responsive performance without blocking the main thread.
+
+<img width="534" height="119" alt="image" src="https://github.com/user-attachments/assets/6d6c2c12-df85-4988-b0b1-c906c9ff32f4" />
+
+Heavy JSON serialization is handled in a background isolate, ensuring that CPU-bound work does not block the main thread. Multithreading is achieved using isolates for processing-intensive tasks, while I/O operations such as local database writes and network requests remain asynchronous (async/await) and non-blocking, keeping the app responsiv
 ## Business Questions
 
 ### Swift
@@ -25,22 +59,137 @@ This is a Type 5 question because it mixes telemetry (Type 1) with feature-perfo
 
 
 ### Flutter
+- **Which restaurants receive highest average satisfaction scores based on reviews**  
+This is a Type 5 question because it combines user-generated review telemetry (Type 1) with an analytic evaluation of a feature’s impact on satisfaction patterns (Type 3). It was implemented to understand whether the review system effectively captures meaningful user sentiment and whether the “Top Rated Restaurants” feature accurately reflects community preferences.The answer is that the highest average satisfaction scores are concentrated in a small subset of restaurants, showing that users consistently reward strong service and food quality. This provides a reliable baseline to measure how future interface improvements, such as enhanced review flows or rating prompts, may influence rating distribution and user engagement.
+
+<img width="252" height="523" alt="BQ" src="https://github.com/user-attachments/assets/4e5ca62d-ebba-415f-b4d8-ae4206096da5" />
 
 ## Revenue Model
 
 ## Collected Data
+In this project, the application collects and stores structured user-generated and operational data across multiple Firestore collections. Each collection captures a different aspect of user behavior, restaurant characteristics, and app interactions. The main data sets usd for analysis are: 
+### Collections Stored in Firestore
+#### 1. Restaurants
+Stores core restaurant data such as: name, imageUrl, typeOfFood, rating, address, opening_time, closing_time. This collection is used for computing rankings and determining which restaurants receive the highest average staisfaction scores. 
+#### 2. Reviews
+Captures user-generated feedback: comment, stars, imageUrl, userId, restaurantId, dishId, createdAtThis dataset is essential for satisfaction analysis, trends in user sentiment, and rating distribution.
+#### 3. Dishes
+Contains detailed information per dish, including: name, description, price, dishType, dishesTags, restaurantId, rating
+#### 4. Favorites
+Stores whether a restaurant or dish has been marked as a favorite by a user.
+Example fields:isFavorite.This collection allows measurement of user preferences and popularity indicators.
+#### 5. Offers
+Stores promotional content and discounts available to users. With: title, description, discount_percentage, price, restaurant_ida, image, tags, createdAt, valid_from, valid_to. This dataset is used to evaluate user engagement with promotions and identify which restaurants or dishes respond best to discounts.
+#### 6. Users
+Contains user account information and basic engagement attributes: name, email, role, ownerUid, password-this represents a critical ethical and security concern, created_at. This collection provides user identity, segmentation, and loyalty insights. 
+#### 7. Visits
+Captures app usage signals by logging each user visit to a restaurant. It captures it with: restaurantId, userId, visitedAt. This dataset enables computation of engagement metrics such as visit frequency, session behavior, and user-restaurant interactions.
 
-### Swift
+In total, the app collects data across seven Firestore collections — Restaurants, Reviews, Dishes, Users, Favorites, Offers, and Visits. These datasets capture restaurant characteristics, user feedback, dish metadata, user identity, promotional content, preference markers, and visit logs. This structured data enables us to compute restaurant satisfaction scores, evaluate user behavior, and support personalized features for engagement analytics.
 
-### Flutter
 
 # Micro-optimization strategies
 
 ## Swift
 
 ## Flutter
+### App Before Micro Optimizations
+Before the applied micro optimizations the app shows a lot of JANK or slow frames, which affects the performance of the app. 
+
+<img width="814" height="228" alt="Captura de pantalla 2025-11-27 123657" src="https://github.com/user-attachments/assets/1b343bbb-04c4-49bb-97cf-aa12bbbbb5e8" />
+<img width="811" height="229" alt="Captura de pantalla 2025-11-27 123639" src="https://github.com/user-attachments/assets/d0ad87dc-8b54-4627-8c0f-7109831e7d9d" />
+<img width="806" height="218" alt="Captura de pantalla 2025-11-27 123619" src="https://github.com/user-attachments/assets/bb1a118f-e73c-4248-87b3-906ca8cd3439" />
+<img width="809" height="222" alt="Captura de pantalla 2025-11-27 123605" src="https://github.com/user-attachments/assets/4dd492ce-3b5a-4f1e-8a9d-f2cdea991d9e" />
+<img width="804" height="221" alt="Captura de pantalla 2025-11-27 123537" src="https://github.com/user-attachments/assets/a9c94bb1-ff67-4858-b6f9-1cd9903d709a" />
+
+### Micro-Optimizations Made
+1. Optimization: Avoiding multiple notifyListeners() calls
+* Before:
+Each update flow triggered notifyListeners() 2–3 times, causing redundant rebuilds and unnecessary UI recomposition.
+<img width="520" height="456" alt="image" src="https://github.com/user-attachments/assets/532bf629-5a44-4e4b-b402-4039d9f300da" />
+
+* After:
+The logic was consolidated so that each block now triggers only one notifyListeners() call.
+Micro-optimization impact:
+Reduces frame workload, prevents intermediate rebuilds, and improves scroll and animation smoothness.
+
+<img width="681" height="431" alt="image" src="https://github.com/user-attachments/assets/a57cd855-3405-4c31-9d4e-3a28f6f97a4b" />
+
+2. Optimization:Removing unused variable inside compute()
+* Before:
+The compute() function defined a serial variable that was never used.
+This resulted in unnecessary memory allocation and an extra operation per isolate run.
+<img width="674" height="216" alt="image" src="https://github.com/user-attachments/assets/bb4e3df5-60d5-4989-abf8-47a92aaef65a" />
+
+*After: 
+The unused variable was removed.
+Micro-optimization impact:
+Slightly decreases heap usage and avoids meaningless assignments, improving isolate efficiency.
+
+<img width="681" height="137" alt="image" src="https://github.com/user-attachments/assets/114c13c5-d532-4f35-869c-7f9bd6317d35" />
+
+3. Optimization: Eliminating duplicated reviews[index] = Review(...) calls
+*Before: 
+The logic that reconstructed a Review object was duplicated in different branches.
+This caused repeated object creation and higher cognitive complexity.
+
+<img width="671" height="261" alt="image" src="https://github.com/user-attachments/assets/05aed63b-8428-41c0-99ab-3137f2bf4798" />
+
+*After: 
+A helper method was introduced to centralize Review construction, removing repeated code.
+Micro-optimization impact:
+Reduces CPU work, improves maintainability, and minimizes the risk of inconsistent state updates.
+
+<img width="678" height="320" alt="image" src="https://github.com/user-attachments/assets/ad007934-502d-4136-be95-8683b9c20be5" />
+
+4. Optimization: Updating infoMessage only when it changes
+*Before: 
+infoMessage was assigned on every update—even if the value was identical.
+This triggered unnecessary widget rebuilds and state propagation.
+
+<img width="676" height="147" alt="image" src="https://github.com/user-attachments/assets/dc271b24-ee05-4a12-b740-6392343fb15d" />
+
+*After: 
+Updates only occur when the new message differs from the previous value.
+Micro-optimization impact:
+Fewer rebuilds, reduced noise in the state tree, and lower UI thread work.
+
+<img width="503" height="185" alt="image" src="https://github.com/user-attachments/assets/b961dd1d-fa42-449a-a214-223f90513310" />
+
+5. Optimization: Canceling streams only when active
+*Before: The code attempted to cancel streams even when they were not active, causing redundant operations and event noise.
+<img width="677" height="150" alt="image" src="https://github.com/user-attachments/assets/fad8336c-6c1d-4031-85e9-f3b5b1249809" />
+
+*After: 
+A guard check ensures cancellation only happens when the stream is actually running.
+Micro-optimization impact:
+Prevents event spam and avoids useless state changes, improving responsiveness.
+
+<img width="676" height="171" alt="image" src="https://github.com/user-attachments/assets/67e27d69-27a8-49ac-9d8f-5f690e72470f" />
+
+After aplying these micro-optimizations: UI rebuilds count was reduced significantly,CPU load during list updates decreased, isolate usage became more efficient, app responsiveness improved, especially during rapid user interactions, and code readability and maintainability increased. All of these optimizations makes the JANK frames to lower making the application to run smoother. This can be shown on these devtools performance: 
+
+<img width="678" height="374" alt="image" src="https://github.com/user-attachments/assets/4c544561-7304-4ca9-9e1f-9a404f593be7" />
+<img width="680" height="603" alt="image" src="https://github.com/user-attachments/assets/c29d137b-1b2c-4ae7-9d4d-d566a82d2357" />
+<img width="672" height="395" alt="image" src="https://github.com/user-attachments/assets/d08138ff-1c1f-4ecf-96e5-e4ffe005d25c" />
+<img width="683" height="581" alt="image" src="https://github.com/user-attachments/assets/63371793-4e8c-472c-885f-426b2428f8ad" />
+<img width="672" height="397" alt="image" src="https://github.com/user-attachments/assets/206e26f4-01e1-450d-8e83-6861b7c032f2" />
+<img width="677" height="180" alt="image" src="https://github.com/user-attachments/assets/1f18899e-3c67-40ed-9ab4-db396c87e49d" />
+
+
+
+
+
 
 # Implemented Views
+## Swift
+
+## Flutter
+### 1. Visited Restaurants History
+This view allows users to see tehir visited restaurants, in order to see either which restaurnt they like the most or try new restaurants they haven't been to yet. 
+
+<img width="397" height="841" alt="VISITED history" src="https://github.com/user-attachments/assets/05b60c6f-0dc0-476a-990e-afa3723f8702" />
+
 
 # Sprint's 4 Functionalities and Design details
 
