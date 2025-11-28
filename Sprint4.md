@@ -356,6 +356,12 @@ This approach creates a full eventual connectivity cycle, where the app never lo
 
 <img src="https://github.com/user-attachments/assets/228b1703-79ed-4bc9-b70d-cc0cade81047" height="426"/>
 
+#### 2. Edit Restaurant
+
+The eventual connectivity strategy in Edit Restaurant implements a fully resilient editing flow that works both online and offline using SQLite as the primary layer of persistent storage. Whenever the Settings screen is opened, restaurant data is first loaded from RestaurantsDAO (SQLite), ensuring the UI is immediately populated even without internet; then, if the device is online and there are no pending local edits, the app fetches the latest version from Firestore and updates the local database. When the user taps Save changes, the app always writes the updated fields to SQLite first, guaranteeing durability and preventing data loss. After caching the changes, the system checks connectivity: if online, it synchronizes the edits to Firestore and refreshes the session; if offline, it marks shows a grey informational banner indicating that the changes were saved locally. A SettingsConnectivityMonitor (NWPathMonitor) continuously observes the network state, and when the device transitions from offline to online, the app automatically synchronizes the latest RestaurantRecord from SQLite to Firestore no user action required. With this architecture offline-first UI, durable local writes, safe fallback, and auto-sync on reconnection Edit Restaurant guarantees that profile editing remains reliable under any connectivity condition, with no risk of losing data and a seamless user experience.
+
+<img src="https://github.com/user-attachments/assets/c229fbd5-36ee-49df-a92b-9f1b045f1b5d" height="426"/>
+
 
 ### Flutter
 #### 1. Edit a Review
@@ -378,6 +384,20 @@ Then it automatically syncs on connectivity Restoration. The app subscribes to c
 ## d. Local Storage Strategies
 
 ### Swift
+### Edit Restaurant
+
+Local storage for Edit Restaurant is implemented using a lightweight SQLite layer accessed through RestaurantsDAO. The database is created and managed by the LocalDatabase class, which initializes a local SQLite file inside the app's Library directory and applies the required migrations on startup. All restaurant fields such as name, type of food, rating, address, opening time, closing time, image URL, latitude, and longitude are persisted as columns inside the restaurants table.
+
+When the Settings screen loads, the app retrieves the current restaurant record by querying RestaurantsDAO.getMany, which returns a RestaurantRecord model populated from SQLite. This guarantees that the UI can always display data even when Firebase is unreachable. When the user edits the restaurant profile, all changes are written back into SQLite through RestaurantsDAO.upsert. This method inserts or updates the row using an ON CONFLICT(id) DO UPDATE statement, ensuring the local copy is always the latest version of the restaurant profile, regardless of network state.
+
+The system relies on SQLite as the durable source of truth during offline periods. Because the database lives permanently inside the app sandbox, the data remains available across sessions. When connectivity returns, the app reads the most recent RestaurantRecord from SQLite and syncs it to Firestore, ensuring that the remote database eventually matches the local edits made while offline. This mechanism provides a reliable offline editing experience where no data is lost, and synchronization occurs automatically once the network is restored.
+
+In the images, the restaurant first edits its information while online (normal mode), updating fields like name, type of food, schedule, and address. Then the device switches to airplane mode, where the app displays an offline notice and saves all changes locally using SQLite instead of sending them to Firestore. After tapping “Save changes,” the updated values remain visible because the UI now reads from local storage. Once the device goes back online, the app automatically syncs the locally stored edits to Firestore, updates the session, and reflects the new restaurant information in the home screen, showing the latest name, photo, and details exactly as the user configured them.
+
+<img src="https://github.com/user-attachments/assets/5444c475-d2b6-4d84-a3f2-74ae5e2a2128" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/226cebfd-2159-406b-b274-6855ab0a7139" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/a32ead4f-3459-4949-9c27-215fe3bd5fad" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/76c65a6e-8b7a-46f4-ba0c-3691feb9c15f" width="196" height="426"/>
 
 ### Flutter
 
