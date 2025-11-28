@@ -166,7 +166,7 @@ In total, the app collects data across seven Firestore collections — Restauran
 
 ## Swift
 
-### Targeted Annotation Management and Cleanup for Leak-Free Map Rendering
+### 1. Targeted Annotation Management and Cleanup for Leak-Free Map Rendering
 
 In the initial analysis of SUMAQ’s Home screen, Instruments showed that the most serious performance degradation came from the map-interaction layer. As the user zoomed and explored, the original implementation recreated the entire annotation set on every update, rapidly producing thousands of new annotation and tile objects. Because these objects were never released, they accumulated in memory, producing three clear leak spikes: first 4 leaked objects during login, then around 260 when the Home screen loaded, and finally a dramatic peak of 12,757 leaked instances during intensive map exploration. This pattern explains why RAM usage rose continuously instead of stabilizing and why the GPU and Core Animation were under sustained pressure whenever the user zoomed in and out of the map.
 
