@@ -423,13 +423,13 @@ In the images, the restaurant first edits its information while online (normal m
 
 #### 1. Edit a Review
 
-<img src="https://github.com/user-attachments/assets/326730de-6500-4490-acc0-2fa094543d7c" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/326730de-6500-4490-acc0-2fa094543d7c" width="400" height="100"/>
 
-<img src="https://github.com/user-attachments/assets/ad22fb07-5031-403d-8e70-619d20e3c5d4" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/ad22fb07-5031-403d-8e70-619d20e3c5d4" width="400" height="180"/>
 
-<img src="https://github.com/user-attachments/assets/2212f241-2fcf-4481-b929-ecd52fc0d66e" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/2212f241-2fcf-4481-b929-ecd52fc0d66e" width="400" height="120"/>
 
-<img src="https://github.com/user-attachments/assets/7f9398ee-d887-47c3-a61c-613ddf5505e7" width="196" height="426"/>
+<img src="https://github.com/user-attachments/assets/7f9398ee-d887-47c3-a61c-613ddf5505e7" width="400" height="110"/>
 
 
 
