@@ -166,6 +166,18 @@ In total, the app collects data across seven Firestore collections — Restauran
 
 ## Swift
 
+### Targeted Annotation Management and Cleanup for Leak-Free Map Rendering
+
+In the initial analysis of SUMAQ’s Home screen, Instruments showed that the most serious performance degradation came from the map-interaction layer. As the user zoomed and explored, the original implementation recreated the entire annotation set on every update, rapidly producing thousands of short-lived objects. These objects were never properly released, leading to the dramatic leak spike of more than twelve thousand instances and a memory curve that continually climbed instead of stabilizing. The excessive churn also forced the GPU and Core Animation to redraw far more layers than necessary, especially during fast zooming gestures.
+
+To address this, the map view was redesigned to track its previously displayed annotations and update only the elements that actually changed. This eliminated redundant work and prevented annotations from being retained indefinitely. A teardown phase was also added so that annotations, overlays, and delegate references are fully cleared when the view is dismantled, breaking the retain cycles detected earlier. After applying this micro-optimization, the leak pattern changed completely: instead of the large spikes, Instruments now shows a small, stable allocation footprint, and rendering performance is noticeably smoother because the compositor no longer handles unnecessary redraws. The map becomes significantly more predictable, lightweight, and efficient during the first-load scenario.
+
+<img width="678" height="320" alt="image" src="https://github.com/user-attachments/assets/79b4bc4c-5ab9-4956-960c-d90a186e1d87" />
+
+<img width="678" height="320" alt="image" src="https://github.com/user-attachments/assets/6073f6ff-3047-42ef-b7c0-041c80ee3d33" />
+
+
+
 ## Flutter
 ### App Before Micro Optimizations
 Before the applied micro optimizations the app shows a lot of JANK or slow frames, which affects the performance of the app. 
