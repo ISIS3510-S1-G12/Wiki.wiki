@@ -138,8 +138,7 @@ This is a Type 5 question because it combines user-generated review telemetry (T
 ### 2. For Students (Users)
 - **Rewards Program:**  
   Students earn points by trying new restaurants or leaving reviews.  
-  - Points can be redeemed for discounts, sponsored by restaurants.  
-  - SUMAQ takes a small commission on each redemption, creating an additional revenue stream while incentivizing engagement.  
+  - Points can be redeemed for discounts, sponsored by restaurants.   
 
 ## Summary
 SUMAQ’s revenue model combines **subscription fees, promotional payments, advertising, data insights, and rewards-based commissions**, enabling sustainable operations while providing value to both restaurants and student users.
