@@ -423,19 +423,19 @@ In the images, the restaurant first edits its information while online (normal m
 
 #### 1. Edit a Review
 
-To keep the UI responsive, the first step after editing a review is to persist the change in the local cache on a background thread. A Task.detached(priority: .utility) captures self.local and calls local.reviews.upsert(ReviewRecord(from: updatedReview)). This means the SQLite write happens off the main actor, so the user can continue interacting with the app while the local database is updated in the background.
+After the user edits a review, the change is first written to the local cache on a background thread. A detached task with utility priority captures the local storage reference and performs an upsert of the updated review record. Because this work happens away from the main thread, the UI remains responsive and the user can continue interacting with the app while the local database is being updated.
 
 <img src="https://github.com/user-attachments/assets/326730de-6500-4490-acc0-2fa094543d7c" width="800" height="150"/>
 
-Next, another detached utility task is used to synchronize with Firestore once the remote write has completed. Inside this task, the code fetches the updated document with getDocument(), builds a fresh Review model from the snapshot, and then upserts a new ReviewRecord into the local store. This step ensures that any server-side changes (for example, the final image URL after an upload) are reflected in the local cache, and it is wrapped in a do/catch block so that a cache write failure is treated as non-fatal.
+A second detached task is used to keep the local cache in sync with the backend. Inside this task, the code fetches the updated document from the remote database, builds a fresh review model from that document, and then writes it back to the local cache. This guarantees that any server-side changes (like the final image URL after an upload) are reflected locally. The whole block is wrapped in error handling so that failures in the cache write are treated as non-fatal and simply logged or ignored.
 
 <img src="https://github.com/user-attachments/assets/ad22fb07-5031-403d-8e70-619d20e3c5d4" width="800" height="400"/>
 
-Image cleanup is also performed off the main thread. A separate Task.detached(priority: .utility) calls ReviewImageStore.shared.deleteImage(reviewId:) to remove any obsolete image associated with the edited review. Running this deletion in a detached background task prevents file-system I/O from blocking the main actor and keeps scrolling and interactions smooth.
+Image cleanup is also moved off the main thread. Another background task with utility priority calls into the shared image store and deletes any obsolete image associated with the edited review. By performing file-system operations in a detached task, disk I/O does not block the main actor, which helps keep scrolling and animations smooth.
 
 <img src="https://github.com/user-attachments/assets/2212f241-2fcf-4481-b929-ecd52fc0d66e" width="800" height="150"/>
 
-Finally, the screen is refreshed using structured concurrency. The view model awaits reviewsRepo.listMyReviews() to fetch the latest list of reviews, which runs on a background thread. Once the data is ready, await MainActor.run { self.reviews = updatedReviews } is used to hop back to the main actor and update the published reviews property. This pattern guarantees that all heavy work (network, disk, cache) happens off the main thread, while UI-visible state changes remain safely confined to the main actor.
+Finally, the screen is refreshed using structured concurrency. The view model awaits a repository method that returns the latest list of reviews, which runs on a background thread. Once the data is ready, execution jumps back to the main actor to update the in-memory reviews array that drives the UI. This pattern ensures that all heavy work (network, cache, and file access) runs in parallel on background threads, while UI-visible state changes are performed safely on the main thread.
 
 <img src="https://github.com/user-attachments/assets/7f9398ee-d887-47c3-a61c-613ddf5505e7" width="800" height="200"/>
 
