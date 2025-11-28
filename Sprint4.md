@@ -92,38 +92,6 @@ The value proposition of SUMAQ is grounded in offering a seamless, context-aware
 ### Swift
 
 ### Flutter
-#### 1. Edit a Review
-This feature allows a user to make changes to a review they have already submitted. Users can update their comments, correct mistakes, or add additional details to ensure their review accurately reflects their experience.
-
-<img width="213" height="495" alt="image" src="https://github.com/user-attachments/assets/eaaf28b6-ff67-4d16-a45e-9714037d0bdc" />
-<img width="230" height="501" alt="image" src="https://github.com/user-attachments/assets/389d364d-aaa2-4a09-bb2a-749ffd30bc5c" />
-
-This feautres include Eventual Connectivity and Multithreading. 
-* **Eventual Connectivity**
-The key idea here is allowing the user to update a review even when offline, and then automatically synchronizing that update when connectivity is restored. This is achieved in two main parts:
-First in the updateReview method , where the app first checks whether the device is online. If it’s offline, the update is saved locally using _localDB.savePendingUpdate, and the UI is updated immediately with the new review values via _updateReviewInList, providing an optimistic, real-time experience. A message is also displayed to inform the user that the review will be sent once the device is back online. This ensures that users can continue interacting with the app seamlessly, even without an internet connection, following a classic offline-first design approach.
-
-<img width="238" height="513" alt="image" src="https://github.com/user-attachments/assets/6feab4f3-7b7e-44e4-a623-558ce8d44979" />
-
-<img width="740" height="711" alt="image" src="https://github.com/user-attachments/assets/07ea4c35-7d4b-4b48-8214-26074d183f06" />
-
-Then it automatically syncs on connectivity Restoration. The app subscribes to connectivity changes using a Stream<bool>. When connectivity is restored (isOnline == true), it reads any pending updates from the local database and sends each update to the backend via _repository.updateReview. Successfully synced updates are then removed from local storage. This approach ensures eventual consistency, meaning that all changes made while offline will eventually be reflected on the server once the device is back online.
-
-<img width="793" height="604" alt="image" src="https://github.com/user-attachments/assets/37e191b3-67e9-47a0-91d6-53fa5d87b3f4" />
-<img width="237" height="513" alt="image" src="https://github.com/user-attachments/assets/8d8d5e43-aa2c-49e6-b601-23ffb01f2d05" />
-<img width="205" height="183" alt="image" src="https://github.com/user-attachments/assets/56eb5eb7-7b3e-4278-9a6c-054f52c477c4" />
-
-* **Multithreading with Isolates**
-Flutter/Dart is single-threaded, so CPU-heavy or long-running tasks can block the UI. To avoid that, the code uses isolates via compute():
-
-<img width="626" height="62" alt="image" src="https://github.com/user-attachments/assets/64bf81cc-3f21-4069-ba72-5b0e5c2e45c5" />
-<img width="456" height="122" alt="image" src="https://github.com/user-attachments/assets/b1d91da6-00f8-4203-94a8-41fc9b70e2e8" />
-
-The compute() function runs savePendingUpdateIsolatePayload in a separate isolate, off the main thread. This prevents the UI from freezing while updates are being serialized or processed. Similarly, when loading reviews, the code uses the same approach to ensure smooth, responsive performance without blocking the main thread.
-
-<img width="534" height="119" alt="image" src="https://github.com/user-attachments/assets/6d6c2c12-df85-4988-b0b1-c906c9ff32f4" />
-
-Heavy JSON serialization is handled in a background isolate, ensuring that CPU-bound work does not block the main thread. Multithreading is achieved using isolates for processing-intensive tasks, while I/O operations such as local database writes and network requests remain asynchronous (async/await) and non-blocking, keeping the app responsiv
 ## Business Questions
 
 ### Swift
@@ -150,7 +118,6 @@ This is a Type 5 question because it mixes telemetry (Type 1) with feature-perfo
 - **Which restaurants receive highest average satisfaction scores based on reviews**  
 This is a Type 5 question because it combines user-generated review telemetry (Type 1) with an analytic evaluation of a feature’s impact on satisfaction patterns (Type 3). It was implemented to understand whether the review system effectively captures meaningful user sentiment and whether the “Top Rated Restaurants” feature accurately reflects community preferences.The answer is that the highest average satisfaction scores are concentrated in a small subset of restaurants, showing that users consistently reward strong service and food quality. This provides a reliable baseline to measure how future interface improvements, such as enhanced review flows or rating prompts, may influence rating distribution and user engagement.
 
-<img width="252" height="523" alt="BQ" src="https://github.com/user-attachments/assets/4e5ca62d-ebba-415f-b4d8-ae4206096da5" />
 
 ## Revenue Model
 
@@ -191,7 +158,7 @@ Before the applied micro optimizations the app shows a lot of JANK or slow frame
 <img width="804" height="221" alt="Captura de pantalla 2025-11-27 123537" src="https://github.com/user-attachments/assets/a9c94bb1-ff67-4858-b6f9-1cd9903d709a" />
 
 ### Micro-Optimizations Made
-1. Optimization: Avoiding multiple notifyListeners() calls
+#### 1. Optimization: Avoiding multiple notifyListeners() calls
 * Before:
 Each update flow triggered notifyListeners() 2–3 times, causing redundant rebuilds and unnecessary UI recomposition.
 <img width="520" height="456" alt="image" src="https://github.com/user-attachments/assets/532bf629-5a44-4e4b-b402-4039d9f300da" />
@@ -203,7 +170,7 @@ Reduces frame workload, prevents intermediate rebuilds, and improves scroll and 
 
 <img width="681" height="431" alt="image" src="https://github.com/user-attachments/assets/a57cd855-3405-4c31-9d4e-3a28f6f97a4b" />
 
-2. Optimization:Removing unused variable inside compute()
+#### 2. Optimization:Removing unused variable inside compute()
 * Before:
 The compute() function defined a serial variable that was never used.
 This resulted in unnecessary memory allocation and an extra operation per isolate run.
@@ -216,7 +183,7 @@ Slightly decreases heap usage and avoids meaningless assignments, improving isol
 
 <img width="681" height="137" alt="image" src="https://github.com/user-attachments/assets/114c13c5-d532-4f35-869c-7f9bd6317d35" />
 
-3. Optimization: Eliminating duplicated reviews[index] = Review(...) calls
+#### 3. Optimization: Eliminating duplicated reviews[index] = Review(...) calls
 *Before: 
 The logic that reconstructed a Review object was duplicated in different branches.
 This caused repeated object creation and higher cognitive complexity.
@@ -230,7 +197,7 @@ Reduces CPU work, improves maintainability, and minimizes the risk of inconsiste
 
 <img width="678" height="320" alt="image" src="https://github.com/user-attachments/assets/ad007934-502d-4136-be95-8683b9c20be5" />
 
-4. Optimization: Updating infoMessage only when it changes
+#### 4. Optimization: Updating infoMessage only when it changes
 *Before: 
 infoMessage was assigned on every update—even if the value was identical.
 This triggered unnecessary widget rebuilds and state propagation.
@@ -244,7 +211,7 @@ Fewer rebuilds, reduced noise in the state tree, and lower UI thread work.
 
 <img width="503" height="185" alt="image" src="https://github.com/user-attachments/assets/b961dd1d-fa42-449a-a214-223f90513310" />
 
-5. Optimization: Canceling streams only when active
+#### 5. Optimization: Canceling streams only when active
 *Before: The code attempted to cancel streams even when they were not active, causing redundant operations and event noise.
 <img width="677" height="150" alt="image" src="https://github.com/user-attachments/assets/fad8336c-6c1d-4031-85e9-f3b5b1249809" />
 
@@ -282,6 +249,14 @@ This view allows users to see tehir visited restaurants, in order to see either 
 # Sprint's 4 Functionalities and Design details
 
 ## a. Features List
+### Flutter
+#### 1. Edit a Review
+
+This feature allows a user to make changes to a review they have already submitted. Users can update their comments, correct mistakes, or add additional details to ensure their review accurately reflects their experience.
+
+<img width="213" height="495" alt="image" src="https://github.com/user-attachments/assets/eaaf28b6-ff67-4d16-a45e-9714037d0bdc" />
+<img width="230" height="501" alt="image" src="https://github.com/user-attachments/assets/389d364d-aaa2-4a09-bb2a-749ffd30bc5c" />
+
 
 ## b. Business Questions
 
@@ -335,12 +310,37 @@ The results show that users write a relatively consistent number of reviews acro
 
 
 ### Flutter
+#### BQ4:Which restaurants receive highest average satisfaction scores based on reviews
+Type: Type 5 
+### Analysis: 
+This is a Type 5 question because it combines user-generated review telemetry (Type 1) with an analytic evaluation of a feature’s impact on satisfaction patterns (Type 3). It was implemented to understand whether the review system effectively captures meaningful user sentiment and whether the “Top Rated Restaurants” feature accurately reflects community preferences.
+### Results:
+The results show that the highest average satisfaction scores are concentrated in a small subset of restaurants, showing that users consistently reward strong service and food quality. This provides a reliable baseline to measure how future interface improvements, such as enhanced review flows or rating prompts, may influence rating distribution and user engagement.
+
+<img width="252" height="523" alt="BQ" src="https://github.com/user-attachments/assets/4e5ca62d-ebba-415f-b4d8-ae4206096da5" />
 
 ## c. Eventual Connectiviy Strategies 
+
 
 ### Swift
 
 ### Flutter
+#### 1. Edit a Review
+This feautres include Eventual Connectivity and Multithreading. 
+* **Eventual Connectivity**
+The key idea here is allowing the user to update a review even when offline, and then automatically synchronizing that update when connectivity is restored. This is achieved in two main parts:
+First in the updateReview method , where the app first checks whether the device is online. If it’s offline, the update is saved locally using _localDB.savePendingUpdate, and the UI is updated immediately with the new review values via _updateReviewInList, providing an optimistic, real-time experience. A message is also displayed to inform the user that the review will be sent once the device is back online. This ensures that users can continue interacting with the app seamlessly, even without an internet connection, following a classic offline-first design approach.
+
+<img width="238" height="513" alt="image" src="https://github.com/user-attachments/assets/6feab4f3-7b7e-44e4-a623-558ce8d44979" />
+
+<img width="740" height="711" alt="image" src="https://github.com/user-attachments/assets/07ea4c35-7d4b-4b48-8214-26074d183f06" />
+
+Then it automatically syncs on connectivity Restoration. The app subscribes to connectivity changes using a Stream<bool>. When connectivity is restored (isOnline == true), it reads any pending updates from the local database and sends each update to the backend via _repository.updateReview. Successfully synced updates are then removed from local storage. This approach ensures eventual consistency, meaning that all changes made while offline will eventually be reflected on the server once the device is back online.
+
+<img width="793" height="604" alt="image" src="https://github.com/user-attachments/assets/37e191b3-67e9-47a0-91d6-53fa5d87b3f4" />
+<img width="237" height="513" alt="image" src="https://github.com/user-attachments/assets/8d8d5e43-aa2c-49e6-b601-23ffb01f2d05" />
+<img width="205" height="183" alt="image" src="https://github.com/user-attachments/assets/56eb5eb7-7b3e-4278-9a6c-054f52c477c4" />
+
 
 ## d. Local Storage Strategies
 
@@ -353,6 +353,20 @@ The results show that users write a relatively consistent number of reviews acro
 ### Swift
 
 ### Flutter
+#### 1. Edit a Review
+* **Multithreading with Isolates**
+Flutter/Dart is single-threaded, so CPU-heavy or long-running tasks can block the UI. To avoid that, the code uses isolates via compute():
+
+<img width="626" height="62" alt="image" src="https://github.com/user-attachments/assets/64bf81cc-3f21-4069-ba72-5b0e5c2e45c5" />
+<img width="456" height="122" alt="image" src="https://github.com/user-attachments/assets/b1d91da6-00f8-4203-94a8-41fc9b70e2e8" />
+
+The compute() function runs savePendingUpdateIsolatePayload in a separate isolate, off the main thread. This prevents the UI from freezing while updates are being serialized or processed. Similarly, when loading reviews, the code uses the same approach to ensure smooth, responsive performance without blocking the main thread.
+
+<img width="534" height="119" alt="image" src="https://github.com/user-attachments/assets/6d6c2c12-df85-4988-b0b1-c906c9ff32f4" />
+
+Heavy JSON serialization is handled in a background isolate, ensuring that CPU-bound work does not block the main thread. Multithreading is achieved using isolates for processing-intensive tasks, while I/O operations such as local database writes and network requests remain asynchronous (async/await) and non-blocking, keeping the app responsiv
+
+
 
 ## f. Caching Strategies
 
