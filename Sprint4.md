@@ -368,6 +368,14 @@ The eventual connectivity strategy in Edit Restaurant implements a fully resilie
 
 <img src="https://github.com/user-attachments/assets/c229fbd5-36ee-49df-a92b-9f1b045f1b5d" height="426"/>
 
+#### 3. Edit a Review
+
+The Edit Review feature implements an eventual connectivity strategy with offline-first resilience. When a user attempts to edit their review, the app first performs a network connectivity check using NetworkHelper. If no internet connection is detected, the system immediately displays an informational alert preventing the edit view from opening, clearly communicating that reviews cannot be modified without network access. This ensures data integrity and prevents user frustration from unsaved changes. When connectivity is available, the functionality is back.
+
+<img src="https://github.com/user-attachments/assets/0e306d04-2608-4165-b042-2358abbbd65c" height="426"/>
+
+
+
 
 ### Flutter
 #### 1. Edit a Review
@@ -408,6 +416,8 @@ In the images, the restaurant first edits its information while online (normal m
 ### Flutter
 
 ## e. Multi-threading Strategies
+
+#### 1. Edit a Review
 
 ### Swift
 
