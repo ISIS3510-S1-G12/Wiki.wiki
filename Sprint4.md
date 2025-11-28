@@ -168,11 +168,16 @@ In total, the app collects data across seven Firestore collections — Restauran
 
 ### Targeted Annotation Management and Cleanup for Leak-Free Map Rendering
 
-In the initial analysis of SUMAQ’s Home screen, Instruments showed that the most serious performance degradation came from the map-interaction layer. As the user zoomed and explored, the original implementation recreated the entire annotation set on every update, rapidly producing thousands of short-lived objects. These objects were never properly released, leading to the dramatic leak spike of more than twelve thousand instances and a memory curve that continually climbed instead of stabilizing. The excessive churn also forced the GPU and Core Animation to redraw far more layers than necessary, especially during fast zooming gestures.
+In the initial analysis of SUMAQ’s Home screen, Instruments showed that the most serious performance degradation came from the map-interaction layer. As the user zoomed and explored, the original implementation recreated the entire annotation set on every update, rapidly producing thousands of new annotation and tile objects. Because these objects were never released, they accumulated in memory, producing three clear leak spikes: first 4 leaked objects during login, then around 260 when the Home screen loaded, and finally a dramatic peak of 12,757 leaked instances during intensive map exploration. This pattern explains why RAM usage rose continuously instead of stabilizing and why the GPU and Core Animation were under sustained pressure whenever the user zoomed in and out of the map.
 
-To address this, the map view was redesigned to track its previously displayed annotations and update only the elements that actually changed. This eliminated redundant work and prevented annotations from being retained indefinitely. A teardown phase was also added so that annotations, overlays, and delegate references are fully cleared when the view is dismantled, breaking the retain cycles detected earlier. After applying this micro-optimization, the leak pattern changed completely: instead of the large spikes, Instruments now shows a small, stable allocation footprint, and rendering performance is noticeably smoother because the compositor no longer handles unnecessary redraws. The map becomes significantly more predictable, lightweight, and efficient during the first-load scenario.
+To fix this, the map view was redesigned to track the previously displayed annotations and update only those that actually changed, preventing the unnecessary creation of thousands of new objects. This selective diffing directly reduced leak generation because outdated annotations were no longer being retained off-screen. In addition, an explicit teardown step now clears all annotations, overlays, and delegate references when the view is dismantled, breaking the retain cycles that Instruments had repeatedly flagged. After implementing this micro-optimization, the leak profile changed from three spikes to a single small and stable cluster of around 40 leaks with no subsequent spikes during Home load or map exploration, confirming that the updated annotation lifecycle and cleanup logic eliminated the root cause of the memory leaks while also making the map smoother and more efficient in the first-load scenario.
+
+
+Before:
 
 <img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/79b4bc4c-5ab9-4956-960c-d90a186e1d87" />
+
+After:
 
 <img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/6073f6ff-3047-42ef-b7c0-041c80ee3d33" />
 
