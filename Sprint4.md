@@ -423,11 +423,19 @@ In the images, the restaurant first edits its information while online (normal m
 
 #### 1. Edit a Review
 
+To keep the UI responsive, the first step after editing a review is to persist the change in the local cache on a background thread. A Task.detached(priority: .utility) captures self.local and calls local.reviews.upsert(ReviewRecord(from: updatedReview)). This means the SQLite write happens off the main actor, so the user can continue interacting with the app while the local database is updated in the background.
+
 <img src="https://github.com/user-attachments/assets/326730de-6500-4490-acc0-2fa094543d7c" width="800" height="150"/>
+
+Next, another detached utility task is used to synchronize with Firestore once the remote write has completed. Inside this task, the code fetches the updated document with getDocument(), builds a fresh Review model from the snapshot, and then upserts a new ReviewRecord into the local store. This step ensures that any server-side changes (for example, the final image URL after an upload) are reflected in the local cache, and it is wrapped in a do/catch block so that a cache write failure is treated as non-fatal.
 
 <img src="https://github.com/user-attachments/assets/ad22fb07-5031-403d-8e70-619d20e3c5d4" width="800" height="400"/>
 
+Image cleanup is also performed off the main thread. A separate Task.detached(priority: .utility) calls ReviewImageStore.shared.deleteImage(reviewId:) to remove any obsolete image associated with the edited review. Running this deletion in a detached background task prevents file-system I/O from blocking the main actor and keeps scrolling and interactions smooth.
+
 <img src="https://github.com/user-attachments/assets/2212f241-2fcf-4481-b929-ecd52fc0d66e" width="800" height="150"/>
+
+Finally, the screen is refreshed using structured concurrency. The view model awaits reviewsRepo.listMyReviews() to fetch the latest list of reviews, which runs on a background thread. Once the data is ready, await MainActor.run { self.reviews = updatedReviews } is used to hop back to the main actor and update the published reviews property. This pattern guarantees that all heavy work (network, disk, cache) happens off the main thread, while UI-visible state changes remain safely confined to the main actor.
 
 <img src="https://github.com/user-attachments/assets/7f9398ee-d887-47c3-a61c-613ddf5505e7" width="800" height="200"/>
 
