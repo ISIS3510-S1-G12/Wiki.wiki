@@ -263,6 +263,13 @@ When clicking in the user's profile picture, the new implemented view is shown. 
 <img src="https://github.com/user-attachments/assets/6523916e-8c82-4038-9ec5-79e85ff14e5b" width="350">
 <img src="https://github.com/user-attachments/assets/7b85313e-41ba-455f-b3fe-c36552c1ab71" width="350">
 
+### 2. Editing Restaurant 
+When clicking in the restaurant's profile picture, the new implemented view is shown. Here, the user can edit their details, such as: name, address, latitude, etc.
+
+<img src="https://github.com/user-attachments/assets/ed82e0ba-84ff-45f6-8763-5a2d10543656" width="350">
+<img src="https://github.com/user-attachments/assets/7b85313e-41ba-455f-b3fe-c36552c1ab71" width="350">
+
+
 ## Flutter
 ### 1. Visited Restaurants History
 This view allows users to see tehir visited restaurants, in order to see either which restaurnt they like the most or try new restaurants they haven't been to yet. 
