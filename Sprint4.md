@@ -172,9 +172,9 @@ In the initial analysis of SUMAQ’s Home screen, Instruments showed that the mo
 
 To address this, the map view was redesigned to track its previously displayed annotations and update only the elements that actually changed. This eliminated redundant work and prevented annotations from being retained indefinitely. A teardown phase was also added so that annotations, overlays, and delegate references are fully cleared when the view is dismantled, breaking the retain cycles detected earlier. After applying this micro-optimization, the leak pattern changed completely: instead of the large spikes, Instruments now shows a small, stable allocation footprint, and rendering performance is noticeably smoother because the compositor no longer handles unnecessary redraws. The map becomes significantly more predictable, lightweight, and efficient during the first-load scenario.
 
-<img width="850" height="250" alt="image" src="https://github.com/user-attachments/assets/79b4bc4c-5ab9-4956-960c-d90a186e1d87" />
+<img width="900" height="200" alt="image" src="https://github.com/user-attachments/assets/79b4bc4c-5ab9-4956-960c-d90a186e1d87" />
 
-<img width="850" height="250" alt="image" src="https://github.com/user-attachments/assets/6073f6ff-3047-42ef-b7c0-041c80ee3d33" />
+<img width="900" height="200" alt="image" src="https://github.com/user-attachments/assets/6073f6ff-3047-42ef-b7c0-041c80ee3d33" />
 
 
 
