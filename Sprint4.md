@@ -280,14 +280,13 @@ This view allows users to see tehir visited restaurants, in order to see either 
 # Sprint's 4 Functionalities and Design details
 
 ## a. Features List
-### Flutter
+
+### User side
 #### 1. Edit a Review
+#### 2. Edit User at settings screen
 
-This feature allows a user to make changes to a review they have already submitted. Users can update their comments, correct mistakes, or add additional details to ensure their review accurately reflects their experience.
-
-<img width="213" height="495" alt="image" src="https://github.com/user-attachments/assets/eaaf28b6-ff67-4d16-a45e-9714037d0bdc" />
-<img width="230" height="501" alt="image" src="https://github.com/user-attachments/assets/389d364d-aaa2-4a09-bb2a-749ffd30bc5c" />
-
+### Restaurant side
+#### 3. Edit Restaurant at settings screen
 
 ## b. Business Questions
 
