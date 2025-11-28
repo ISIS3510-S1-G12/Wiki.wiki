@@ -1,6 +1,94 @@
 #  Value Proposition
 
 ## Implemented Features 
+
+---
+
+
+###  User Side
+
+### Authentication & Session
+- **Login / Register:**  
+  Users can register or log in using Firebase Authentication.  
+  The session persists across views (Singleton pattern).  
+- **User Settings:**  
+  Users can edit their profile information.
+
+### Section 1 – Home (Map & Restaurants)
+- **Map View (Sensor – GPS):**  
+  Integrates OpenStreetMap tiles as external service.  
+- **Restaurant Detail View:**  
+  When selecting a restaurant pin, user can see restaurant photo, description, and actions:
+  - **Add Favorite:** Adds restaurant ID to user’s favorites collection.
+  - **Remove Favorite:** Removes the restaurant from favorites.
+  - **Visited Button:** Marks restaurant as visited.
+  - **People (Smart Feature – Bluetooth - Context Aware):**  
+    Detects nearby devices to estimate occupancy and display “people in restaurant”.
+  - **Do a Review (Camera Sensor):**  
+    Opens a form where user can write a review and optionally take or upload a photo.  
+    Uses Firebase Storage.
+- **Restaurant Settings:**  
+  Restaurant owners (or admin users) can edit restaurant data (description, photos, menu, hours).
+- **Meal Time Notification (Type 2):**  
+  Shows alert at top of home screen (Breakfast / Lunch / Dinner) according to user’s local hour.
+
+### Section 2 – Favorites
+- **Favorites List:**  
+  Displays all favorite restaurants of the logged-in user.  
+  Updates in real time when a restaurant is added or removed.
+- **Favorites Notifications (Analytics & Smart Feature):**  
+  Shows statistics such as:
+  - Total favorites.
+  - Favorites with active offers.
+  - Percentage of favorites with offers.
+  - List of restaurants with offers today.
+
+### Section 3 – Offers
+- **Offers Feed:**  
+  Aggregates all current offers from restaurants registered in the app.  
+  Each offer shows name, discount, and expiration date.
+- **Type 2 Question Integration**  
+
+### Section 4 – Reviews
+- **User Reviews List:**  
+  Displays all reviews written by the current user.  
+  Auto-refreshes when a new review is created (Observer pattern).  
+- **Image Uploads (Sensor / External Service):**  
+  Each review may include an image uploaded to Firebase Storage.
+- **Edit Review:**  
+  Users can modify text, rating, and attached images from an existing review.
+
+---
+
+###  Restaurant Side
+
+### Authentication & Session
+- **Login / Register for Restaurants:**  
+  Restaurants authenticate via Firebase Auth; session persists.
+- **Restaurant Settings:**  
+  Restaurants can edit their profile information.
+
+### Section 1 – Menu
+- **Add New Dish:**  
+  Form to create and upload a new dish.  
+  Once created, the dish appears in the restaurant’s own menu list.
+- **View Menu:**  
+  Displays all dishes belonging to the logged-in restaurant.
+
+### Section 2 – Offers
+- **Create Offer:**  
+  Button to create a new offer.  
+- **View Offers:**  
+  Displays all offers created by the restaurant.  
+  Updates dynamically after each addition.
+
+### Section 3 – Reviews
+- **Restaurant Reviews View:**  
+  Shows all reviews made by users for this restaurant.
+
+The value proposition of SUMAQ is grounded in offering a seamless, context-aware dining discovery experience that benefits both users and restaurants through real-time information, personalization, and direct interaction. For users, the app integrates essential features such as GPS-based map navigation, occupancy estimation via Bluetooth, personalized review creation and editing, a dynamic favorites system, and time based recommendations, creating a smart, adaptive guide for choosing where to eat. The inclusion of User Settings further enhances autonomy and personalization. At the same time, restaurants gain value through tools that allow them to manage their digital presence directly, including editable profiles, menu creation, offer management, and access to user-generated reviews. These implemented features collectively strengthen SUMAQ’s value proposition by streamlining decision-making for diners, empowering restaurants near to Universidad de los Andes to stay competitive and visible, and fostering a transparent, data-driven ecosystem that benefits both sides of the platform.
+
+
 ### Swift
 
 ### Flutter
