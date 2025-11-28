@@ -1,4 +1,4 @@
-##  Value Proposition
+#  Value Proposition
 
 ## Implemented Features 
 ### Swift
