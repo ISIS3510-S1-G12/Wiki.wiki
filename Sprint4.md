@@ -258,6 +258,10 @@ After aplying these micro-optimizations: UI rebuilds count was reduced significa
 # Implemented Views
 ## Swift
 ### 1. Editing user
+When clicking in the user's profile picture, the new implemented view is shown. Here, the user can edit their details, such as: name, username, photo, etc.
+
+<img src="https://github.com/user-attachments/assets/6523916e-8c82-4038-9ec5-79e85ff14e5b" width="350">
+<img src="https://github.com/user-attachments/assets/7b85313e-41ba-455f-b3fe-c36552c1ab71" width="350">
 
 ## Flutter
 ### 1. Visited Restaurants History
@@ -344,6 +348,14 @@ The results show that the highest average satisfaction scores are concentrated i
 
 ### Swift
 #### 1. Edit a user
+The Edit User feature implements a classic Network Falling Back to Cache strategy. The flow begins by always attempting to load the latest profile data from Firebase (the network). This is the system’s primary source of truth. However, if the device is offline or the request fails, the app does not block the UI or break the experience. Instead, it immediately retrieves the older cached version stored locally in UserDefaults through the LocalProfileCache. This ensures the Profile screen always has something to display, even if the network is unavailable. The “Content Manager” role is fulfilled by the Profile ViewModel logic that decides whether to use Firebase data or cached data depending on connectivity.
+
+When the user taps Save changes, the same strategy applies in reverse: the app first writes all updates to the local cache, guaranteeing durability even during network failures. After caching the data, the app checks for network connectivity. If internet is available, it sends the changes to Firebase Auth and Firestore (the normal path to the cloud). If internet is not available, the system follows the pattern: the network request fails, so the app falls back into cache mode, preserving the edits locally and informing the user that changes have been stored on the device and will need to be synced manually when the connection returns.
+
+This approach creates a full eventual connectivity cycle, where the app never loses user edits and never becomes unusable offline. As long as the device retains the cached data, the user continues seeing their latest changes (even across sessions) and synchronization happens only when the network path becomes available again. 
+
+<img src="https://github.com/user-attachments/assets/228b1703-79ed-4bc9-b70d-cc0cade81047" height="426"/>
+
 
 ### Flutter
 #### 1. Edit a Review
