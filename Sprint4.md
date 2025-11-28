@@ -217,13 +217,20 @@ Wingstop, on the other hand, pairs strong repeated review activity (5 extra revi
 
 Overall, repeated reviews help SUMAQ identify restaurants with unstable customer experiences (e.g., Tonino’s Pasta, Villa Paulina) versus those that foster positive loyalty (e.g., Wingstop). These insights can guide targeted feature improvements, owner dashboards, and smarter review-prompting strategies.
 
-#### BQ2: TBD
-Type: 
-This question..
+#### BQ2: Which restaurants have the highest proportion of 5 star reviews relative to total reviews?
+Type: Type: 4 - Benefits from Data
+
+To compute the percentage of 5 star reviews for each restaurant, I used the Firestore export tables in BigQuery (Reviews_raw_changelog and Restaurants_raw_latest). Because the changelog table stores every document update, the query first reconstructs the most recent state of each review using a window function with ROW_NUMBER(). Once the latest reviews were isolated, I grouped them by restaurant, counted the total number of reviews, the number of reviews with a 5 star rating, and then calculated the proportion using SAFE_DIVIDE. Finally, this result was joined with the latest Restaurants table to retrieve the restaurant names and build the ranking shown in the visualization. This ensures that each restaurant’s score reflects the current and complete data stored in Firestore.
 
 ### Results:
 
+<img width="726" height="467" alt="image" src="https://github.com/user-attachments/assets/ed3776fa-dac1-45f1-a359-c2845f1390f9" />
+<img width="712" height="249" alt="image" src="https://github.com/user-attachments/assets/a906cee5-c130-48d7-a273-0c088d5f5bde" />
+
+
 ### Analysis:
+
+The results show a clear ranking of restaurants based on the share of 5 star reviews relative to their total review volume. Dunkin’ Donuts and La Puerta Urban Kitchen have the highest proportions, indicating that a very large share of the feedback they receive is extremely positive. Wingstop and Crepes & Waffles also maintain strong satisfaction profiles with more than half of their reviews rated 5 stars. Restaurants like Villa Paulina and Tonino’s Pasta show lower proportions, suggesting more mixed or inconsistent customer experiences. Importantly, this metric is not meant to compare restaurants against each other, but rather to give each restaurant insight into how often their customers reach the maximum rating based on the reviews they already have. This helps identify whether a restaurant is consistently delivering excellent experiences or whether there is room for service improvements.
 
 #### BQ3: How many reviews does the average user write per month?
 Type: Type 3 – Features Analysis
