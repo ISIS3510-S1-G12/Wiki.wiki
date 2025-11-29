@@ -206,10 +206,11 @@ The micro-optimization flattens this hierarchy and turns the critical surfaces i
 
 Before:
 
-<img width="681" height="431" alt="image" src="https://github.com/user-attachments/assets/8175dc9e-0f68-4439-a55b-b25b8bc88113" />
+<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/8175dc9e-0f68-4439-a55b-b25b8bc88113" />
 
 After:
-<img width="681" height="431" alt="image" src="https://github.com/user-attachments/assets/c4d41464-63c8-4225-ac71-53288c99b143" />
+
+<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/c4d41464-63c8-4225-ac71-53288c99b143" />
 
 ## Flutter
 ### App Before Micro Optimizations
