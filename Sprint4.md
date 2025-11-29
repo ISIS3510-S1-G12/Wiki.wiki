@@ -437,6 +437,23 @@ This is a Type 5 question because it combines user-generated review telemetry (T
 The results show that the highest average satisfaction scores are concentrated in a small subset of restaurants, showing that users consistently reward strong service and food quality. This provides a reliable baseline to measure how future interface improvements, such as enhanced review flows or rating prompts, may influence rating distribution and user engagement.
 
 <img width="252" height="523" alt="BQ" src="https://github.com/user-attachments/assets/4e5ca62d-ebba-415f-b4d8-ae4206096da5" />
+#### BQ5: Which restaurant categories (e.g., fast food, desserts, seafood) generate the most Favorites additions?
+Type: Type 3
+
+To determine which restaurant categories generate the most Favorites additions, I collected the interaction data from Firebase Analytics and queried it using BigQuery. The event used for this analysis was `favorite_click`, which includes parameters such as the restaurant category (`typeOfFood`) and the action performed (`added` or `removed`). Only events where the category field was not null were included to ensure valid classification.
+
+After filtering the events and grouping them by category, I created a visualization of the total number of “added to Favorites” actions per food category. At this stage of usage, the only category with valid Favorites interactions is **Italian**, as shown in the visualization.
+
+**Results:**
+<img width="70%"  alt="Captura de pantalla 2025-11-29 a la(s) 2 40 02 a m" src="https://github.com/user-attachments/assets/428f7772-5217-4736-8540-6542ddbbae77" />
+
+<img width="70%"  alt="Captura de pantalla 2025-11-29 a la(s) 2 41 20 a m" src="https://github.com/user-attachments/assets/ded41204-ae00-42f9-94b5-62511c4750e8" />
+
+
+**Analysis:**
+The initial analytics dataset indicates that the **Italian** restaurant category is currently generating all the tracked Favorites interactions — both additions and removals. While this does not yet allow a comparative ranking across multiple food categories, it reveals that Italian restaurants are leading current user engagement within the app. As the app continues to onboard more restaurants and student users interact with a wider variety of categories, this analysis will provide stronger insights into which food types drive the highest interest and affinity.
+
+Going forward, this metric can help identify high-demand food categories and support decisions about:
 
 ## c. Eventual Connectiviy Strategies 
 
