@@ -333,6 +333,11 @@ When clicking in the restaurant's profile picture, the new implemented view is s
 <img src="https://github.com/user-attachments/assets/ed82e0ba-84ff-45f6-8763-5a2d10543656" width="350">
 <img src="https://github.com/user-attachments/assets/7b85313e-41ba-455f-b3fe-c36552c1ab71" width="350">
 
+### 3. Editing Review
+
+<img src="https://github.com/user-attachments/assets/bfc6e0e0-902a-4bd9-9415-c4079186a77d" width="350">
+
+
 
 ## Flutter
 ### 1. Visited Restaurants History
