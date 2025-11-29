@@ -118,7 +118,7 @@ This is a Type 5 question because it combines user-generated review telemetry (T
 - **Which restaurant categories (e.g., fast food, desserts, seafood) generate the most Favorites additions?**
 This is a Type 4 question because it focuses on using app data to understand user preferences and behavior, which can help the business optimize offerings or marketing strategies. Specifically, it aims to identify which restaurant categories (e.g., fast food, desserts, seafood) are most frequently added to Favorites. The answer provides insights into user demand patterns, allowing the business to make data-driven decisions to increase engagement, promotions, or partnerships with popular restaurant categories.
 
-Is interaction with the Bluetooth feature associated with higher conversion to the Visited button within the same session, or with higher screen abandonment?
+- **Is interaction with the Bluetooth feature associated with higher conversion to the Visited button within the same session, or with higher screen abandonment?**
 Type: 3
 This analysis examines whether interacting with the Bluetooth feature increases the likelihood of users clicking the Visited button during the same session, or if it instead introduces friction that causes users to leave the screen before completing the action.
 Understanding this relationship helps evaluate both the effectiveness and usability of the Bluetooth feature. It also allows us to identify whether UX or feedback adjustments are needed to improve the user flow.
