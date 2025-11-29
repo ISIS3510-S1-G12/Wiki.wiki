@@ -202,7 +202,7 @@ After:
 
 In the scenario where the user creates a new review (typing a comment, optionally adding a photo, and submitting), the overdraw visualization originally showed the entire “New Review” screen and its “Pick image” sheet as almost solid red. This meant the form was built as a translucent modal on top of a colored background, with additional semi-transparent cards, rounded containers, and shadows for every field, image placeholder, and button. Each time the user opened the form, scrolled it, or displayed a captured/selected image, the GPU had to blend several large overlapping layers, which matched the FPS warnings we observed around review creation and photo selection.
 
-The micro-optimization flattens this hierarchy and turns the critical surfaces into fully opaque layers. The review form now uses a solid system background for the entire screen, text fields and image containers sit on top of opaque rounded rectangles with simple borders instead of soft shadows, and the image picker sheet is presented with a solid background rather than a translucent overlay. After these changes, the blended-layers view still shows red on interactive elements, but the tone is noticeably softer and more localized instead of covering the whole viewport. It’s not a dramatic visual transformation, but it confirms that fewer pixels are composited multiple times, meaning the GPU does less blending work during review creation and image selection—reducing small frame-time spikes and contributing to smoother interaction in this flow.
+The micro-optimization flattens this hierarchy and turns the critical surfaces into fully opaque layers. The review form now uses a solid system background for the entire screen, text fields and image containers sit on top of opaque rounded rectangles with simple borders instead of soft shadows, and the image picker sheet is presented with a solid background rather than a translucent overlay. After these changes, the blended-layers view still shows red on interactive elements, but the tone is noticeably softer and more localized instead of covering the whole viewport. It’s not a dramatic visual transformation, but it confirms that fewer pixels are composited multiple times, meaning the GPU does less blending work during review creation and image selection, reducing small frame-time spikes and contributing to smoother interaction in this flow.
 
 Before:
 
@@ -211,6 +211,24 @@ Before:
 After:
 
 <img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/c4d41464-63c8-4225-ac71-53288c99b143" />
+
+
+
+### 4. Caching Home Map State to Reduce GPU Spikes During Fast Tab Switching
+
+In the scenario where the user rapidly jumps between SUMAQ’s main sections (Home, Favorites, Offers, and Review) the performance traces showed that every return to the Home tab generated the tallest GPU spikes and the most frequent FPS warnings. Even when restaurant data had not changed, SwiftUI was recomposing the entire Home view, causing the map to rebuild its region, remove and re-add annotations, and recreate all restaurant cards. This meant that simply tapping back into Home from another tab was as expensive as loading it for the first time, driving GPU utilization up and briefly pushing frame rates down during each tab switch.
+
+The micro-optimization introduces a lightweight cache for the Home map state and makes the map view smarter about when it actually needs to update. The Home view now stores the last center, span, and annotation set, and recomputes the map only when the list of restaurants truly changes (detected via a simple hash of restaurant IDs). On the UIKit side, the map wrapper compares current annotations and region against the incoming ones and skips work when they are effectively identical, avoiding unnecessary removal/re-addition of pins and region resets. Together with stable IDs for restaurant cards to prevent their full recreation, this significantly reduces the amount of GPU work triggered on each tab switch. In Instruments, returning to Home from other sections now produces smaller GPU spikes and a smoother Core Animation FPS line, confirming that the app no longer pays the cost of a full map and list re-render every time the user navigates back to the Home tab.
+
+Before
+
+<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/01f48c7c-e8ca-4055-a717-b5d713324fa6" />
+
+After
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/bf5f5d88-e8da-4229-9fb4-230c000acef4" />
+
+
 
 ## Flutter
 ### App Before Micro Optimizations
