@@ -222,11 +222,11 @@ The micro-optimization introduces a lightweight cache for the Home map state and
 
 Before
 
-<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/01f48c7c-e8ca-4055-a717-b5d713324fa6" />
+<img width="800" height="150" alt="image" src="https://github.com/user-attachments/assets/01f48c7c-e8ca-4055-a717-b5d713324fa6" />
 
 After
 
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/bf5f5d88-e8da-4229-9fb4-230c000acef4" />
+<img width="800" height="150" alt="image" src="https://github.com/user-attachments/assets/bf5f5d88-e8da-4229-9fb4-230c000acef4" />
 
 
 
