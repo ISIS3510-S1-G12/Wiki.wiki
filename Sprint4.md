@@ -182,6 +182,22 @@ After:
 <img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/6073f6ff-3047-42ef-b7c0-041c80ee3d33" />
 
 
+### 2. Explicit Cleanup of Camera and Image Picker Controllers to Eliminate Photo-Flow Memory Leaks
+
+In this scenario, Instruments revealed that creating a review with photo capture and upload was one of the most leak-prone flows in SUMAQ. Each time the user opened the “New Review” form, invoked the camera or gallery, and confirmed an image, the Leaks instrument reported large bursts of new leaked objects: starting with smaller increases of 40 and 1 leaks early on, then jumping to 5,866 and 2,448, and finally peaking at 15,815 and 24,961 when the photo was confirmed, uploaded to Firebase Storage, and the user returned to the review list. This pattern strongly suggested that the view controllers that wrap the camera and image picker, along with their associated image-processing tasks and closures, were not being deallocated after dismissal. High-resolution image buffers, temporary preview views, and upload handlers were effectively “sticking around” in memory, so each new review with a photo kept adding more retained objects on top of the previous ones.
+
+The micro-optimization focused on explicitly closing this lifecycle. The review form now tracks any ongoing image-processing tasks and cancels them when the view disappears, and it also clears its reference to the selected image data if the user leaves without submitting. On the UIKit side, the camera/image picker wrapper ensures that delegate references are broken when the controller is torn down, so there are no strong reference cycles between the picker, its coordinator, and the parent view. Together, these changes ensure that camera sessions, gallery controllers, image buffers, and upload-related closures are released promptly once the modal is dismissed or the flow completes. After applying this cleanup strategy, the leak profile changed dramatically: instead of the six spikes of 40, 1, 5,866, 2,448, 15,815, and 24,961 leaked objects, Instruments now shows only two small, isolated blips of around 3 and 51 leaks and no spikes at the moments where the largest bursts previously occurred. This confirms that the new lifecycle management effectively removed the root cause of the leaks, stabilizing memory usage in the review-creation flow and preventing long-term RAM growth when users repeatedly add reviews with photos.
+
+Before:
+
+<img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/9f7446d8-adc8-4ac8-8236-bb68ddbb919f" />
+
+
+After:
+
+<img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/a9fc5bf8-f2fb-4c31-9783-81de12831273" />
+
+
 
 ## Flutter
 ### App Before Micro Optimizations
