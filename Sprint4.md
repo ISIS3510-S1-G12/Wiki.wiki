@@ -523,7 +523,9 @@ Then it automatically syncs on connectivity Restoration. The app subscribes to c
 <img width="793" height="604" alt="image" src="https://github.com/user-attachments/assets/37e191b3-67e9-47a0-91d6-53fa5d87b3f4" />
 <img width="237" height="513" alt="image" src="https://github.com/user-attachments/assets/8d8d5e43-aa2c-49e6-b601-23ffb01f2d05" />
 <img width="205" height="183" alt="image" src="https://github.com/user-attachments/assets/56eb5eb7-7b3e-4278-9a6c-054f52c477c4" />
+
 #### 1. Edit a User
+
 The connectivity strategy implemented in the User Edit Form ensures a fully resilient editing experience that works both online and offline using LRUCache as the primary layer of persistent storage. When the Edit Profile screen is opened, user data is first loaded from LRUCache, ensuring the UI is immediately populated even without internet. If the device is online, the app fetches the latest user data from Firestore and updates the cache.
 
 When the user taps "Save Changes," the app always writes the updated fields to LRUCache first, guaranteeing durability and preventing data loss. After caching the changes, the system checks connectivity: if online, it synchronizes the edits to Firestore and refreshes the current session through the UserViewModel; if offline, it shows a snackbar indicating that the changes were saved locally.
@@ -535,7 +537,9 @@ With this offline-first UI, durable local writes, safe fallback, and auto-sync o
 <img width="40%"  alt="IMG_7666" src="https://github.com/user-attachments/assets/53cbc146-bff7-495f-86d4-7f2b9fc60550" />
 <img width="40%"  alt="IMG_7668" src="https://github.com/user-attachments/assets/dba4c22b-b511-4cac-9570-68c36f852a1c" />
 <img width="40%"  alt="IMG_7667" src="https://github.com/user-attachments/assets/c1d71078-115b-4c98-8ddb-f5e480951b82" />
-### 2. Edit a Restaurant  
+
+### 2. Edit a Restaurant 
+ 
 The update implemented in **RestaurantHomePage** introduces a seamless and resilient workflow for restaurant owners to edit their restaurant information through an offline-first and highly responsive UI.
 
 When the Restaurant Home screen loads, the app retrieves the restaurant’s data directly from Firestore using a real-time stream. To mirror the smooth user-experience available in the User Edit flow, a new entry point to the edit form was added: the static avatar in the AppBar was replaced with an interactive **GestureDetector** that opens the `RestaurantEditForm`. This ensures that restaurant owners can access and modify their data in a consistent and intuitive way.
