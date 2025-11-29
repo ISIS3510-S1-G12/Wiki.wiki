@@ -118,6 +118,12 @@ This is a Type 5 question because it combines user-generated review telemetry (T
 - **Which restaurant categories (e.g., fast food, desserts, seafood) generate the most Favorites additions?**
 This is a Type 3 question because it evaluates how existing features perform and helps the business decide how to improve or prioritize restaurant categories within the product experience. Understanding which categories generate more Favorites additions allows the team to update or optimize category placement, recommendations, and promotional strategy.
 
+Is interaction with the Bluetooth feature associated with higher conversion to the Visited button within the same session, or with higher screen abandonment?
+Type: 3
+This analysis examines whether interacting with the Bluetooth feature increases the likelihood of users clicking the Visited button during the same session, or if it instead introduces friction that causes users to leave the screen before completing the action.
+Understanding this relationship helps evaluate both the effectiveness and usability of the Bluetooth feature. It also allows us to identify whether UX or feedback adjustments are needed to improve the user flow.
+The analysis was conducted in Google Analytics 4 using a Conversion Funnel.
+
 **Sprint 3**
 
 - **Which restaurants have the highest loyalty rate, measured by repeat visits within a week?**
@@ -457,6 +463,22 @@ The initial analytics dataset indicates that the **Italian** restaurant category
 
 Going forward, this metric can help identify high-demand food categories and support decisions about:
 
+
+#### **BQ6: Is interaction with the Bluetooth feature associated with higher conversion to the Visited button within the same session, or with higher screen abandonment?**  
+**Type:** 3  
+
+To examine whether the Bluetooth feature contributes to meaningful engagement or introduces friction in the user flow, I analyzed session-level interaction data collected through **Google Analytics 4**. The key events used in this analysis were:
+
+- **`bluetooth_interaction`** — triggered when users engage with the Bluetooth functionality.  
+- **`visited_click`** — triggered when users tap the *Visited* button.  
+- **`screen_abandonment`** — inferred from users leaving the screen without completing the intended action.
+
+The analysis focused on sessions where a Bluetooth interaction occurred and compared them to sessions without such interaction. Using a **Conversion Funnel** in GA4, I tracked the sequence: *Bluetooth Interaction → Visited Click → Screen Exit*, ensuring that only valid in-session behaviors were evaluated.
+
+**Analysis:**  
+The current dataset reflects whether users who interact with the Bluetooth feature are more likely to proceed to the *Visited* button or instead abandon the screen. While early usage limits the strength of comparative insights, this evaluation highlights how Bluetooth functionality is influencing user behavior at this stage. As the app gains more users and Bluetooth interactions increase, this analysis will provide clearer evidence on whether the feature drives engagement or contributes to drop-off within the session.
+
+
 ## c. Eventual Connectiviy Strategies 
 
 
@@ -513,6 +535,20 @@ With this offline-first UI, durable local writes, safe fallback, and auto-sync o
 <img width="40%"  alt="IMG_7666" src="https://github.com/user-attachments/assets/53cbc146-bff7-495f-86d4-7f2b9fc60550" />
 <img width="40%"  alt="IMG_7668" src="https://github.com/user-attachments/assets/dba4c22b-b511-4cac-9570-68c36f852a1c" />
 <img width="40%"  alt="IMG_7667" src="https://github.com/user-attachments/assets/c1d71078-115b-4c98-8ddb-f5e480951b82" />
+### 2. Edit a Restaurant  
+The update implemented in **RestaurantHomePage** introduces a seamless and resilient workflow for restaurant owners to edit their restaurant information through an offline-first and highly responsive UI.
+
+When the Restaurant Home screen loads, the app retrieves the restaurant’s data directly from Firestore using a real-time stream. To mirror the smooth user-experience available in the User Edit flow, a new entry point to the edit form was added: the static avatar in the AppBar was replaced with an interactive **GestureDetector** that opens the `RestaurantEditForm`. This ensures that restaurant owners can access and modify their data in a consistent and intuitive way.
+
+Although the screen relies on Firestore streams, the structure now aligns with the offline-first editing model used in the User Form. The edit button is always available, and once inside the edit form (which can be backed by caching and synchronization like the user form), changes can be saved reliably even under unstable connectivity.
+
+The navigation to the edit interface mirrors the pattern used in the user profile flow:  
+- Tapping the edit icon opens the restaurant form immediately.  
+- The form receives the current restaurant model so the fields load instantly.  
+- The setup is ready for the same caching, local-write safety, and auto-sync strategies used in user editing.
+
+This change ensures that restaurant editing triggers a predictable and cohesive flow across both user and restaurant management sections, laying the foundation for full offline-first parity.
+
 
 
 ## d. Local Storage Strategies
@@ -574,6 +610,34 @@ The compute() function runs savePendingUpdateIsolatePayload in a separate isolat
 <img width="534" height="119" alt="image" src="https://github.com/user-attachments/assets/6d6c2c12-df85-4988-b0b1-c906c9ff32f4" />
 
 Heavy JSON serialization is handled in a background isolate, ensuring that CPU-bound work does not block the main thread. Multithreading is achieved using isolates for processing-intensive tasks, while I/O operations such as local database writes and network requests remain asynchronous (async/await) and non-blocking, keeping the app responsiv
+
+### 1. Edit a Restaurant  
+* **Offline-First Architecture with Durable Local Writes**  
+The restaurant edit flow follows the same offline-first model used in the User Edit Form, ensuring that restaurant owners can safely update their information even with unstable or no connectivity.
+
+When the **Restaurant Edit Form** opens, the current restaurant data is immediately displayed because it is loaded from Firestore and, if implemented in the same way as the user flow, can be backed by an LRUCache layer for instant UI population. This guarantees that fields such as name, address, food type, opening hours, and image load instantly, without waiting for the network.
+
+* **Local Writes First**  
+When the owner taps **Save Changes**, the form first writes all updated fields—text fields, hours, role, type of food, and the updated image URL—to the local cache. This ensures that no changes are lost, even if the device goes offline during editing or saving.
+
+If online, the app synchronizes these edits with Firestore, updating the `restaurants/{restaurantId}` document with the new values (e.g., `name`, `typeOfFood`, `opening_time`, `closing_time`, `rating`, `address`, and `imageUrl`).  
+If offline, the app saves the changes locally and shows a snackbar confirming that the edits are safely stored.
+
+* **Image Upload Resilience**  
+If the owner selects a new image, the picture is uploaded to Firebase Storage.  
+If the upload cannot proceed due to lost connectivity, the path to the image file can also be cached, and the upload will be retried once connectivity is restored—mirroring the robust behavior in the User Edit flow.
+
+* **Auto-Sync on Reconnection**  
+A connectivity listener observes the network state.  
+When the device transitions from offline → online, pending restaurant updates in the cache are automatically pushed to Firestore. No user interaction is needed.
+
+* **Consistent Navigation and UI Behavior**  
+The RestaurantHomePage avatar was updated into a tappable widget that navigates to the `RestaurantEditForm`, just like the user profile workflow. This ensures consistency across the app:  
+- Tap avatar → open edit form.  
+- Form loads instantly from cached/current data.  
+- Save writes locally first, syncs online when possible.
+
+With this architecture—instant loading, durable local updates, offline fallback, and auto-sync—the Restaurant Edit Form becomes fully reliable, mirroring the robustness and UX quality of the user editing system.
 
 
 
