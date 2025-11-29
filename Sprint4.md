@@ -116,7 +116,7 @@ This is a Type 5 question because it mixes telemetry (Type 1) with feature-perfo
 - **Which restaurants receive highest average satisfaction scores based on reviews**  
 This is a Type 5 question because it combines user-generated review telemetry (Type 1) with an analytic evaluation of a feature’s impact on satisfaction patterns (Type 3). It was implemented to understand whether the review system effectively captures meaningful user sentiment and whether the “Top Rated Restaurants” feature accurately reflects community preferences.The answer is that the highest average satisfaction scores are concentrated in a small subset of restaurants, showing that users consistently reward strong service and food quality. This provides a reliable baseline to measure how future interface improvements, such as enhanced review flows or rating prompts, may influence rating distribution and user engagement.
 - **Which restaurant categories (e.g., fast food, desserts, seafood) generate the most Favorites additions?**
-This is a Type 3 question because it evaluates how existing features perform and helps the business decide how to improve or prioritize restaurant categories within the product experience. Understanding which categories generate more Favorites additions allows the team to update or optimize category placement, recommendations, and promotional strategy.
+This is a Type 4 question because it focuses on using app data to understand user preferences and behavior, which can help the business optimize offerings or marketing strategies. Specifically, it aims to identify which restaurant categories (e.g., fast food, desserts, seafood) are most frequently added to Favorites. The answer provides insights into user demand patterns, allowing the business to make data-driven decisions to increase engagement, promotions, or partnerships with popular restaurant categories.
 
 Is interaction with the Bluetooth feature associated with higher conversion to the Visited button within the same session, or with higher screen abandonment?
 Type: 3
@@ -132,7 +132,7 @@ This question is a type 4 because it aims to measure customer loyalty by identif
 This question is type 3 because it analyzes user engagement and retention with the “favorite restaurant” feature in the app.
 By tracking both "add" and "remove" actions from the favorite_restaurant event in Firebase Analytics (exported to BigQuery), we can calculate what percentage of users remove a restaurant from their favorites within 7 days of adding it.
 - **Is interaction with the Bluetooth associated with higher conversion to Visited button within the same session, or with higher screen abandonment?**
-This question is atype 3 because this analysis explores whether interacting with the Bluetooth feature leads to a higher probability of pressing the Visited button within the same session, or if it instead causes users to abandon the screen.
+This question is a type 3 because this analysis explores whether interacting with the Bluetooth feature leads to a higher probability of pressing the Visited button within the same session, or if it instead causes users to abandon the screen.
 
 **Sprint 2**
 
@@ -445,9 +445,9 @@ The results show that the highest average satisfaction scores are concentrated i
 <img width="252" height="523" alt="BQ" src="https://github.com/user-attachments/assets/4e5ca62d-ebba-415f-b4d8-ae4206096da5" />
 
 #### BQ5: Which restaurant categories (e.g., fast food, desserts, seafood) generate the most Favorites additions?
-Type: Type 3
+Type: Type 4
 
-To determine which restaurant categories generate the most Favorites additions, I collected the interaction data from Firebase Analytics and queried it using BigQuery. The event used for this analysis was `favorite_click`, which includes parameters such as the restaurant category (`typeOfFood`) and the action performed (`added` or `removed`). Only events where the category field was not null were included to ensure valid classification.
+To determine which restaurant categories generate the most Favorites additions, we collected the interaction data from Firebase Analytics and queried it using BigQuery. The event used for this analysis was `favorite_click`, which includes parameters such as the restaurant category (`typeOfFood`) and the action performed (`added` or `removed`). Only events where the category field was not null were included to ensure valid classification.
 
 After filtering the events and grouping them by category, I created a visualization of the total number of “added to Favorites” actions per food category. At this stage of usage, the only category with valid Favorites interactions is **Italian**, as shown in the visualization.
 
