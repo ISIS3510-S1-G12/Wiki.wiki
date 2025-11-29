@@ -510,9 +510,9 @@ A connectivity listener continuously observes the network state, and when the de
 
 With this offline-first UI, durable local writes, safe fallback, and auto-sync on reconnection, the User Edit Form guarantees that profile editing remains reliable under any connectivity condition, with no risk of losing data and a seamless user experience.
 
-<img width="70%"  alt="IMG_7666" src="https://github.com/user-attachments/assets/53cbc146-bff7-495f-86d4-7f2b9fc60550" />
-<img width="70%"  alt="IMG_7668" src="https://github.com/user-attachments/assets/dba4c22b-b511-4cac-9570-68c36f852a1c" />
-<img width="79%"  alt="IMG_7667" src="https://github.com/user-attachments/assets/c1d71078-115b-4c98-8ddb-f5e480951b82" />
+<img width="40%"  alt="IMG_7666" src="https://github.com/user-attachments/assets/53cbc146-bff7-495f-86d4-7f2b9fc60550" />
+<img width="40%"  alt="IMG_7668" src="https://github.com/user-attachments/assets/dba4c22b-b511-4cac-9570-68c36f852a1c" />
+<img width="40%"  alt="IMG_7667" src="https://github.com/user-attachments/assets/c1d71078-115b-4c98-8ddb-f5e480951b82" />
 
 
 ## d. Local Storage Strategies
@@ -625,9 +625,17 @@ Now with connection restored, the user presses “Save changes” again. The app
 
 Finally, the user returns to the Review History tab. The top navigation bar shows the updated profile name and picture, proving the synchronization process worked successfully.
 
-
-
 ### Flutter
+The User Edit Form uses an offline-first caching strategy with LRUCache to handle network interruptions. When the user makes changes and the device is offline, the updated user data is saved in LRUCache. This ensures that no data is lost even if the connection is lost during editing.
+
+Once the device reconnects to the internet, the app automatically detects the restored connectivity and synchronizes any pending updates from LRUCache to Firestore. The UI is immediately updated from the cache while the sync happens in the background, providing a seamless experience without requiring additional user actions. This strategy guarantees that changes are durable, safely cached offline, and reliably synced once connectivity is restored.
+
+
+<img width="40%" alt="IMG_7669" src="https://github.com/user-attachments/assets/e0128ac0-4340-4c5c-b867-88e923dffdff" />
+<img width="40%" alt="IMG_7668 2" src="https://github.com/user-attachments/assets/526fb3bf-a05d-4163-8357-8d69c22a5b51" />
+<img width="40%" alt="IMG_7667 2" src="https://github.com/user-attachments/assets/01020457-2ff2-44b3-8266-a8c73df59e71" />
+<img width="40%" alt="IMG_7666 2" src="https://github.com/user-attachments/assets/4177b565-0ab2-418b-b023-da2691aa3156" />
+
 
 # Video
 https://youtu.be/JE_1hmvuLtA?si=UbNPnCeXAHWZ9sDt
