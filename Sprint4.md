@@ -205,11 +205,11 @@ In the scenario where the user creates a new review (typing a comment, optionall
 The micro-optimization flattens this hierarchy and turns the critical surfaces into fully opaque layers. The review form now uses a solid system background for the entire screen, text fields and image containers sit on top of opaque rounded rectangles with simple borders instead of soft shadows, and the image picker sheet is presented with a solid background rather than a translucent overlay. After these changes, the blended-layers view still shows red on interactive elements, but the tone is noticeably softer and more localized instead of covering the whole viewport. It’s not a dramatic visual transformation, but it confirms that fewer pixels are composited multiple times, meaning the GPU does less blending work during review creation and image selection—reducing small frame-time spikes and contributing to smoother interaction in this flow.
 
 Before:
-![WhatsApp Image 2025-11-28 at 18 30 36 (1)](https://github.com/user-attachments/assets/8175dc9e-0f68-4439-a55b-b25b8bc88113)
+
+<img width="681" height="431" alt="image" src="https://github.com/user-attachments/assets/8175dc9e-0f68-4439-a55b-b25b8bc88113" />
 
 After:
-![WhatsApp Image 2025-11-28 at 18 30 36 (2)](https://github.com/user-attachments/assets/c4d41464-63c8-4225-ac71-53288c99b143)
-
+<img width="681" height="431" alt="image" src="https://github.com/user-attachments/assets/c4d41464-63c8-4225-ac71-53288c99b143" />
 
 ## Flutter
 ### App Before Micro Optimizations
