@@ -89,9 +89,6 @@
 The value proposition of SUMAQ is grounded in offering a seamless, context-aware dining discovery experience that benefits both users and restaurants through real-time information, personalization, and direct interaction. For users, the app integrates essential features such as GPS-based map navigation, occupancy estimation via Bluetooth, personalized review creation and editing, a dynamic favorites system, and time based recommendations, creating a smart, adaptive guide for choosing where to eat. The inclusion of User Settings further enhances autonomy and personalization. At the same time, restaurants gain value through tools that allow them to manage their digital presence directly, including editable profiles, menu creation, offer management, and access to user-generated reviews. These implemented features collectively strengthen SUMAQ’s value proposition by streamlining decision-making for diners, empowering restaurants near to Universidad de los Andes to stay competitive and visible, and fostering a transparent, data-driven ecosystem that benefits both sides of the platform.
 
 
-### Swift
-
-### Flutter
 ## Business Questions
 
 ### Swift
