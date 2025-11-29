@@ -190,12 +190,12 @@ The micro-optimization focused on explicitly closing this lifecycle. The review 
 
 Before:
 
-<img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/9f7446d8-adc8-4ac8-8236-bb68ddbb919f" />
+<img width="800" height="70" alt="image" src="https://github.com/user-attachments/assets/9f7446d8-adc8-4ac8-8236-bb68ddbb919f" />
 
 
 After:
 
-<img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/a9fc5bf8-f2fb-4c31-9783-81de12831273" />
+<img width="800" height="70" alt="image" src="https://github.com/user-attachments/assets/a9fc5bf8-f2fb-4c31-9783-81de12831273" />
 
 
 
