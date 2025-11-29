@@ -114,6 +114,22 @@ This is a Type 5 question because it mixes telemetry (Type 1) with feature-perfo
 ### Flutter
 - **Which restaurants receive highest average satisfaction scores based on reviews**  
 This is a Type 5 question because it combines user-generated review telemetry (Type 1) with an analytic evaluation of a feature’s impact on satisfaction patterns (Type 3). It was implemented to understand whether the review system effectively captures meaningful user sentiment and whether the “Top Rated Restaurants” feature accurately reflects community preferences.The answer is that the highest average satisfaction scores are concentrated in a small subset of restaurants, showing that users consistently reward strong service and food quality. This provides a reliable baseline to measure how future interface improvements, such as enhanced review flows or rating prompts, may influence rating distribution and user engagement.
+- **Which restaurant categories (e.g., fast food, desserts, seafood) generate the most Favorites additions?**
+This is a Type 3 question because it evaluates how existing features perform and helps the business decide how to improve or prioritize restaurant categories within the product experience. Understanding which categories generate more Favorites additions allows the team to update or optimize category placement, recommendations, and promotional strategy.
+- **Which restaurants have the highest loyalty rate, measured by repeat visits within a week?**
+This question is a type 4 because it aims to measure customer loyalty by identifying which restaurants receive the most repeat visits from the same users within a one-week period. A higher loyalty rate indicates strong customer satisfaction, good service quality, and affective retention strategies. This insight helps determine which retaurants sucessfully build recurring engagement and can guide others in improving their customer experience.
+- **What percentage of users who add a restaurant to favorites later remove it within the same week?**
+This question is type 3 because it analyzes user engagement and retention with the “favorite restaurant” feature in the app.
+By tracking both "add" and "remove" actions from the favorite_restaurant event in Firebase Analytics (exported to BigQuery), we can calculate what percentage of users remove a restaurant from their favorites within 7 days of adding it.
+- **Is interaction with the Bluetooth associated with higher conversion to Visited button within the same session, or with higher screen abandonment?**
+This question is atype 3 because this analysis explores whether interacting with the Bluetooth feature leads to a higher probability of pressing the Visited button within the same session, or if it instead causes users to abandon the screen.
+- **How many devices have granted location access to the app?**
+This question is a type 1 beceause it measures the adoption of critical permissions (location), which are necessary to enable key features like proximity to restaurants and maps. A low percentage may indicate privacy concerns or unclear value communication to users.
+- **What is the relative frequency of interactions with the Offers tab compared to the Restaurant Map when users choose where to eat?**
+Is a type 3 question, as it nforms whether to prioritize improvements in the Offers tab or the Map based on where users decide most. If Offers drives more decisions, enhance deals and personalization; if Map dominates, optimize navigation and map performance.
+
+- **Which features are students using the least in the app (e.g., Favorites, Review History, Chatbot)?**
+Is a type 3 questions, because it identifies underused features that could be improved, redesigned, or removed to streamline the app and focus on high-value interactions. Understanding feature usage among students supports better alignment with their needs.
 
 
 ## Revenue Model
